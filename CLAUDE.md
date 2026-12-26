@@ -408,9 +408,9 @@ npx tsc --noEmit     # Type check
 | SVG foreignObject   | HTML-styled person cards inside SVG tree layout.                   |
 | Immutable mutations | Pure functions. Easy to test, undo-friendly.                       |
 
-## Current State (v47, 2026-12-26)
+## Current State (v48, 2026-12-26)
 
-- **v47:** 552 personas, 158 familias. Certeza: 184 proven / 306 circumstantial / 62 hypothetical.
+- **v48:** 554 personas, 159 familias. Certeza: 186 proven / 306 circumstantial / 62 hypothetical.
 - **Posibles registros de Manuel E. (col003) como abuelo, SIN PROBAR y sin enlazar:** Manuel Estevan (col069, Rioviejo) y Manuel E. (col075, Morales).
 - **Caamaños colombianos sin vínculo probado con la línea:** col020-col127 (Arenal, Regidor, Rioviejo, Norosí, El Banco, Mompós, Chiscas). Solo entran los leídos en imagen; lo visto solo en índice no se agrega.
 - **Padres de Trinidad (fs022) probados:** José Encarnación Caamaño (col006) × María Pantaleona Rodríguez (col007), segundo matrimonio de Trinidad, Rioviejo, 25-X-1891. Trinidad ya no se considera hijo de p001.

@@ -149,3 +149,6 @@ Transcripciones completas en `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`.
 - **Manuel Estevan (col069):** su muerte antes de febrero de 1876 queda más firme, pero el mismo cura ya anotaba difuntos en 1872 y en 1873 no lo llamó así. Sigue sin probarse que sea col003.
 - **Mompós:** Segundo Camaño (col120) × Francisca Muñoz, hacia 1836. Nada los une a Rioviejo.
 - **Lectura en FamilySearch detenida** el 26-XII-2026. Quedan sin leer el resto de los bautismos de Morales de 1868 a 1883 y las informaciones matrimoniales desde 1886.
+
+## Actualización, 2026-12-26 (v48)
+- **Padres de Dominga Castro (p014), ALTA:** Antonino Castro (p207) y Emilia Erazo (p208), muertos antes del 4-X-1889. Estaban en la transcripción del matrimonio (sección 1) y no como personas. Falta el bautismo de Dominga, que diría de dónde eran.

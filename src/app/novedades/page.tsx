@@ -27,6 +27,19 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 48,
+    date: "2026-12-26",
+    title: "Los padres de Dominga Castro",
+    type: "descubrimiento",
+    persons: 554,
+    families: 159,
+    highlights: [
+      "Dominga Castro, la esposa de Benjamín A. Caamaño, era 'hija legítima de Antonino Castro i Emilia Erazo, difuntos ambos'. Lo dice su partida de matrimonio, del 4 de octubre de 1889.",
+      "Los nombres ya estaban en las notas de Benjamín; ahora tienen su propia ficha. La partida no dice de dónde eran.",
+    ],
+    source: "Matrimonio de Benjamín y Dominga, Estación Santander, 1889 (libro de Morales, número 50)",
+  },
+  {
     version: 47,
     date: "2026-12-26",
     title: "Tres parejas Caamaño más en Rioviejo y una en Mompós",

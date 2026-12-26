@@ -640,3 +640,13 @@ _End of Session 2026-12-26 (d)._
 - No record names the parents of Manuel E. (col003), and none of these couples is linked to him.
 
 _End of Session 2026-12-26 (e)._
+
+---
+
+## Section: Session 2026-12-26 (f): parents of Dominga Castro (v48)
+
+**Applied as v48:** 552 to 554 persons, 158 to 159 families (p207, p208, f202).
+
+- **Antonino Castro and Emilia Erazo:** parents of p014 Dominga Castro, both dead before 4-X-1889. Source: her marriage entry (image read 2026-10-14). They had been named only in the notes of p013; no reason for leaving them out was found.
+
+_End of Session 2026-12-26 (f)._

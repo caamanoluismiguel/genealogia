@@ -237,7 +237,7 @@
       "lastName": "Castro",
       "gender": "female",
       "birthPlace": "El Banco, Magdalena, Colombia",
-      "notes": "Esposa de Benjamín Caamaño. Confirmada en múltiples registros: bautismos de Emilio (1891), Justina Lucia (1893), Camilo Antonio (1898), Néstor Daniel (1901). Matrimonios de Manuel J. (1920), Emilio (1928), Camilo (1930). FamilySearch Film #004001320. v42: ningún documento da su lugar de nacimiento; El Banco es probable, no probado.",
+      "notes": "Esposa de Benjamín Caamaño. Confirmada en múltiples registros: bautismos de Emilio (1891), Justina Lucia (1893), Camilo Antonio (1898), Néstor Daniel (1901). Matrimonios de Manuel J. (1920), Emilio (1928), Camilo (1930). FamilySearch Film #004001320. v42: ningún documento da su lugar de nacimiento; El Banco es probable, no probado. v48: hija legítima de Antonino Castro (p207) y Emilia Erazo (p208), los dos muertos antes de su boda del 4-X-1889 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BK).",
       "events": [],
       "migrations": [],
       "source": "modern",
@@ -8573,6 +8573,32 @@
       ],
       "migrations": [],
       "notes": "Hijo natural de Daniel Puerta y Eusebia Jiménez. Fuente: su bautismo, Rioviejo, hacia 1894, img 230 de 324, n.º 384 [?], copia posterior del libro (https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-H5J1): nació un 19 de junio; abuelos maternos 'Natividad Jiménez R. y Martina Caamaño'. Imagen leída el 2026-12-26. Que su madre sea la María Eusebia bautizada en 1873 (col087) se deduce del nombre y de los padres."
+    },
+    {
+      "id": "p207",
+      "firstName": "Antonino",
+      "lastName": "Castro",
+      "gender": "male",
+      "deathDate": "<1889-10-04",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Padre de Dominga Castro (p014) y suegro de Benjamín A. Caamaño (p013). Muerto antes del 4 de octubre de 1889. Fuente: matrimonio de su hija Dominga con Benjamín A. Caamaño, Estación Santander (parroquia de Morales), 4-X-1889, matrimonios de Morales 1868-1894 (grupo 100743845), img 110 de 199, número 50 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BK): 'hija legítima de Antonino Castro i Emilia Erazo, difuntos ambos'. Imagen leída el 2026-10-14. La partida no dice de dónde era."
+    },
+    {
+      "id": "p208",
+      "firstName": "Emilia",
+      "lastName": "Erazo",
+      "gender": "female",
+      "deathDate": "<1889-10-04",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Madre de Dominga Castro (p014) y suegra de Benjamín A. Caamaño (p013). Muerta antes del 4 de octubre de 1889. Fuente: matrimonio de su hija Dominga con Benjamín A. Caamaño, Estación Santander (parroquia de Morales), 4-X-1889, matrimonios de Morales 1868-1894 (grupo 100743845), img 110 de 199, número 50 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BK): 'hija legítima de Antonino Castro i Emilia Erazo, difuntos ambos'. Imagen leída el 2026-10-14. La partida no dice de dónde era."
     }
   ],
   "families": [
@@ -9638,19 +9664,25 @@
       "parents": ["col126", "col087"],
       "children": ["col127"],
       "notes": "Daniel Puerta + Eusebia Jiménez, Rioviejo. Unión natural, sin matrimonio."
+    },
+    {
+      "id": "f202",
+      "parents": ["p207", "p208"],
+      "children": ["p014"],
+      "notes": "Antonino Castro + Emilia Erazo. Matrimonio legítimo, según la partida de matrimonio de su hija Dominga (1889)."
     }
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 47,
+    "version": 48,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
-        "proven": 184,
+        "proven": 186,
         "circumstantial": 306,
         "hypothetical": 62
       },
-      "version": 47
+      "version": 48
     }
   }
 }
