@@ -158,3 +158,26 @@
   font-weight: 700;
   white-space: nowrap;
 }
+
+/* Abanico de ascendencia */
+.fan-slot {
+  -webkit-tap-highlight-color: transparent;
+}
+.fan-slot:hover .fan-shape {
+  filter: brightness(0.94);
+}
+.fan-slot:focus-visible .fan-shape {
+  stroke: #0f172a;
+  stroke-width: 2.5;
+  stroke-dasharray: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fan-slot {
+    animation: fan-in 320ms ease-out backwards;
+  }
+  @keyframes fan-in {
+    from {
+      opacity: 0;
+    }
+  }
+}

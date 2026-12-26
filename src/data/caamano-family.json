@@ -1937,8 +1937,8 @@
     },
     {
       "id": "p152",
-      "firstName": "Pablo",
-      "lastName": "Caamaño Perdomo",
+      "firstName": "Hijo",
+      "lastName": "",
       "gender": "male",
       "birthPlace": "Colombia",
       "notes": "Hijo de Luis Miguel Caamaño Morales y Alejandra Perdomo.",
@@ -1950,8 +1950,8 @@
     },
     {
       "id": "p153",
-      "firstName": "María Lucía",
-      "lastName": "Caamaño Perdomo",
+      "firstName": "Hija",
+      "lastName": "",
       "gender": "female",
       "birthPlace": "Colombia",
       "notes": "Hija de Luis Miguel Caamaño Morales y Alejandra Perdomo.",
@@ -9577,7 +9577,7 @@
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 51,
+    "version": 52,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
@@ -9585,7 +9585,7 @@
         "circumstantial": 302,
         "hypothetical": 62
       },
-      "version": 51
+      "version": 52
     }
   }
 }

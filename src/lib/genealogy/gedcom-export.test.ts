@@ -38,7 +38,7 @@ const sample: GenealogyData = {
     }),
     person({
       id: "p152",
-      firstName: "Pablo",
+      firstName: "Tomás",
       lastName: "Caamaño",
       gender: "male",
       birthDate: "~1815",

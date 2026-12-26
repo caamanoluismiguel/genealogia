@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 
 const NAV_LINKS = [
   { href: "/tree", label: "Árbol", icon: "🌳" },
+  { href: "/linea", label: "Línea directa", icon: "🧬" },
+  { href: "/documentos", label: "Documentos", icon: "📜" },
   {
     href: "/timeline",
     label: "Línea del Tiempo",
@@ -27,6 +29,7 @@ const NAV_LINKS = [
 // Mobile bottom tab items (subset for bottom bar)
 const MOBILE_TABS = [
   { href: "/tree", label: "Árbol", icon: "🌳" },
+  { href: "/linea", label: "Línea", icon: "🧬" },
   { href: "/timeline", label: "Tiempo", icon: "📅" },
   { href: "/map", label: "Mapa", icon: "🗺️" },
   { href: "/historia", label: "Historia", icon: "📖" },
@@ -94,7 +97,7 @@ export function NavHeader() {
           </Link>
 
           {/* Desktop nav links — hidden on mobile */}
-          <div className="hidden items-center gap-1 md:flex">
+          <div className="hidden min-w-0 items-center gap-1 overflow-x-auto md:flex">
             {NAV_LINKS.map(({ href, label }) => {
               const isActive =
                 pathname === href || pathname.startsWith(`${href}/`);
@@ -102,7 +105,7 @@ export function NavHeader() {
                 <Link
                   key={href}
                   href={href}
-                  className={`rounded-md px-3 py-1.5 text-sm font-medium transition-colors duration-150 ${
+                  className={`shrink-0 whitespace-nowrap rounded-md px-2 py-1.5 text-sm font-medium transition-colors duration-150 2xl:px-3 ${
                     isActive
                       ? "bg-slate-200 text-slate-800"
                       : "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
@@ -122,10 +125,10 @@ export function NavHeader() {
             className="ml-auto shrink-0 rounded-lg bg-teal-600 px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition-colors hover:bg-teal-700 active:scale-95 md:rounded-xl md:px-4 md:py-2 md:text-sm"
             title="Tu donación financia la búsqueda de registros históricos"
           >
-            <span className="hidden md:inline">
+            <span className="hidden 2xl:inline">
               🔍 Ayúdanos a encontrar más registros
             </span>
-            <span className="md:hidden">🔍 Apoyar</span>
+            <span className="2xl:hidden">🔍 Apoyar</span>
           </a>
         </nav>
       </header>

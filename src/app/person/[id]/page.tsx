@@ -8,6 +8,10 @@ import Link from "next/link";
 import type { Person } from "@/lib/genealogy/types";
 import { SuggestEditButton } from "@/components/person/suggest-edit";
 import { WhatsAppShareButton } from "@/components/person/whatsapp-share";
+import {
+  PersonEvidence,
+  ResearchNotes,
+} from "@/components/person/person-evidence";
 
 interface PersonPageProps {
   params: Promise<{ id: string }>;
@@ -102,35 +106,6 @@ function IconArrow() {
         strokeWidth="1.4"
         strokeLinecap="round"
         strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
-function IconNote() {
-  return (
-    <svg
-      width="14"
-      height="14"
-      viewBox="0 0 14 14"
-      fill="none"
-      aria-hidden="true"
-      className="mt-0.5 shrink-0 text-teal-600"
-    >
-      <rect
-        x="1.5"
-        y="1.5"
-        width="11"
-        height="11"
-        rx="1.5"
-        stroke="currentColor"
-        strokeWidth="1.2"
-      />
-      <path
-        d="M4 5h6M4 7.5h6M4 10h4"
-        stroke="currentColor"
-        strokeWidth="1.2"
-        strokeLinecap="round"
       />
     </svg>
   );
@@ -342,18 +317,10 @@ export default async function PersonPage({ params }: PersonPageProps) {
               )}
             </div>
           )}
-
-          {/* Notes */}
-          {person.notes && (
-            <div className="mt-4 flex items-start gap-2 border-t border-slate-200 pt-4">
-              <IconNote />
-              <p className="text-sm leading-relaxed text-slate-800 italic">
-                {person.notes}
-              </p>
-            </div>
-          )}
         </div>
       </div>
+
+      <PersonEvidence personId={person.id} index={index} />
 
       {/* Family relationship sections */}
       <div className="mt-6 space-y-4">
@@ -454,6 +421,8 @@ export default async function PersonPage({ params }: PersonPageProps) {
             </ul>
           </SectionCard>
         )}
+
+        {person.notes && <ResearchNotes notes={person.notes} />}
 
         {/* Share + Suggest — elder-friendly, big buttons */}
         <div className="mt-2 space-y-3">

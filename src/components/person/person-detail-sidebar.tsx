@@ -7,6 +7,7 @@
 
 import { useState } from "react";
 import type { Person } from "@/lib/genealogy/types";
+import { EvidenceSummary } from "@/components/person/evidence-summary";
 import { getResearchLinks } from "@/lib/genealogy/research-links";
 
 interface PersonDetailSidebarProps {
@@ -693,6 +694,8 @@ export function PersonDetailSidebar({
                 </ul>
               </section>
             )}
+
+            <EvidenceSummary personId={person.id} />
 
             {/* Notes */}
             {person.notes && (

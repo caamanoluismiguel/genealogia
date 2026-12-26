@@ -324,7 +324,7 @@ The best genealogy UX follows newspaper information hierarchy:
 
 ### Handling Historical vs. Modern Persons
 
-Your tree has a unique challenge: medieval nobility (Rodrigo Garcia de Caamano, 1100s) alongside modern family (Pablo and Maria Lucia, 2020s). The information density is radically different.
+Your tree has a unique challenge: medieval nobility (Rodrigo Garcia de Caamano, 1100s) alongside modern family (2020s). The information density is radically different.
 
 **For historical persons (h001-h021):**
 
@@ -445,7 +445,7 @@ Apply as: left border on person cards, route color on migration map, ring color 
 
 ### The Challenge
 
-Your tree spans from a 12th-century knight (Rodrigo Garcia de Caamano, conquest of Baeza) to a toddler (Maria Lucia, born 2020s). It has verified genealogical records, unverified noble lineage claims, emigrant ship manifests, and a 300-year gap. A cousin in Barranquilla and a genealogy researcher in Santiago need completely different experiences.
+Your tree spans from a 12th-century knight (Rodrigo Garcia de Caamano, conquest of Baeza) to living children. It has verified genealogical records, unverified noble lineage claims, emigrant ship manifests, and a 300-year gap. A cousin in Barranquilla and a genealogy researcher in Santiago need completely different experiences.
 
 ### Recommended Disclosure Layers
 

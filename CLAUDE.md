@@ -14,7 +14,7 @@ Personal genealogy web app for the Caamaño family. **423 persons, 115 families,
 ## The Family
 
 - **Origin:** Parish of Santa María de Caamaño, Porto do Son (Comarca de Noya), A Coruña, Galicia, Spain
-- **Owner:** Luis Miguel Caamaño = `p151`, father Luis = `p037`, wife Alejandra = `p150`, children Pablo `p152` + María Lucía `p153`
+- **Owner:** Luis Miguel Caamaño = `p151`, father Luis = `p037`, wife Alejandra = `p150`, children `p152` + `p153` (shown as "Hijo" and "Hija": never write their names in this repo)
 - **Root ancestor in data:** Rodrigo García de Caamaño = `h001` (~1100s, conquest of Baeza)
 - **Colombian patriarch:** José Tomás Caamaño = `p001` (born Caamaño, A Coruña → emigrated to Colombia)
 - **~20 generations** spanning 12th century to present, across 5 countries

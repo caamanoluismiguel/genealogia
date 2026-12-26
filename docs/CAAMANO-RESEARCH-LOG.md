@@ -693,3 +693,15 @@ _End of Session 2026-12-26 (h)._
 - **Left open:** Rioviejo under Tamalameque (1791, AGN catalogue) or under Norosí (1772 report).
 
 _End of Session 2026-12-26 (i)._
+
+---
+
+## Section: Session 2026-12-26 (j): direct line, documents, and two private names (v52)
+
+**Applied as v52:** no persons, families, dates or links changed (548 and 159).
+
+- **New pages:** `/linea` and `/documentos`, plus the evidence block on each person page. See docs/IDEAS-ARCHIVO-FAMILIAR-2026-12.md.
+- **Privacy:** p152 and p153 are shown as "Hijo" and "Hija", without surname, at Luis's request. Same ids and same family (f041). Do not write their names back.
+- **Evidence:** `src/data/evidencia.json` was rebuilt with the script from the v51 expert workbook. Nothing it holds changed between v51 and v52.
+
+_End of Session 2026-12-26 (j)._

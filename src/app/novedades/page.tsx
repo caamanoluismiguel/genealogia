@@ -27,6 +27,20 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 52,
+    date: "2026-12-26",
+    title: "La línea directa y los documentos, a la vista",
+    type: "ui",
+    persons: 548,
+    families: 159,
+    highlights: [
+      "Línea directa es una página nueva: un abanico con los antepasados conocidos y con los huecos. Cada hueco dice qué papel lo cerraría y dónde se está buscando.",
+      "Documentos reúne 156 papeles con buscador. Cada uno dice qué prueba y qué no, y enlaza al original cuando lo hay.",
+      "Cada ficha muestra qué respalda a la persona, qué documentos la nombran y qué falta saber.",
+      "Los nombres de dos menores de la familia ya no se muestran.",
+    ],
+  },
+  {
     version: 51,
     date: "2026-12-26",
     title: "Cuatro lugares, precisados",
