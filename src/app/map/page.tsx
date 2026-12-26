@@ -1,6 +1,6 @@
 /**
- * Geographic migration map page.
- * Shows family migration paths on an interactive world map.
+ * Página del mapa: dónde aparece cada Caamaño, a qué jurisdicción pertenecía
+ * el lugar en cada época, y las rutas de migración.
  */
 import { MigrationMap } from "@/components/map/migration-map";
 
@@ -14,13 +14,13 @@ export default function MapPage() {
         {/* NOVA: 3px amber top bar — same accent bar used on person cards and
             the sidebar header. Creates visual continuity across all surfaces. */}
         <div className="h-0.5 w-full bg-gradient-to-r from-teal-300 via-teal-400 to-teal-300" />
-        <div className="px-6 py-5">
-          <h1 className="font-serif text-2xl font-semibold text-slate-950">
-            Rutas de Migración
+        <div className="px-4 py-3 md:px-6 md:py-5">
+          <h1 className="font-serif text-xl font-semibold md:text-2xl text-slate-950">
+            Dónde aparecen los Caamaño
           </h1>
           <p className="mt-1 max-w-xl text-sm leading-relaxed text-slate-700 italic">
-            El viaje de la familia Caamaño desde Galicia hasta las Américas —
-            cada línea es una historia de esperanza y arraigo.
+            Cada lugar con sus fechas, y a qué provincia y obispado pertenecía
+            en esa época.
           </p>
         </div>
       </div>

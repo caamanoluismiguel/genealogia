@@ -29,8 +29,7 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     lng: -9.025,
     name: "Iglesia de Santa María de Caamaño",
     description:
-      "Iglesia románica del siglo XII en la parroquia ancestral. Aquí se bautizaron generaciones de Caamaños, incluyendo el patriarca José Tomás (~1815). Los registros parroquiales están en el Archivo Diocesano de Santiago.",
-    year: 1100,
+      "Iglesia románica del siglo XII en la parroquia ancestral. La tradición de la familia dice que aquí nació José Tomás (~1815); no se ha encontrado su partida. Los registros parroquiales están en el Archivo Diocesano de Santiago.",
     photo: wikiThumb("Iglesia de Santa María de Caamaño (8187571099).jpg"),
     photoCredit: "Wikimedia Commons, CC BY-SA",
     type: "church",
@@ -42,7 +41,6 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     name: "Vista lateral — Sta María de Caamaño",
     description:
       "Vista del campanario y la fachada lateral de la iglesia. Estructura románica con reformas barrocas del siglo XVIII. La inscripción del Castro Caamaño (1177) se encontraba en una fortaleza cercana.",
-    year: 1100,
     photo: wikiThumb("2014 Igrexa de Caamaño. Porto do Son. Galiza-8.jpg"),
     photoCredit: "Lmbuga, CC BY-SA 4.0",
     type: "church",
@@ -61,8 +59,9 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
   },
   {
     id: "poi-pazo",
-    lat: 42.5981,
-    lng: -8.7722,
+    // Aproximada: parroquia de Rubiáns (GeoNames). Antes caía junto a la ría.
+    lat: 42.5781,
+    lng: -8.733,
     name: "Pazo de Rubianes (Villagarcía de Arousa)",
     description:
       'Construido por García de Caamaño "El Hermoso" en 1411. Torre del siglo XII → palacio del XV → reformado en el XVIII. Hoy es un pazo visitable con jardín de camelias y bodega de albariño. La inscripción original dice "Fizo Fernández de Caamaño anno de 1411".',
@@ -85,11 +84,11 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
   },
   {
     id: "poi-portodoson",
-    lat: 42.6587,
-    lng: -9.0093,
-    name: "Porto do Son — municipio ancestral",
+    lat: 42.7248,
+    lng: -9.0053,
+    name: "Porto do Son",
     description:
-      "Puerto pesquero en la Ría de Muros y Noia. La parroquia de Santa María de Caamaño pertenece a este municipio. Aquí nació el patriarca José Tomás Caamaño (~1815).",
+      "Puerto pesquero en la Ría de Muros y Noia. La parroquia de Santa María de Caamaño pertenece a este municipio. La tradición de la familia pone aquí el origen de José Tomás Caamaño (~1815), sin documento.",
     photo: wikiThumb("Porto do Son. Galiza.jpg", 400),
     photoCredit: "Wikimedia Commons, CC BY-SA",
     type: "port",

@@ -1,6 +1,6 @@
 /**
  * Migration route data for the map view.
- * All coordinates verified against actual locations.
+ * Los países van con un punto de referencia, no con un lugar exacto.
  */
 
 /** Geographic coordinate with label */
@@ -68,6 +68,11 @@ export const DESTINATIONS: Record<string, RoutePoint> = {
     lng: -74.0721,
     label: "Colombia",
   },
+  elbanco: {
+    lat: 9.0085,
+    lng: -73.9744,
+    label: "El Banco, Magdalena, Colombia",
+  },
   antioquia: {
     lat: 6.2442,
     lng: -75.5812,
@@ -112,12 +117,12 @@ export const MIGRATION_ROUTES: MigrationRoute[] = [
   {
     id: "r01",
     from: ORIGINS.caamano,
-    to: DESTINATIONS.colombia,
+    to: DESTINATIONS.elbanco,
     color: "#10B981",
-    label: "José Tomás Caamaño → Colombia",
+    label: "José Tomás Caamaño → El Banco (tradición)",
     year: 1845,
     description:
-      "Patriarca. Emigró ~1845 desde Sta María de Caamaño con esposa de apellido Soto. Fundó la rama colombiana.",
+      "Según el relato de la familia, emigró hacia 1845 desde Santa María de Caamaño con su esposa, de apellido Soto. Los documentos leídos llevan a otro lado: el padre de Benjamín es Manuel E. Caamaño, natural de Rioviejo.",
     source: "Tradición oral familiar",
     sourceNote:
       "Relato transmitido por generaciones. José Tomás nació ~1815 en la parroquia de Sta María de Caamaño, Porto do Son. Sin partida que lo pruebe: el archivo diocesano (AHDS) respondió en abril de 2026 que no hace búsquedas por encargo.",
@@ -169,26 +174,14 @@ export const MIGRATION_ROUTES: MigrationRoute[] = [
     label: "Bernardo Martínez y Perrúa → Antioquia (1744)",
     year: 1744,
     description:
-      "Nacido en Villa de Muros, 1720. Llegó a Santa Fe de Antioquia en 1744. Murió en Bogotá, 1788. 8 hijos. Línea Caamaño documentada más antigua en Colombia.",
+      "Nacido en Villa de Muros, 1720. Llegó a Santa Fe de Antioquia en 1744. Murió en Bogotá, 1788. 8 hijos.",
     source: "Genealogías de Colombia",
     sourceNote:
       "Fidel Botero Arango, «Genealogías de Colombia», fascículo Caamaño, versión 11, 2025. Base de datos de 583.000 individuos. www.genealogiasdecolombia.co",
   },
 
-  // Colonial: Juana María Caamaño (Bogotá ~1680s)
-  {
-    id: "r06",
-    from: ORIGINS.caamano,
-    to: DESTINATIONS.bogota,
-    color: "#10B981",
-    label: "Caamaños en Bogotá (~1689)",
-    year: 1689,
-    description:
-      "Juana María Caamaño Y Vega, casada con Francisco Prieto Pasarón. 5 hijos nacidos en Santa Fe de Bogotá entre 1689 y 1705.",
-    source: "Genealogías de Colombia",
-    sourceNote:
-      "Fidel Botero Arango, «Genealogías de Colombia». Hijos documentados: Francisco Prieto Ortiz (1689), Juan Dionisio (1690), Alejandro (1693), María Josefa (1695), María Teresa (1705).",
-  },
+  // Juana María Caamaño y Vega (Bogotá, 1689) no lleva ruta: ninguna fuente
+  // leída dice de dónde venía. Está en "Lugares y épocas", en Bogotá.
 
   // CEMLA: Villagarcía → Buenos Aires
   {
@@ -259,7 +252,7 @@ export const MIGRATION_ROUTES: MigrationRoute[] = [
     label: "Caamaño Soto → Montevideo",
     year: 1889,
     description:
-      "José Caamano Soto (nacido 1889). La combinación de apellidos Caamaño + Soto confirma la existencia de la familia del patriarca José Tomás (casado con una Soto).",
+      "José Caamano Soto, pasajero en 1889. Coincide en los apellidos con la familia de José Tomás, y esa coincidencia no prueba parentesco.",
     source: "FamilySearch",
     sourceNote:
       "FamilySearch — Uruguay, Passenger Lists, 1888-1980. 28 registros Caamaño totales en listas de pasajeros a Uruguay.",
