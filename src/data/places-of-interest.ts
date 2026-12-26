@@ -1,7 +1,7 @@
 /**
  * Places of interest for the migration map.
  * Real historical locations with photos from Wikimedia Commons.
- * All photos are CC BY-SA licensed.
+ * Author and license of each photo go in photoCredit.
  */
 
 export interface PlaceOfInterest {
@@ -17,7 +17,7 @@ export interface PlaceOfInterest {
 }
 
 /** Wikimedia Commons thumbnail helper — converts filename to 400px thumb URL */
-function wikiThumb(filename: string, width = 400): string {
+function wikiThumb(filename: string, width = 500): string {
   const encoded = encodeURIComponent(filename.replace(/ /g, "_"));
   return `https://commons.wikimedia.org/w/thumb.php?f=${encoded}&w=${width}`;
 }
@@ -31,7 +31,7 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     description:
       "Iglesia románica del siglo XII en la parroquia ancestral. La tradición de la familia dice que aquí nació José Tomás (~1815); no se ha encontrado su partida. Los registros parroquiales están en el Archivo Diocesano de Santiago.",
     photo: wikiThumb("Iglesia de Santa María de Caamaño (8187571099).jpg"),
-    photoCredit: "Wikimedia Commons, CC BY-SA",
+    photoCredit: "José Antonio Gil Martínez, CC BY 2.0",
     type: "church",
   },
   {
@@ -54,7 +54,7 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
       '"Fizo Juan de Caamaño, Año de Mill Ciento Setenta et Siete." La fortaleza ancestral donde se estableció la familia. Hoy en ruinas, pero la piedra con la inscripción se conservó hasta tiempos modernos.',
     year: 1177,
     photo: wikiThumb("Caamaño, Porto do Son.jpg"),
-    photoCredit: "Wikimedia Commons, CC BY-SA",
+    photoCredit: "Iglesia parroquial. Adrián Estévez, CC BY-SA 4.0",
     type: "castle",
   },
   {
@@ -66,8 +66,8 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     description:
       'Construido por García de Caamaño "El Hermoso" en 1411. Torre del siglo XII → palacio del XV → reformado en el XVIII. Hoy es un pazo visitable con jardín de camelias y bodega de albariño. La inscripción original dice "Fizo Fernández de Caamaño anno de 1411".',
     year: 1411,
-    photo: wikiThumb("Pazo de Rubianes, Vilagarcía de Arousa.jpg", 400),
-    photoCredit: "Wikimedia Commons, CC BY-SA",
+    photo: wikiThumb("Vilagarcía de Arousa-Pazo de Rubians-Fachada principal (7008680485).jpg"),
+    photoCredit: "juantiagues, CC BY-SA 2.0",
     type: "landmark",
   },
   {
@@ -78,8 +78,8 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     description:
       'García de Caamaño "El Hermoso" fundó "o meu lugar e porto de VILA-GARCÍA" el 12 de mayo de 1441. Hoy es una ciudad de 38.000 habitantes. El 38% de los emigrantes Caamaño a Buenos Aires embarcaron desde aquí.',
     year: 1441,
-    photo: wikiThumb("Vista de Vilagarcía de Arousa, Galiza.jpg", 400),
-    photoCredit: "Wikimedia Commons, CC BY-SA",
+    photo: wikiThumb("Vilagarcía de Arousa (city).jpg"),
+    photoCredit: "Vanbasten 23, CC BY-SA 3.0",
     type: "city",
   },
   {
@@ -89,8 +89,8 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     name: "Porto do Son",
     description:
       "Puerto pesquero en la Ría de Muros y Noia. La parroquia de Santa María de Caamaño pertenece a este municipio. La tradición de la familia pone aquí el origen de José Tomás Caamaño (~1815), sin documento.",
-    photo: wikiThumb("Porto do Son. Galiza.jpg", 400),
-    photoCredit: "Wikimedia Commons, CC BY-SA",
+    photo: wikiThumb("Porto do Son 01.jpg"),
+    photoCredit: "Lmbuga, CC BY-SA 3.0",
     type: "port",
   },
   {
@@ -101,8 +101,8 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     description:
       "Villa medieval y puerto de Compostela. La parroquia de Caamaño estaba bajo la jurisdicción de Noia. Los Caamaño fundaron el Monasterio de Toxosoutos aquí en 1129.",
     year: 1129,
-    photo: wikiThumb("Noia. Galiza.jpg", 400),
-    photoCredit: "Wikimedia Commons, CC BY-SA",
+    photo: wikiThumb("Noia 060828 .jpg"),
+    photoCredit: "Lmbuga, CC BY-SA 3.0",
     type: "city",
   },
   {
@@ -112,7 +112,7 @@ export const PLACES_OF_INTEREST: PlaceOfInterest[] = [
     name: "Ellis Island — puerta de entrada a EEUU",
     description:
       "47 Caamaños llegaron a Nueva York vía Ellis Island entre 1892 y 1925. La mayoría procedían de Muros, Carnota y Noia. Fuente: FamilySearch, New York Passenger Arrival Lists.",
-    photo: wikiThumb("Ellis Island arrivals.jpg", 400),
+    photo: wikiThumb("Ellis Island arrivals.jpg"),
     photoCredit: "Public domain, Library of Congress",
     type: "landmark",
   },
