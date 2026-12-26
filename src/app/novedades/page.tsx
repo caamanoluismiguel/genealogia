@@ -27,6 +27,21 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 51,
+    date: "2026-12-26",
+    title: "Cuatro lugares, precisados",
+    type: "corrección",
+    persons: 548,
+    families: 159,
+    highlights: [
+      "La Estación Santander, donde se casaron Benjamín y Dominga en 1889, era de la parroquia de Aguachica y no de la de Morales. Lo dice la misma partida: el cura de Morales solo hizo la boda, con permiso del obispo.",
+      "María Natividad Pérez era de Loma de Corredor, que hoy queda en Aguachica, Cesar.",
+      "Gerónima Micaela Rojas era de Simaña, que probablemente es el de La Gloria, Cesar. La partida no dice cuál.",
+      "A Ignacio Caamaño lo enterraron en 'la parroquia de San Fernando'. Hay dos cerca de Mompós, uno en Bolívar y otro en Magdalena, y la fuente no dice cuál. Los dos quedan anotados.",
+    ],
+    source: "Matrimonios de Morales (1889 y 1893) · Semanario de la Provincia de Cartagena (1843)",
+  },
+  {
     version: 50,
     date: "2026-12-26",
     title: "Personas repetidas y fechas imposibles, corregidas",

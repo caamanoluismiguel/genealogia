@@ -678,3 +678,18 @@ _End of Session 2026-12-26 (g)._
 - **Left as they are:** every pair marked "posible", h019's two sets of parents, and the surnames of p091 and p098, which are for the family to settle.
 
 _End of Session 2026-12-26 (h)._
+
+---
+
+## Section: Session 2026-12-26 (i): four places (v51)
+
+**Applied as v51:** no persons or families added or removed (548 and 159). The original wording of each source stays in the record.
+
+- **Estación Santander (f007, p013; also quoted in col003, p207, p208):** was "parroquia de Morales", now "agregación de la parroquia de Aguachica". The 1889 entry says the papers "se remitieron al Cura de la parroquia de Aguachica, a quien pertenece la susodicha agregación". The Morales priest performed it by delegation. The spot is still not located.
+- **Loma de Corredor (col010):** completed to Aguachica, Cesar.
+- **Simaña (col033):** completed to La Gloria, Cesar, marked probable; the entry only says "Simaña".
+- **Ignacio Caamaño (col001):** the source only says "parroquia de San Fernando". There are two, each about 12 km from Mompós: San Fernando (Bolívar) and San Fernando (Santa Ana, Magdalena). Not decided. Burial searches should cover both, not only Bolívar as the October notes say.
+- **Map:** the alias of Estación Santander no longer says "(Morales)".
+- **Left open:** Rioviejo under Tamalameque (1791, AGN catalogue) or under Norosí (1772 report).
+
+_End of Session 2026-12-26 (i)._
