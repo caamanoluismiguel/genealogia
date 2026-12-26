@@ -59,6 +59,110 @@ export function computeTreeLayout(
     return familyIds?.[0];
   }
 
+  /** Whether at least one parent of this person is in the (filtered) index. */
+  function hasParents(personId: string): boolean {
+    const family = index.families.get(index.childIn.get(personId) ?? "");
+    return !!family?.parents.some((id) => index.persons.has(id));
+  }
+
+  /**
+   * The partner this person is drawn beside, when the partner's own parents
+   * are recorded too. Only one of the two can hang from their parents' tree.
+   */
+  function partnerWithParents(personId: string): string | undefined {
+    const familyId = getFamilyAsParent(personId);
+    if (!familyId) return undefined;
+    return index.families
+      .get(familyId)
+      ?.parents.find(
+        (id) =>
+          id !== personId &&
+          index.persons.has(id) &&
+          getFamilyAsParent(id) === familyId &&
+          hasParents(id),
+      );
+  }
+
+  /**
+   * A root couple whose descent is a single child in each generation down to
+   * someone who married into another tree. Returns that person.
+   */
+  function findInLaw(rootId: string): string | undefined {
+    const seen = new Set<string>();
+    let currentId = rootId;
+    while (!seen.has(currentId)) {
+      seen.add(currentId);
+      const family = index.families.get(getFamilyAsParent(currentId) ?? "");
+      if (family?.children.length !== 1) return undefined;
+      const childId = family.children[0];
+      if (index.childIn.get(childId) !== family.id) return undefined;
+      if (partnerWithParents(childId)) return childId;
+      currentId = childId;
+    }
+    return undefined;
+  }
+
+  /** The free x in a row closest to the wanted one. */
+  function findFreeX(wantedX: number, width: number, y: number): number {
+    const row = nodes.filter((node) => node.y === y);
+    const isFree = (x: number) =>
+      x >= 0 &&
+      row.every(
+        (node) =>
+          x >= node.x + NODE_WIDTH + SIBLING_GAP ||
+          x + width + SIBLING_GAP <= node.x,
+      );
+    const candidates = [
+      Math.max(0, wantedX),
+      ...row.map((node) => node.x + NODE_WIDTH + SIBLING_GAP),
+      ...row.map((node) => node.x - SIBLING_GAP - width),
+    ].filter(isFree);
+    return candidates.reduce((best, x) =>
+      Math.abs(x - wantedX) < Math.abs(best - wantedX) ? x : best,
+    );
+  }
+
+  /**
+   * Place the parents of someone already drawn beside their partner, one row
+   * above and as close as the row allows. Repeats upwards.
+   */
+  function placeParentsAbove(childId: string): void {
+    const child = nodeMap.get(childId);
+    const family = index.families.get(index.childIn.get(childId) ?? "");
+    if (!child || !family || child.generation === 0) return;
+    const parentIds = family.parents.filter(
+      (id) => index.persons.has(id) && !placed.has(id),
+    );
+    if (parentIds.length === 0) return;
+
+    const generation = child.generation - 1;
+    const y = generation * GENERATION_GAP;
+    const width =
+      parentIds.length * NODE_WIDTH + (parentIds.length - 1) * SIBLING_GAP;
+    const startX = findFreeX(child.x + (NODE_WIDTH - width) / 2, width, y);
+
+    parentIds.forEach((personId, i) => {
+      const node: LayoutNode = {
+        personId,
+        x: startX + i * (NODE_WIDTH + SIBLING_GAP),
+        y,
+        generation,
+      };
+      nodes.push(node);
+      nodeMap.set(personId, node);
+      placed.add(personId);
+      if (i > 0) {
+        edges.push({
+          fromId: parentIds[i - 1],
+          toId: personId,
+          type: "spouse",
+        });
+      }
+    });
+    edges.push({ fromId: parentIds[0], toId: childId, type: "parent-child" });
+    parentIds.forEach(placeParentsAbove);
+  }
+
   /**
    * Recursively layout a family subtree starting from a person.
    * Returns the LayoutNode so the caller can position edges.
@@ -217,12 +321,44 @@ export function computeTreeLayout(
   // Find root persons and group them by family if possible
   const rootIds = findRootPersonIds();
 
+  // When both members of a couple have parents on record, one side carries the
+  // tree and the other side's parents go above their child afterwards. If both
+  // sides are single lines, the first one keeps the tree.
+  const deferred = new Set<string>();
+  const inLawByRoot = new Map<string, string>();
+  for (const rootId of rootIds) {
+    const inLawId = findInLaw(rootId);
+    if (partnerWithParents(rootId)) deferred.add(rootId);
+    else if (inLawId) inLawByRoot.set(rootId, inLawId);
+  }
+  const singleLines = new Set(inLawByRoot.values());
+  const carriers = new Set<string>();
+  const inLaws = new Set<string>();
+  for (const [rootId, inLawId] of inLawByRoot) {
+    const partnerId = partnerWithParents(inLawId) ?? "";
+    if (singleLines.has(partnerId) && !carriers.has(partnerId)) {
+      carriers.add(inLawId);
+      continue;
+    }
+    deferred.add(rootId);
+    inLaws.add(inLawId);
+  }
+
   // Group roots: find roots that share a family (siblings from the same parents)
   // Also separate lone roots that are not part of any family as parents
   for (const rootId of rootIds) {
-    if (placed.has(rootId)) continue;
+    if (placed.has(rootId) || deferred.has(rootId)) continue;
     layoutPerson(rootId, 0);
     cursorX += FAMILY_GAP; // extra gap between root family groups
+  }
+
+  inLaws.forEach(placeParentsAbove);
+
+  // Nobody is left out: whoever found no room above gets a tree of their own
+  for (const rootId of deferred) {
+    if (placed.has(rootId)) continue;
+    layoutPerson(rootId, 0);
+    cursorX += FAMILY_GAP;
   }
 
   // Compute overall dimensions

@@ -317,6 +317,7 @@ interface PersonIndex {
 2. BFS generations → y = generation × spacing
 3. x = horizontal spread within generation
 4. Handle multiple root families side by side
+5. When both partners have parents on record, one side carries the tree and the other side's parents go one row above their child (`layout.test.ts`)
 
 ### Fuzzy Search
 
