@@ -135,3 +135,123 @@ También pudo ser hijo de otra pareja que estos libros no nombran. No hay nada a
 
 ### 7. Dónde seguir
 Matrimonios de Morales, 1868-1894 (100743845, 199 img), a ojo. Las partidas de matrimonio de este libro que ya se leyeron nombran a los padres de los novios, y hasta ahora solo se buscó por índice y texto.
+
+---
+
+## Matrimonios de Morales, 1868 a mayo de 1894: búsqueda de los padres de Manuel E. Caamaño (col003)
+
+Leído a ojo en FamilySearch el 26 de diciembre de 2026, en la imagen. Las dudas de lectura llevan [?]. Los números "a lápiz" son una numeración posterior al margen.
+
+- Libro: Matrimonios de Morales (Bolívar), grupo 100743845, 199 imágenes. El catálogo lo titula "Matrimonios, vol 02, 1868-1883", pero llega hasta el 4-V-1894.
+- Expedientes citados: grupo 100743844, 280 imágenes, empieza el 20-X-1886. El catálogo lo titula "Matrimonios, vol 03, 1886-1904"; lo que contiene son informaciones matrimoniales (expedientes previos a la boda).
+- Dirección de cada imagen: https://www.familysearch.org/ark:/61903/3:1: seguido del código que se da en cada partida.
+
+### Resultado
+- **Ninguna partida nombra a los padres de Manuel E. Caamaño ni a un hermano suyo identificado como tal.** Siguen sin documento.
+- **Seis partidas con Caamaño que no estaban en el árbol en octubre** (secciones 1 a 6).
+- **Aparecen cuatro hombres Caamaño** que ya eran adultos a mediados del siglo XIX, de generación parecida a la de Manuel o Trinidad: Facundo y Pedro Francisco (Arenal), Policarpo (Regidor) y Nicolás (Rioviejo). Ninguna partida nombra a los padres de ellos ni los une con Manuel.
+- **Datos nuevos sobre la boda de Benjamín** (sección 7): número correcto de la partida, el telegrama del obispo y la presencia de Miguel Caamaño Soto como Regidor.
+
+### 1. Facundo Caamaño, de Arenal, como padre: 2-IX-1879 (confianza ALTA)
+- Img 50, página 47, número 3 de 1879. Imagen: 3QSQ-G9GZ-C955
+- Margen: "José Encarnacion García con Juana Agustina Peña Sierra".
+
+> "En la agregacion de santa Rosa, vulgo Arenal, á los dos dias del mes de Setiembre del año de mil ochocientos setenta i nueve: Yo el Presbítero Justo Pastor Salas, Cura Rector interino desta parroquia de san Sebastian Mártir, vulgo Morales y sus agregaciones, previa la informacion de soltería, cristiandad i habilidad canónicas, segun consta del libro parroquial de informaciones matrimoniales á las páginas setenta i cuatro y setenta i cinco, y no habiendo resultado impedimento alguno, desposé in artículo mortis y por motivos de conciencia á José Encarnacion García, soltero de treinta i dos años de edad, é **hijo natural de Facundo Caamaño y María Manuela García, de esta naturaleza y vecindad, ya difunta**, con Juana Agustina Peña, soltera de veinte y ocho años de edad, é hija natural de Patricio Peña i Marta Sierra, ya difuntos, de esta naturaleza y vecindad. Fueron testigos Francisco Gómez i María Saturnina Palacio i el sacristan Domingo Velasquez. Afirmo de que doi fe. Justo P. Sálas"
+
+- **Prueba:** Facundo Caamaño tuvo un hijo natural, José Encarnación García, nacido hacia 1847 si la edad es exacta.
+- **Se deduce (por edad):** no es el Facundo hijo de Trinidad, que se casó en 1893.
+- **No prueba:** parentesco con José Encarnación Caamaño. Que el hijo se llame José Encarnación es solo una coincidencia de nombre para seguir.
+
+### 2. María Efigenia Caamaño × Juan Felipe Otálvarez: 29-I-1887 (ALTA; número dudoso)
+- Img 71, página 68, número 7 [?], 57 a lápiz. Imagen: 3QSQ-G9GZ-C9PX
+
+> "En la capilla de San Pedro apóstol, vulgo de Rioviejo a los veintinueve dias del mes de enero del año de mil ochocientos ochenta i siete: Yo el Presbítero Bernabé Trespalácios … desposé in facie ecclesiæ i dí las bendiciones nupciales a Juan Felipe Otálvarez, soltero, mayor de veintiun años, hijo [en blanco] de Basilio Otálvarez, difunto i [en blanco] con **María Efigenia Caamaño, soltera, [en blanco] hija [en blanco]**. Fueron testigos [en blanco] de que doi fe. Bernabé Trespalácios"
+
+- **El cura dejó en blanco los padres de ella.**
+- Expediente: grupo 100743844, img 13 y 14, páginas 10 y 11 (la partida cita 15 y 16), número 9, del 15-XII-1886, firmado el 19. Imagen: 3QS7-99GZ-CCTT. Dice: "ocurrieron Juan Felipe Otálvarez y la Señorita Efigenia Caamaño, solicitando los uniera en matrimonio…". Testigos: Maximiliano Jiménez T. y Faustino Morato. Ella firma "María Efigenia Caamaño". **Tampoco nombra a sus padres.**
+
+### 3. Marto [?] Caamaño × Manuela Josefa Díaz: 11-IV-1888 (nombre MEDIA; padres ALTA)
+- Img 90 y 91, páginas 87 y 88, número 28, 78 a lápiz. Regidor. Imágenes: 3QSQ-G9GZ-C91D y 3QSQ-G9GZ-C9B1
+- Extracto: "… [Marto?] Caamaño, mayor de edad, soltero, **hijo lejítimo de Policarpo Caamaño, difunto, i Tomasa Mejía**, con la Señora Manuela Josefa Díaz, mayor de edad, soltera, hija natural de Raimundo Redondo i Melchora de los Reyes Díaz [?], difuntos, esta última vecina de la ciudad de Mompós [?] i contrayentes feligreses de ésta…". Testigos: "Dimas Quiñones [?] i Dorotea Durán [?]".
+- Expediente: grupo 100743844, img 53 y 54, páginas 50 y 51 (la partida cita 61 y 62), número 33. Imágenes: 3QS7-99GZ-CC27 y 3QS7-99GZ-CCGF. Dice: "se presentaron los Señores Marto Caamaño y María Josefa Díaz, manifestando que hacen mas de diez años que viven en concubinato…". Testigos: Manuel Isabel Montesino y Dimas Quiñones. No nombra padres. También parece decir "Marto", lo que apoya esa lectura; puede ser abreviatura o variante de otro nombre. La novia figura como Manuela Josefa en la partida y María Josefa en el expediente.
+
+### 4. Nicolás Caamaño, de Rioviejo, como padre: 17-VIII-1889 (ALTA)
+- Img 107 y 108, páginas 114 y 115, número 47. Imágenes: 3QSQ-G9GZ-C9BV y 3QSQ-G9GZ-C91Q
+
+> "En la agregacion de Rioviejo a los diez i siete dias del mes de agosto del año de mil ochocientos ochenta i nueve… desposé in artículo mortis i por motivo de conciencia a Epifanio Vásquez, mayor de edad, natural del Banco, Departamento del Magdalena, hijo legítimo de Anastacio Vásquez i María de los Reyes Rocha difuntos, con María Matías Caña, mayor de edad, soltera, **hija natural de Nicolas Caamaño i Agustina Caña feligreses de la parroquia**. Fueron testigos, Pedro García i Sención Caña, sin haberlo presenciado el empleado civil respectivo por no hallarse en la agregacion"
+
+- Expediente: grupo 100743844, img 85 a 87, páginas 82 a 84. Repite que "Mª Matías Caña es hija natural de Nicolás Caamaño i Agustina Caña" y que la pareja llevaba veinte años viviendo junta. Testigos: Sabas Vides L. y Escolástico Jiménez. La img 85 no cargó; el resto se leyó.
+- **Se deduce:** si llevaban veinte años juntos en 1889, María Matías nació hacia 1855 o antes, y Nicolás ya era adulto entonces.
+
+### 5. Margarita Caamaño × Eliseo Romero: 16-II-1893 (ALTA)
+- Img 185, página 177, número 134, 184 a lápiz. Arenal, en la visita del obispo. Imagen: 3QSQ-G9GZ-C9R2
+
+> "… á Eliseo Romero hijo natural de Felipe Romero y María Celestina Herrera con **Margarita Caamaño hija lejítima de Pedro Francisco Caamaño y Agueda López**. Fueron padrinos Sebastian Ariza y Juana de la Rosa Sierra. De que doy fé."
+
+- Cita informaciones, páginas 180 y 181 (por leer).
+
+### 6. Rufino Caamaño × Gerónima Micaela Rojas: 9-IX-1893 (ALTA)
+- Img 194 y 195, páginas 186 y 187, número 150, 200 a lápiz. Regidor. Imágenes: 3QSQ-G9GZ-C9R1 y 3QSQ-G9GZ-C9T7
+
+> "… desposé in facie Eclesiae, y di bendiciones nupciales á **Rufino Caamaño natural y vecino de Regidor, é hijo legitimo de Policarpo Caamaño difunto y Tomasa Mejias**, con Geronima Micaela Rojas natural de Simaña y vecina de Regidor y é hija legitima de Gregorio Rojas y Dorotea Duque difuntos. Fueron padrinos o testigos del matrimonio Manuel Isabel Montecino y Polonia Ballesteros de Montecino. De todo lo cual doi fé. Bernabé Trespalácios"
+
+- **Prueba:** mismos padres que el de la sección 3, así que son hermanos. Policarpo ya había muerto en abril de 1888.
+- Cita informaciones, páginas 192 y 193 (por leer).
+
+### 7. Benjamín A. Caamaño × Dominga Castro: 4-X-1889, releída (ALTA)
+- Img 110 y 111, páginas 117 y 118. Imágenes: 3QSQ-G9GZ-C9BK y 3QSQ-G9GZ-C91L
+- **Corrección:** es la partida número **50** (100 a lápiz), no la "5ª" que dice el repositorio.
+- El margen se equivoca: pone "Benjamín A. Caamaño i Faustina J. Reales". El cuerpo es claro: "hijo legítimo de Manuel E. Caamaño i Faustina J. Reales, difunto el primero, con Dominga Castro".
+- El nombre de la testigo parece "Antonia López de Franco [?]"; el repositorio trae "Trellez?".
+- **Dato nuevo:** "así como el empleado político de allí, es decir el Regidor, Señor **Miguel Caamaño Soto**; todo a virtud de la delegacion otorgada, segun el telegrama que se agrega a la presente".
+  - Se deduce por el nombre que es el hijo de Trinidad y Damiana Soto, casado con Rudesinda Ranjel. La partida no dice que fuera pariente de Benjamín.
+- **Telegrama pegado en el libro**, img 112. Imagen: 3QSQ-G9GZ-C91M. El borde derecho está cortado.
+
+> "Telégrafos Nacionales. Número 10. Ocaña, 2 de Obre de 1889. Señor Presbítero Bernabé Trespalacios, B. Central. Apreciamos su saludo y lo autorizamos para que efectúe el matrimonio del Sr Benjamin A. Caamaño, por hallarse grave la compañera. [?] José, Obispo de Sta Marta"
+
+- En el libro de informaciones no hay expediente suyo donde tocaría por fecha: el número 57 es del 14-IX-1889 y el 58 del 14-X-1889.
+
+### 8. Miguel Caamaño Soto × Rudesinda Ranjel: 7-II-1874 (ALTA; folio dudoso)
+- Img 29 y 30, número 24, Rioviejo. Imagen: 3QSQ-G9GZ-C95F. **Fecha exacta nueva.** Padres ya conocidos: Trinidad Caamaño y Damiana Soto.
+- **Pista abierta:** "previa la información jurídica que por orden del Ilmo. señor Obispo… produje, cuyo expediente original remití a la Curia; consta del auto de once de diciembre último, que original se halla intercalado en el libro de informaciones matrimoniales a fojas diecinueve [?]".
+  - Un expediente así puede deberse a un impedimento de parentesco, pero la partida no dice el motivo.
+  - Ese libro de informaciones (1873) **no está en el catálogo de FamilySearch de Morales**, donde el más antiguo empieza en octubre de 1886. Habría que preguntar en la parroquia o buscar el original en la Curia de Santa Marta.
+
+### 9. Ya conocidas, releídas sin cambios
+- Trinidad Caamaño, 25-X-1891, img 149 y 150.
+- José Tomás Caamaño, 22-XI-1891, img 150 y 151.
+- Facundo Caamaño, hijo de Trinidad, × María Natividad Pérez, 21-II-1893, img 190 y 191, número 144. Imagen: 3QSQ-G9GZ-C9T8. Padrinos: Sábas Vides y María Inés Aistán.
+
+### 10. Estado de la pregunta
+Siguen las dos parejas de Rioviejo como posibles padres de Manuel E., ninguna probada: José Encarnación Caamaño × María Pantaleona Rodríguez, y Manuel Antonio Caamaño × Raimunda Mesa. También pudo ser hijo de otra pareja. Nada en este libro habla de Galicia.
+
+### 11. Registro de la búsqueda
+**Leídas las 199 imágenes a ojo**, buscando novios, padres, testigos y padrinos. Img 1 a 3 y 199 son cubiertas u hojas en blanco.
+- **Difícil de leer:** img 19 (página 16), mitad superior, con tinta pasada del otro lado; el novio parece Tadeo Barbosa [?].
+- **Páginas no filmadas:** 188 y 189, entre las img 195 y 196. Faltan las partidas 151 a 153, de septiembre de 1893 a enero de 1894. Podría haber un Caamaño ahí.
+- Las img 138 a 146 repiten las páginas 130 a 138. La numeración salta de la 88 a la 99 sin que falten hojas.
+- **Hueco grande:** septiembre de 1883 a noviembre de 1886, sin ninguna partida (cambio de cura).
+- Sin partidas también: junio a diciembre de 1869; enero a marzo, mayo a julio y septiembre a noviembre de 1870; octubre a diciembre de 1871; varios meses de 1877; mayo a agosto de 1879; todo 1880; diciembre de 1886; marzo de 1888; abril, mayo y agosto de 1893.
+
+**Límite del método:** lectura a tamaño de página, ampliando solo las partidas con Caamaño y las dudosas. El libro empieza en 1868, así que no alcanza las bodas de la generación de los padres de Manuel.
+
+---
+
+## El Banco, Mompós, Norosí y Chiscas: otras partidas leídas en imagen (v44)
+
+Extractos de la auditoría del 26 de diciembre de 2026, salvo donde dice octubre. Lo que solo se vio en índice no está aquí ni en el árbol.
+
+| Fecha y lugar | Qué dice | Id | Imagen |
+|---|---|---|---|
+| Chiscas (Boyacá), 26-VI-1701 | Ygnatio Camaño, padrino de Juan, hijo de Pascual Frasquito [?] y María. Firma fray Bartolomé Ortiz | col068 | https://www.familysearch.org/ark:/61903/3:1:9Q97-YMPZ-KT4 |
+| Mompós, 22-IX-1808 | Juliana Pastora Camaño, madre de José Francisco, hijo legítimo de José María Ezequiel Mier, nacido el 17 | col060-062 | https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-GKXX |
+| Mompós, 14-X-1844 (octubre) | Socorro Camaño, madrina con Bonifacio Albino | col067 | https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9JC-G9MG-5 |
+| Mompós, 8-II-1846 (octubre) | María Polonia, hija legítima de Félix Ca[maño?] y Petrona Díaz; abuela paterna Emeteria Camaño | col063-066 | https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-T7LV |
+| El Banco, 5-III-1847 | Entierro de Hipólita, hija legítima de Andrés López y María Ramona Camaño, "ambos vecinos de esta" | col056-058 | https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9HD-G |
+| El Banco, 20-VIII-1849 | Nicolasa Camaño, "n[atural] de Rio-vi[ejo] y de este vecindario", con Juan Sala | col046-050 | https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97R-6 |
+| El Banco, 16-I-1850 | Manuel Camaño, in artículo mortis, con Martina Vergara, "vecinos de esta". Testigos Melchor Camaño y Narciso Galezo [?] | col051-052 | https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9WK-D |
+| El Banco, 20-V-1850 | Entierro de Ángela, párvula, hija legítima de Manuel Camaño y Pabla Sierra [?] | col053-055 | https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9H7-C |
+| El Banco, 9-X-1863 | Entierro de Timotea Camaño, adulta, viuda, vecina | col059 | https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9HH-F |
+| Norosí, 3-X-1870 | Justa Rufina, nacida el 19-VII, hija natural de Melchor Camaño y Jacinta Olave; abuelos paternos Pedro Francisco Camaño y Donata Graterón. Copia posterior del libro | col041-045 | https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494V-3 |
+
+De los matrimonios de Morales entraron: Arenal, col020-027; Regidor, col028-033; Rioviejo, col034-039. María Inés Aistán, esposa de Matías, es col040.

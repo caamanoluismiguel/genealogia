@@ -129,10 +129,17 @@
       "lastName": "Caamaño Soto",
       "gender": "male",
       "birthPlace": "Rioviejo, Bolívar, Colombia",
-      "events": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1874-02-07",
+          "place": "Rioviejo, Bolívar, Colombia",
+          "description": "Con Rudesinda Rangel"
+        }
+      ],
       "migrations": [],
       "source": "modern",
-      "notes": "Matrimonio en Morales hacia 1873-1874 (libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894', img 29-30/199, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C95F): 'Miguel Caamaño Soto, soltero, natural i domiciliario de la misma agregación [Rioviejo]… hijo legítimo de los señores Trinidad Caamaño i Damiana Soto, con Rudesinda Ranjel natural de la parroquia del Banco… hija legítima de los señores Pedro Pablo Ranjel, difunto, i Faustina Reales'. La partida siguiente es de febrero de 1874. Hermano de Matías y de José Tomás Caamaño Soto. Su suegra Faustina Reales es la misma de Manuel E. Caamaño (col003): su esposa Rudesinda era media hermana de Benjamín. v42: fusionado con fs072 (el registro nuevo). Antes colgaba de p001 José Tomás (tradición); la partida de boda lo hace hijo de Trinidad y Damiana.  [MERGE 2026-04-13: unified with duplicate p176 from bridging analysis. Original notes from p176: Padre de Jacob Caamaño. Casado con Rudecinda Rangel. FamilySearch.] v42: un registro indexado de Rudesinda Rangel la casa con 'Miguel Caamaño Soto' y menciona a Damiana Soto: Miguel sería hijo de Trinidad Caamaño y Damiana Soto (fs022/fs023). Sin imagen leída.",
+      "notes": "Matrimonio en Rioviejo el 7-II-1874, número 24 (libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894', img 29-30/199, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C95F): 'Miguel Caamaño Soto, soltero, natural i domiciliario de la misma agregación [Rioviejo]… hijo legítimo de los señores Trinidad Caamaño i Damiana Soto, con Rudesinda Ranjel natural de la parroquia del Banco… hija legítima de los señores Pedro Pablo Ranjel, difunto, i Faustina Reales'. Hermano de Matías y de José Tomás Caamaño Soto. Su suegra Faustina Reales es la misma de Manuel E. Caamaño (col003): su esposa Rudesinda era media hermana de Benjamín. v42: fusionado con fs072 (el registro nuevo). Antes colgaba de p001 José Tomás (tradición); la partida de boda lo hace hijo de Trinidad y Damiana.  [MERGE 2026-04-13: unified with duplicate p176 from bridging analysis. Original notes from p176: Padre de Jacob Caamaño. Casado con Rudecinda Rangel. FamilySearch.] v42: un registro indexado de Rudesinda Rangel la casa con 'Miguel Caamaño Soto' y menciona a Damiana Soto: Miguel sería hijo de Trinidad Caamaño y Damiana Soto (fs022/fs023). v44: partida releída en la imagen el 2026-12-26. Antes de la boda el obispo pidió una información jurídica y el original se envió a la Curia; la partida no dice el motivo. Ese expediente podría hablar de un parentesco, pero no está en FamilySearch. Un Miguel Caamaño Soto, regidor de la Estación Santander, presenció en 1889 la boda de Benjamín (p013); por el nombre parece ser él.",
       "certainty": "proven",
       "certaintyReason": "Primary record (FamilySearch full-text transcript + image)",
       "birthDate": "~1850"
@@ -143,7 +150,7 @@
       "lastName": "Rangel Reales",
       "gender": "female",
       "birthPlace": "El Banco, Magdalena, Colombia",
-      "notes": "Hija legítima de Pedro Pablo Rangel (difunto hacia 1874) y Faustina Reales, natural de El Banco. Casó con Miguel Caamaño Soto en Morales hacia 1873-1874 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C95F). Probable media hermana de Benjamín A. Caamaño y de Felicia Eleutina por parte de madre. Variantes del nombre: Ruthesinda, Rudecinda, Ranjel. v42: fusionada con col004. Esposa de Miguel Caamaño Soto. [MERGE 2026-04-13: unified with duplicate p177 from bridging analysis. Original notes from p177: Esposa de Miguel Caamaño. Madre de Jacob. FamilySearch.]",
+      "notes": "Hija legítima de Pedro Pablo Rangel (difunto hacia 1874) y Faustina Reales, natural de El Banco. Casó con Miguel Caamaño Soto en Rioviejo el 7-II-1874 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C95F). Probable media hermana de Benjamín A. Caamaño y de Felicia Eleutina por parte de madre. Variantes del nombre: Ruthesinda, Rudecinda, Ranjel. v42: fusionada con col004. Esposa de Miguel Caamaño Soto. [MERGE 2026-04-13: unified with duplicate p177 from bridging analysis. Original notes from p177: Esposa de Miguel Caamaño. Madre de Jacob. FamilySearch.]",
       "events": [],
       "migrations": [],
       "source": "modern",
@@ -203,10 +210,17 @@
       "lastName": "Caamaño Reales",
       "gender": "male",
       "birthPlace": "El Banco, Magdalena, Colombia",
-      "events": [],
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1889-10-04",
+          "place": "Estación Santander (parroquia de Morales), Colombia",
+          "description": "Con Dominga Castro"
+        }
+      ],
       "migrations": [],
       "source": "modern",
-      "notes": "Benjamín A. Caamaño. matrimonio de Benjamín A. Caamaño y Dominga Castro, Estación Santander (parroquia de Morales), 4-X-1889, libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894' img 110/199 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BK): 'hijo legítimo de Manuel E. Caamaño i Faustina J. Reales, difunto el primero', casado con Dominga Castro, hija de Antonino Castro y Emilia Erazo. v42: su padre es Manuel E. Caamaño (col003), NO José Tomás Caamaño Soto como decía la tradición oral. Hijos bautizados en El Banco: Emilio (1891), Justina Lucía (1893), Benjamín (1896), Camilo Antonio (1898), Néstor Daniel (1901), Manuel J. Un 'B. A. Caamaño' vendía en El Banco en 1898 (El Autonomista n.° 47-55). Nacimiento sin documentar (antes de 1869; su bautismo no aparece en el índice de El Banco 1858-1869). v42: índice de la notaría de El Banco (hacia 1895): 'Basilia Hernández vende a Benjamín Caamaño una plantación de cacao y plátano con rastrojos y rancho pajizo', heredada de Silverio Hernández, en el sitio de 'Las Bonitas' en el río Lebrija (Santander), por $540 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSW9-MSK3-Y). Cuatro de sus hijos estudiaron en el Colegio del Rosario de Bogotá (Manuel Felipe, Emilio, Benjamín y Camilo). Pistas sin abrir: padrino en Puerto Wilches (1891) y testigo de boda en San Martín de Loba (1910-1919). v42: en agosto de 1869 su padre le donó una casa en El Banco a él y a Felicia, 'hijos naturales menores' (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSW9-MSLC-N). Su media hermana Rudesinda Rangel se casó con Miguel Caamaño Soto, hijo de Trinidad. v42: ningún documento da su lugar de nacimiento; El Banco es probable, no probado.",
+      "notes": "Benjamín A. Caamaño. matrimonio de Benjamín A. Caamaño y Dominga Castro, Estación Santander (parroquia de Morales), 4-X-1889, libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894' img 110/199 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BK): 'hijo legítimo de Manuel E. Caamaño i Faustina J. Reales, difunto el primero', casado con Dominga Castro, hija de Antonino Castro y Emilia Erazo. v42: su padre es Manuel E. Caamaño (col003), NO José Tomás Caamaño Soto como decía la tradición oral. Hijos bautizados en El Banco: Emilio (1891), Justina Lucía (1893), Benjamín (1896), Camilo Antonio (1898), Néstor Daniel (1901), Manuel J. Un 'B. A. Caamaño' vendía en El Banco en 1898 (El Autonomista n.° 47-55). Nacimiento sin documentar (antes de 1869; su bautismo no aparece en el índice de El Banco 1858-1869). v42: índice de la notaría de El Banco (hacia 1895): 'Basilia Hernández vende a Benjamín Caamaño una plantación de cacao y plátano con rastrojos y rancho pajizo', heredada de Silverio Hernández, en el sitio de 'Las Bonitas' en el río Lebrija (Santander), por $540 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSW9-MSK3-Y). Cuatro de sus hijos estudiaron en el Colegio del Rosario de Bogotá (Manuel Felipe, Emilio, Benjamín y Camilo). Pistas sin abrir: padrino en Puerto Wilches (1891) y testigo de boda en San Martín de Loba (1910-1919). v42: en agosto de 1869 su padre le donó una casa en El Banco a él y a Felicia, 'hijos naturales menores' (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSW9-MSLC-N). Su media hermana Rudesinda Rangel se casó con Miguel Caamaño Soto, hijo de Trinidad. v42: ningún documento da su lugar de nacimiento; El Banco es probable, no probado. v44: partida de la boda releída en la imagen el 2026-12-26: es la número 50, sigue en la img 111 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91L). En la img 112 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91M) está pegado el telegrama del obispo de Santa Marta, del 2-X-1889, que autorizó el matrimonio 'por hallarse grave la compañera'. Lo presenció el regidor del lugar, 'Señor Miguel Caamaño Soto', que por el nombre parece ser el hijo de Trinidad (p008); la partida no dice que fueran parientes.",
       "certainty": "proven",
       "certaintyReason": "Primary record images read (FamilySearch)",
       "birthDate": "<1870"
@@ -6527,7 +6541,7 @@
         }
       ],
       "migrations": [],
-      "notes": "PADRE DOCUMENTADO DE BENJAMÍN (p013). Fuentes leídas en imagen el 2026-10-14: (1) matrimonio de Benjamín A. Caamaño y Dominga Castro, Estación Santander (parroquia de Morales), 4-X-1889, libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894' img 110/199 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BK): 'Benjamín A. Caamaño, hijo legítimo de Manuel E. Caamaño i Faustina J. Reales, difunto el primero'. (2) matrimonio in artículo mortis de Manuel Camaño y Faustina Reales, El Banco, 3-X-1869, film 004001320 elem. 14 img 38-39 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97B-D): 'casé in artículo mortis a Manuel Camaño natural de Rioviejo con Faustina Reales natural y vecina de esta'. (3) entierro de Manuel Camaño, El Banco, [8?]-X-1869, Defunciones 1843-1916 img 82/145 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9Q5-R): 'Manuel Camaño adulto casado natural de Rioviejo y vecino de esta'. Nació en Rioviejo, el mismo pueblo de Trinidad Caamaño (fs022) y Damiana Soto. Posible pariente de Trinidad (hijo, hermano, sobrino o primo), SIN PROBAR: ninguna de las tres partidas nombra a sus padres. Nacimiento antes de 1845 estimado por su hija Felicia (1864). Ver docs/BRECHA-COLOMBIA-2026-10.md. v42: el 30-VIII-1869, en la notaría de El Banco, 'Manuel Camaño hace donación de una casa a sus hijos naturales menores Benjamín i Felicia habidos en Faustina Reales' (índice de la notaría, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSW9-MSLC-N). Un mes después se casó in artículo mortis. Con la boda in artículo mortis Benjamín y Felicia quedaron legitimados (legitimatio per subsequens matrimonium), lo que supone que Pedro Pablo Rangel, primer esposo de Faustina, ya había muerto cuando ellos nacieron. Su nieto Manuel Felipe (p019, documentado en el Rosario) lleva su nombre. v43: SUS PADRES SIGUEN SIN DOCUMENTO. Hay dos parejas de Rioviejo que pudieron serlo, ninguna probada: José Encarnación Caamaño y María Pantaleona Rodríguez (col006 y col007, padres de Trinidad), y Manuel Antonio Caamaño y Raimunda Mesa (col011 y col012, padres de Gregoria). También pudo ser hijo de otra pareja. Los entierros de Morales de 1868 a mayo de 1883, leídos a ojo el 2026-12-26, no nombran a sus padres ni a un hermano suyo."
+      "notes": "PADRE DOCUMENTADO DE BENJAMÍN (p013). Fuentes leídas en imagen el 2026-10-14: (1) matrimonio de Benjamín A. Caamaño y Dominga Castro, Estación Santander (parroquia de Morales), 4-X-1889, libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894' img 110/199 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BK): 'Benjamín A. Caamaño, hijo legítimo de Manuel E. Caamaño i Faustina J. Reales, difunto el primero'. (2) matrimonio in artículo mortis de Manuel Camaño y Faustina Reales, El Banco, 3-X-1869, film 004001320 elem. 14 img 38-39 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97B-D): 'casé in artículo mortis a Manuel Camaño natural de Rioviejo con Faustina Reales natural y vecina de esta'. (3) entierro de Manuel Camaño, El Banco, [8?]-X-1869, Defunciones 1843-1916 img 82/145 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9Q5-R): 'Manuel Camaño adulto casado natural de Rioviejo y vecino de esta'. Nació en Rioviejo, el mismo pueblo de Trinidad Caamaño (fs022) y Damiana Soto. Posible pariente de Trinidad (hijo, hermano, sobrino o primo), SIN PROBAR: ninguna de las tres partidas nombra a sus padres. Nacimiento antes de 1845 estimado por su hija Felicia (1864). Ver docs/BRECHA-COLOMBIA-2026-10.md. v42: el 30-VIII-1869, en la notaría de El Banco, 'Manuel Camaño hace donación de una casa a sus hijos naturales menores Benjamín i Felicia habidos en Faustina Reales' (índice de la notaría, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSW9-MSLC-N). Un mes después se casó in artículo mortis. Con la boda in artículo mortis Benjamín y Felicia quedaron legitimados (legitimatio per subsequens matrimonium), lo que supone que Pedro Pablo Rangel, primer esposo de Faustina, ya había muerto cuando ellos nacieron. Su nieto Manuel Felipe (p019, documentado en el Rosario) lleva su nombre. v43: SUS PADRES SIGUEN SIN DOCUMENTO. Hay dos parejas de Rioviejo que pudieron serlo, ninguna probada: José Encarnación Caamaño y María Pantaleona Rodríguez (col006 y col007, padres de Trinidad), y Manuel Antonio Caamaño y Raimunda Mesa (col011 y col012, padres de Gregoria). También pudo ser hijo de otra pareja. Los entierros de Morales de 1868 a mayo de 1883, leídos a ojo el 2026-12-26, no nombran a sus padres ni a un hermano suyo. v44: los matrimonios de Morales 1868-1894, leídos a ojo completos (199 imágenes), tampoco nombran a sus padres. En El Banco vivía Nicolasa Camaño (col046), también de Rioviejo, casada allí en 1849: posible pariente, sin probar. Hay otros registros de un Manuel Camaño en El Banco en 1850 (col051 y col053); no se sabe si es él."
     },
     {
       "id": "fs071",
@@ -6555,7 +6569,7 @@
       "gender": "male",
       "certainty": "proven",
       "certaintyReason": "Primary record (FamilySearch full-text transcript + image)",
-      "notes": "Primer esposo de Faustina Reales y padre de Rudesinda Rangel. Ya difunto en la boda de su hija, hacia 1873-1874 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C95F)."
+      "notes": "Primer esposo de Faustina Reales y padre de Rudesinda Rangel. Ya difunto en la boda de su hija, el 7-II-1874 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C95F)."
     },
     {
       "events": [],
@@ -6646,7 +6660,7 @@
         }
       ],
       "migrations": [],
-      "notes": "Hijo de Trinidad Caamaño (fs022) y Damiana Soto (fs023). Fuente: su matrimonio en Rioviejo, 21-II-1893, partida 144 (número de lectura dudosa; 194 a lápiz), libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894' (Morales, grupo 100743845), img 190-191 de 199 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9T8): viudo, 'hijo legitimo de Trinidad Caamaño y Damiana Soto', con María Natividad Pérez. Imagen leída el 2026-12-26. La transcripción es parcial: no recoge el nombre de su primera esposa ni su edad."
+      "notes": "Hijo de Trinidad Caamaño (fs022) y Damiana Soto (fs023). Fuente: su matrimonio en Rioviejo, 21-II-1893, partida 144 (194 a lápiz), libro 'Matrimonios: San Sebastián de Las Palmas 1868-1894' (Morales, grupo 100743845), img 190-191 de 199 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9T8): viudo, 'hijo legitimo de Trinidad Caamaño y Damiana Soto', con María Natividad Pérez. Imagen leída el 2026-12-26. La transcripción es parcial: no recoge el nombre de su primera esposa ni su edad. Padrinos: Sábas Vides y María Inés Aistán, que por el nombre parece ser la esposa de su hermano Matías."
     },
     {
       "id": "col010",
@@ -6814,7 +6828,7 @@
         }
       ],
       "migrations": [],
-      "notes": "Fuente: su entierro en Rioviejo, 1-I-1898, partida 244, libro de defunciones de Morales, vol. 2 (grupo 100743838), img 142 de 165, a continuación de la partida de Matías Caamaño (fs071): casada con Ventura Otálvares, natural de la agregación. SIN VÍNCULO: la partida no nombra a sus padres."
+      "notes": "Fuente: su entierro en Rioviejo, 1-I-1898, partida 244, libro de defunciones de Morales, vol. 2 (grupo 100743838), img 142 de 165 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C3ZW), a continuación de la partida de Matías Caamaño (fs071): casada con Ventura Otálvares, natural de la agregación. SIN VÍNCULO: la partida no nombra a sus padres."
     },
     {
       "id": "col019",
@@ -6827,6 +6841,802 @@
       "events": [],
       "migrations": [],
       "notes": "Esposo de Felipa Caamaño (col018). Fuente: entierro de ella, Rioviejo, 1-I-1898, partida 244, libro de defunciones de Morales, vol. 2 (grupo 100743838), img 142 de 165."
+    },
+    {
+      "id": "col020",
+      "firstName": "Facundo",
+      "lastName": "Caamaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Caamaño de Arenal, adulto a mediados del siglo XIX. Fuente: boda de su hijo José Encarnación García, Arenal, 2-IX-1879, matrimonios de Morales 1868-1894 (grupo 100743845), img 50 de 199, número 3 de 1879 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C955): 'hijo natural de Facundo Caamaño y María Manuela García, de esta naturaleza y vecindad, ya difunta'. Imagen leída el 2026-12-26. Por la edad del hijo (32 años en 1879), ya era adulto hacia 1847: no es el Facundo hijo de Trinidad (col009), que se casó en 1893. La partida no nombra a sus padres. Que llamara José Encarnación a su hijo coincide con el nombre del padre de Trinidad (col006); es una pista, no una prueba. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col021",
+      "firstName": "María Manuela",
+      "lastName": "García",
+      "gender": "female",
+      "deathDate": "<1879-09-02",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Madre de José Encarnación García, hijo natural de Facundo Caamaño. Ya difunta en 1879. Fuente: boda de su hijo José Encarnación García, Arenal, 2-IX-1879, matrimonios de Morales 1868-1894 (grupo 100743845), img 50 de 199, número 3 de 1879 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C955): 'hijo natural de Facundo Caamaño y María Manuela García, de esta naturaleza y vecindad, ya difunta'. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col022",
+      "firstName": "José Encarnación",
+      "lastName": "García",
+      "gender": "male",
+      "birthDate": "~1847",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1879-09-02",
+          "place": "Arenal, Bolívar, Colombia",
+          "description": "In artículo mortis, con Juana Agustina Peña"
+        }
+      ],
+      "migrations": [],
+      "notes": "Hijo natural de Facundo Caamaño y María Manuela García; lleva el apellido de la madre. Fuente: boda de su hijo José Encarnación García, Arenal, 2-IX-1879, matrimonios de Morales 1868-1894 (grupo 100743845), img 50 de 199, número 3 de 1879 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C955). Se casó in artículo mortis a los 32 años. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col023",
+      "firstName": "Juana Agustina",
+      "lastName": "Peña",
+      "gender": "female",
+      "birthDate": "~1851",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1879-09-02",
+          "place": "Arenal, Bolívar, Colombia",
+          "description": "Con José Encarnación García"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposa de José Encarnación García. De 28 años en 1879, hija natural de Patricio Peña y Marta Sierra. Fuente: boda de su hijo José Encarnación García, Arenal, 2-IX-1879, matrimonios de Morales 1868-1894 (grupo 100743845), img 50 de 199, número 3 de 1879 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C955). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col024",
+      "firstName": "Pedro Francisco",
+      "lastName": "Caamaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Fuente: boda de su hija Margarita, Arenal, 16-II-1893, matrimonios de Morales 1868-1894 (grupo 100743845), img 185 de 199, número 134 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R2): 'Margarita Caamaño hija lejítima de Pedro Francisco Caamaño y Agueda López'. Imagen leída el 2026-12-26. La partida no nombra a sus padres. En Norosí hay otro registro de un Pedro Francisco Camaño, casado con Donata Graterón: el mismo nombre no basta para decir que sean la misma persona. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col025",
+      "firstName": "Águeda",
+      "lastName": "López",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Esposa de Pedro Francisco Caamaño y madre de Margarita. Fuente: boda de su hija Margarita, Arenal, 16-II-1893, matrimonios de Morales 1868-1894 (grupo 100743845), img 185 de 199, número 134 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R2). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col026",
+      "firstName": "Margarita",
+      "lastName": "Caamaño López",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1893-02-16",
+          "place": "Arenal, Bolívar, Colombia",
+          "description": "Con Eliseo Romero"
+        }
+      ],
+      "migrations": [],
+      "notes": "Fuente: su boda en Arenal, durante la visita del obispo, 16-II-1893, matrimonios de Morales 1868-1894 (grupo 100743845), img 185 de 199, número 134 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R2): 'Eliseo Romero hijo natural de Felipe Romero y María Celestina Herrera con Margarita Caamaño hija lejítima de Pedro Francisco Caamaño y Agueda López'. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col027",
+      "firstName": "Eliseo",
+      "lastName": "Romero",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1893-02-16",
+          "place": "Arenal, Bolívar, Colombia",
+          "description": "Con Margarita Caamaño"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposo de Margarita Caamaño. Hijo natural de Felipe Romero y María Celestina Herrera. Fuente: su boda en Arenal, 16-II-1893 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R2). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col028",
+      "firstName": "Policarpo",
+      "lastName": "Caamaño",
+      "gender": "male",
+      "deathDate": "<1888-04-11",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Caamaño de Regidor, muerto antes de abril de 1888. Fuentes: boda en Regidor, 11-IV-1888, matrimonios de Morales 1868-1894 (grupo 100743845), img 90-91 de 199, número 28 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91D, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9B1), y boda en Regidor, 9-IX-1893, matrimonios de Morales 1868-1894 (grupo 100743845), img 194-195 de 199, número 150 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R1, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9T7), de sus dos hijos: 'hijo legitimo de Policarpo Caamaño difunto y Tomasa Mejias'. Imagen leída el 2026-12-26. Ninguna partida nombra a sus padres. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col029",
+      "firstName": "Tomasa",
+      "lastName": "Mejía",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Esposa de Policarpo Caamaño, madre de Marto y Rufino. El apellido aparece como 'Mejía' (1888) y 'Mejias' (1893). Fuentes: boda en Regidor, 11-IV-1888, matrimonios de Morales 1868-1894 (grupo 100743845), img 90-91 de 199, número 28 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91D, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9B1), y boda en Regidor, 9-IX-1893, matrimonios de Morales 1868-1894 (grupo 100743845), img 194-195 de 199, número 150 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R1, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9T7). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col030",
+      "firstName": "Marto [?]",
+      "lastName": "Caamaño Mejía",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch); first name reading uncertain",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1888-04-11",
+          "place": "Regidor, Bolívar, Colombia",
+          "description": "Con Manuela Josefa Díaz"
+        }
+      ],
+      "migrations": [],
+      "notes": "Fuente: su boda en Regidor, 11-IV-1888, matrimonios de Morales 1868-1894 (grupo 100743845), img 90-91 de 199, número 28 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91D, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9B1): 'hijo lejítimo de Policarpo Caamaño, difunto, i Tomasa Mejía, con la Señora Manuela Josefa Díaz'. Imagen leída el 2026-12-26. El nombre 'Marto' es de lectura dudosa; el expediente previo (grupo 100743844, img 53-54, https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-CC27) también parece decir 'Marto' y dice que la pareja llevaba más de diez años viviendo junta. Hermano de Rufino."
+    },
+    {
+      "id": "col031",
+      "firstName": "Manuela Josefa",
+      "lastName": "Díaz",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1888-04-11",
+          "place": "Regidor, Bolívar, Colombia",
+          "description": "Con Marto [?] Caamaño"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposa de Marto [?] Caamaño. Hija natural de Raimundo Redondo y Melchora de los Reyes Díaz [?]. En el expediente previo figura como María Josefa. Fuente: su boda en Regidor, 11-IV-1888, matrimonios de Morales 1868-1894 (grupo 100743845), img 90-91 de 199, número 28 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91D, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9B1). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col032",
+      "firstName": "Rufino",
+      "lastName": "Caamaño Mejía",
+      "gender": "male",
+      "birthPlace": "Regidor, Bolívar, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1893-09-09",
+          "place": "Regidor, Bolívar, Colombia",
+          "description": "Con Gerónima Micaela Rojas"
+        }
+      ],
+      "migrations": [],
+      "notes": "Fuente: su boda en Regidor, 9-IX-1893, matrimonios de Morales 1868-1894 (grupo 100743845), img 194-195 de 199, número 150 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R1, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9T7): 'Rufino Caamaño natural y vecino de Regidor, é hijo legitimo de Policarpo Caamaño difunto y Tomasa Mejias, con Geronima Micaela Rojas'. Imagen leída el 2026-12-26. Hermano de Marto."
+    },
+    {
+      "id": "col033",
+      "firstName": "Gerónima Micaela",
+      "lastName": "Rojas",
+      "gender": "female",
+      "birthPlace": "Simaña, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1893-09-09",
+          "place": "Regidor, Bolívar, Colombia",
+          "description": "Con Rufino Caamaño"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposa de Rufino Caamaño. Natural de Simaña y vecina de Regidor, hija legítima de Gregorio Rojas y Dorotea Duque. Fuente: su boda en Regidor, 9-IX-1893, matrimonios de Morales 1868-1894 (grupo 100743845), img 194-195 de 199, número 150 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9R1, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9T7). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col034",
+      "firstName": "Nicolás",
+      "lastName": "Caamaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Caamaño de Rioviejo, adulto a mediados del siglo XIX. Fuente: boda de su hija María Matías Caña, Rioviejo, 17-VIII-1889, matrimonios de Morales 1868-1894 (grupo 100743845), img 107-108 de 199, número 47 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BV, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91Q): 'hija natural de Nicolas Caamaño i Agustina Caña feligreses de la parroquia'. Imagen leída el 2026-12-26. El expediente previo dice que la hija llevaba veinte años viviendo con su esposo, así que ella nació hacia 1855 o antes. Las partidas no nombran a los padres de él. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col035",
+      "firstName": "Agustina",
+      "lastName": "Caña",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Madre de María Matías Caña, hija natural de Nicolás Caamaño. Fuente: boda de su hija María Matías Caña, Rioviejo, 17-VIII-1889, matrimonios de Morales 1868-1894 (grupo 100743845), img 107-108 de 199, número 47 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BV, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C91Q). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col036",
+      "firstName": "María Matías",
+      "lastName": "Caña",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1889-08-17",
+          "place": "Rioviejo, Bolívar, Colombia",
+          "description": "In artículo mortis, con Epifanio Vásquez"
+        }
+      ],
+      "migrations": [],
+      "notes": "Hija natural de Nicolás Caamaño y Agustina Caña; lleva el apellido de la madre. Fuente: su boda en Rioviejo, in artículo mortis, 17-VIII-1889 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BV): 'hija natural de Nicolas Caamaño i Agustina Caña feligreses de la parroquia'. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col037",
+      "firstName": "Epifanio",
+      "lastName": "Vásquez",
+      "gender": "male",
+      "birthPlace": "El Banco, Magdalena, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1889-08-17",
+          "place": "Rioviejo, Bolívar, Colombia",
+          "description": "In artículo mortis, con María Matías Caña"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposo de María Matías Caña. Natural de El Banco, hijo legítimo de Anastacio Vásquez y María de los Reyes Rocha. Fuente: su boda en Rioviejo, 17-VIII-1889 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9BV). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col038",
+      "firstName": "María Efigenia",
+      "lastName": "Caamaño",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1887-01-29",
+          "place": "Rioviejo, Bolívar, Colombia",
+          "description": "Con Juan Felipe Otálvarez"
+        }
+      ],
+      "migrations": [],
+      "notes": "Fuente: su boda en Rioviejo, 29-I-1887, matrimonios de Morales 1868-1894 (grupo 100743845), img 71 de 199, número 7 [?] (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9PX), con Juan Felipe Otálvarez. Imagen leída el 2026-12-26. SIN VÍNCULO: el cura dejó en blanco los nombres de sus padres, y el expediente previo (15-XII-1886, grupo 100743844, img 13-14, https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-CCTT), que ella firma, tampoco los nombra."
+    },
+    {
+      "id": "col039",
+      "firstName": "Juan Felipe",
+      "lastName": "Otálvarez",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1887-01-29",
+          "place": "Rioviejo, Bolívar, Colombia",
+          "description": "Con María Efigenia Caamaño"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposo de María Efigenia Caamaño. Hijo de Basilio Otálvarez, difunto; el nombre de su madre quedó en blanco. Fuente: su boda en Rioviejo, 29-I-1887, matrimonios de Morales 1868-1894 (grupo 100743845), img 71 de 199, número 7 [?] (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9PX). Imagen leída el 2026-12-26. El apellido coincide con el de Ventura Otálvares (col019), esposo de Felipa Caamaño; no hay parentesco documentado."
+    },
+    {
+      "id": "col040",
+      "firstName": "María Inés",
+      "lastName": "Aistán",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Esposa de Matías Caamaño Soto (fs071). Fuente: entierro de él, Rioviejo, 25-XII-1897 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C3Z3): 'casado con la Señora Inés Aistán'. En 1893 una María Inés Aistán fue madrina de la boda de Facundo Caamaño Soto (col009), hermano de Matías (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C9T8); por el nombre y la familia parece ser ella."
+    },
+    {
+      "id": "col041",
+      "firstName": "Pedro Francisco",
+      "lastName": "Camaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Fuente: bautismo de Justa Rufina, Norosí, 3-X-1870, bautismos de Morales, apéndice (grupo 100743827), img 158 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494V-3), copia posterior del libro, que lo nombra como abuelo paterno, con Donata Graterón. Imagen leída el 2026-12-26. En Arenal hay otro registro de un Pedro Francisco Caamaño, casado con Águeda López: el mismo nombre no basta para decir que sean la misma persona. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col042",
+      "firstName": "Donata",
+      "lastName": "Graterón",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Esposa o pareja de Pedro Francisco Camaño y madre de Melchor. Fuente: bautismo de Justa Rufina, Norosí, 3-X-1870, bautismos de Morales, apéndice (grupo 100743827), img 158 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494V-3), copia posterior del libro. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col043",
+      "firstName": "Melchor",
+      "lastName": "Camaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Vecino de Norosí. Fuente: bautismo de Justa Rufina, Norosí, 3-X-1870, bautismos de Morales, apéndice (grupo 100743827), img 158 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494V-3), copia posterior del libro: padre de Justa Rufina con Jacinta Olave. Imagen leída el 2026-12-26. Un Melchor Camaño fue testigo de la boda de Manuel Camaño y Martina Vergara en El Banco, en enero de 1850 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9WK-D); puede ser él, sin probar. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col044",
+      "firstName": "Jacinta",
+      "lastName": "Olave",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Madre de Justa Rufina, hija natural de Melchor Camaño. Vecina de Norosí. Fuente: bautismo de Justa Rufina, Norosí, 3-X-1870, bautismos de Morales, apéndice (grupo 100743827), img 158 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494V-3), copia posterior del libro. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col045",
+      "firstName": "Justa Rufina",
+      "lastName": "Camaño Olave",
+      "gender": "female",
+      "birthDate": "1870-07-19",
+      "birthPlace": "Norosí, Bolívar, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "baptism",
+          "date": "1870-10-03",
+          "place": "Norosí, Bolívar, Colombia",
+          "description": "Nacida el 19 de julio"
+        }
+      ],
+      "migrations": [],
+      "notes": "Hija natural de Melchor Camaño y Jacinta Olave. Abuelos paternos: Pedro Francisco Camaño y Donata Graterón. Fuente: su bautismo de Justa Rufina, Norosí, 3-X-1870, bautismos de Morales, apéndice (grupo 100743827), img 158 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494V-3), copia posterior del libro. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col046",
+      "firstName": "Nicolasa",
+      "lastName": "Camaño",
+      "gender": "female",
+      "birthPlace": "Rioviejo, Bolívar, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1849-08-20",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Con Juan Sala"
+        }
+      ],
+      "migrations": [],
+      "notes": "Caamaño de Rioviejo que vivió en El Banco en los mismos años que Manuel E. Caamaño (col003). Fuente: su boda en El Banco, 20-VIII-1849, matrimonios de El Banco, img 21 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97R-6), con Juan Sala: 'n[atural] de Rio-vi[ejo] y de este vecindario' (la palabra se corta en el doblez). Imagen leída el 2026-12-26. Tuvo a Juana Josefa (1860), Petrona de los Ángeles (1862) y Estevana Josefa (1865), bautizadas en El Banco, y fue madrina allí en septiembre de 1867. Posible hermana o pariente de Manuel E., SIN PROBAR: la partida no nombra a sus padres."
+    },
+    {
+      "id": "col047",
+      "firstName": "Juan",
+      "lastName": "Salas",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1849-08-20",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Con Nicolasa Camaño"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposo de Nicolasa Camaño. La partida de boda dice 'Sala'; los bautismos de sus hijas dicen 'Salas'. Fuente: su boda en El Banco, 20-VIII-1849, matrimonios de El Banco, img 21 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97R-6). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col048",
+      "firstName": "Juana Josefa",
+      "lastName": "Salas Camaño",
+      "gender": "female",
+      "birthDate": "1860-04-10",
+      "birthPlace": "El Banco, Magdalena, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "baptism",
+          "date": "1860-05-10",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Nacida el 10 de abril"
+        }
+      ],
+      "migrations": [],
+      "notes": "Hija de Juan Salas y Nicolasa Camaño. Fuente: su bautismo en El Banco, 10-V-1860, rollo 004001320, img 56-57 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F97K-9). Imagen leída el 2026-10-14."
+    },
+    {
+      "id": "col049",
+      "firstName": "Petrona de los Ángeles",
+      "lastName": "Salas Camaño",
+      "gender": "female",
+      "birthDate": "~1862",
+      "birthPlace": "El Banco, Magdalena, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "baptism",
+          "date": "1862-05-26",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Hija legítima"
+        }
+      ],
+      "migrations": [],
+      "notes": "'Hija legítima de Juan Salas y de Nicolasa Camaño'. Fuente: su bautismo en El Banco, 26-V-1862, rollo 004001320, img 80. Imagen leída el 2026-10-14."
+    },
+    {
+      "id": "col050",
+      "firstName": "Estevana Josefa",
+      "lastName": "Salas Camaño",
+      "gender": "female",
+      "birthDate": "~1865",
+      "birthPlace": "El Banco, Magdalena, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "baptism",
+          "date": "1865-08-16",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Bautismo"
+        }
+      ],
+      "migrations": [],
+      "notes": "Hija de Juan Salas y Nicolasa Camaño. Fuente: su bautismo en El Banco, 16-VIII-1865, rollo 004001320, img 121-122. Imagen leída el 2026-10-14."
+    },
+    {
+      "id": "col051",
+      "firstName": "Manuel",
+      "lastName": "Camaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1850-01-16",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "In artículo mortis, con Martina Vergara"
+        }
+      ],
+      "migrations": [],
+      "notes": "Fuente: su boda in artículo mortis en El Banco, 16-I-1850, matrimonios de El Banco, img 24 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9WK-D), con Martina Vergara, 'vecinos de esta'. Testigos: Melchor Camaño y Narciso Galezo [?]. Imagen leída el 2026-12-26. La partida no dice de dónde era ni quiénes fueron sus padres. Hay al menos tres registros de un Manuel Camaño en El Banco entre 1849 y 1850, y no se sabe si son la misma persona ni si alguno es Manuel E. Caamaño (col003), muerto en 1869. Por eso van separados."
+    },
+    {
+      "id": "col052",
+      "firstName": "Martina",
+      "lastName": "Vergara",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "marriage",
+          "date": "1850-01-16",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "In artículo mortis, con Manuel Camaño"
+        }
+      ],
+      "migrations": [],
+      "notes": "Esposa de Manuel Camaño. Vecina de El Banco. Fuente: su boda in artículo mortis en El Banco, 16-I-1850, matrimonios de El Banco, img 24 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9WK-D). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col053",
+      "firstName": "Manuel",
+      "lastName": "Camaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Fuente: entierro de la niña Ángela, El Banco, 20-V-1850, defunciones de El Banco 1843-1916, película img 2165 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9H7-C): 'hija legítima' de Manuel Camaño y Pabla Sierra [?]. Imagen leída el 2026-12-26. No nombra a los padres de él. Hay al menos tres registros de un Manuel Camaño en El Banco entre 1849 y 1850, y no se sabe si son la misma persona ni si alguno es Manuel E. Caamaño (col003), muerto en 1869. Por eso van separados."
+    },
+    {
+      "id": "col054",
+      "firstName": "Pabla",
+      "lastName": "Sierra [?]",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch); surname reading uncertain",
+      "events": [],
+      "migrations": [],
+      "notes": "Esposa de Manuel Camaño y madre de Ángela. Apellido de lectura dudosa. Fuente: entierro de la niña Ángela, El Banco, 20-V-1850, defunciones de El Banco 1843-1916, película img 2165 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9H7-C). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col055",
+      "firstName": "Ángela",
+      "lastName": "Camaño",
+      "gender": "female",
+      "deathDate": "~1850-05-20",
+      "deathPlace": "El Banco, Magdalena, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "burial",
+          "date": "1850-05-20",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Entierro de párvula"
+        }
+      ],
+      "migrations": [],
+      "notes": "Murió párvula. Hija legítima de Manuel Camaño y Pabla Sierra [?]. Fuente: entierro de la niña Ángela, El Banco, 20-V-1850, defunciones de El Banco 1843-1916, película img 2165 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9H7-C). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col056",
+      "firstName": "María Ramona",
+      "lastName": "Camaño",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Vecina de El Banco. Fuente: entierro de Hipólita, El Banco, 5-III-1847, defunciones de El Banco 1843-1916, película img 2143 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9HD-G), hija legítima de Andrés López y María Ramona Camaño, 'ambos vecinos de esta'. Imagen leída el 2026-12-26. No nombra a los padres de ella. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col057",
+      "firstName": "Andrés",
+      "lastName": "López",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Esposo de María Ramona Camaño. Vecino de El Banco. Fuente: entierro de Hipólita, El Banco, 5-III-1847, defunciones de El Banco 1843-1916, película img 2143 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9HD-G). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col058",
+      "firstName": "Hipólita",
+      "lastName": "López Camaño",
+      "gender": "female",
+      "deathDate": "~1847-03-05",
+      "deathPlace": "El Banco, Magdalena, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "burial",
+          "date": "1847-03-05",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Entierro"
+        }
+      ],
+      "migrations": [],
+      "notes": "Hija legítima de Andrés López y María Ramona Camaño. Fuente: su entierro de Hipólita, El Banco, 5-III-1847, defunciones de El Banco 1843-1916, película img 2143 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9HD-G). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col059",
+      "firstName": "Timotea",
+      "lastName": "Camaño",
+      "gender": "female",
+      "deathDate": "~1863-10-09",
+      "deathPlace": "El Banco, Magdalena, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "burial",
+          "date": "1863-10-09",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Adulta, viuda"
+        }
+      ],
+      "migrations": [],
+      "notes": "Fuente: su entierro en El Banco, 9-X-1863, defunciones de El Banco 1843-1916, película img 2196 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9HH-F): adulta, viuda, vecina. Imagen leída el 2026-12-26. No nombra a sus padres ni a su marido. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col060",
+      "firstName": "Juliana Pastora",
+      "lastName": "Camaño",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "La mención más antigua de un Caamaño en la zona del río Magdalena leída en imagen hasta diciembre de 2026. Fuente: bautismo de José Francisco, Mompós, 22-IX-1808, parroquia Santa Cruz, bautismos 1805-1809, vol. 4, img 314 de 395 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-GKXX). Imagen leída el 2026-12-26. También fue madrina en Mompós en 1824 (bautismos 1821-1827, img 230). Las partidas leídas no nombran a sus padres. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col061",
+      "firstName": "José María Ezequiel",
+      "lastName": "de Mier",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Esposo de Juliana Pastora Camaño. Fuente: bautismo de José Francisco, Mompós, 22-IX-1808, parroquia Santa Cruz, bautismos 1805-1809, vol. 4, img 314 de 395 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-GKXX), que lo llama 'José María Ezequiel Mier'. Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col062",
+      "firstName": "José Francisco",
+      "lastName": "Mier Camaño",
+      "gender": "male",
+      "birthDate": "1808-09-17",
+      "birthPlace": "Mompós, Bolívar, Colombia",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "baptism",
+          "date": "1808-09-22",
+          "place": "Mompós, Bolívar, Colombia",
+          "description": "Nacido el 17 de septiembre"
+        }
+      ],
+      "migrations": [],
+      "notes": "Hijo legítimo de José María Ezequiel Mier y Juliana Pastora Camaño. Fuente: su bautismo de José Francisco, Mompós, 22-IX-1808, parroquia Santa Cruz, bautismos 1805-1809, vol. 4, img 314 de 395 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-GKXX). Imagen leída el 2026-12-26."
+    },
+    {
+      "id": "col063",
+      "firstName": "Emeteria",
+      "lastName": "Camaño",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Fuente: bautismo de María Polonia, Mompós, 8-II-1846, bautismos 1844-1847, img 145 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-T7LV), que la nombra como única abuela paterna. Imagen leída el 2026-10-14. No nombra a sus padres. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col064",
+      "firstName": "Félix",
+      "lastName": "Ca[maño?]",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "circumstantial",
+      "certaintyReason": "Primary record image read (FamilySearch); surname reading uncertain",
+      "events": [],
+      "migrations": [],
+      "notes": "Hijo de Emeteria Camaño y padre de María Polonia con Petrona Díaz. Fuente: bautismo de María Polonia, Mompós, 8-II-1846, bautismos 1844-1847, img 145 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-T7LV). Imagen leída el 2026-10-14. Su apellido es de lectura media: el índice dice 'Castaño'."
+    },
+    {
+      "id": "col065",
+      "firstName": "Petrona",
+      "lastName": "Díaz",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Madre de María Polonia, hija de Lorenzo Díaz y Leocadia Silguero. Fuente: bautismo de María Polonia, Mompós, 8-II-1846, bautismos 1844-1847, img 145 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-T7LV). Imagen leída el 2026-10-14."
+    },
+    {
+      "id": "col066",
+      "firstName": "María Polonia",
+      "lastName": "Ca[maño?] Díaz",
+      "gender": "female",
+      "birthDate": "1846-02-04",
+      "birthPlace": "Mompós, Bolívar, Colombia",
+      "source": "familysearch",
+      "certainty": "circumstantial",
+      "certaintyReason": "Primary record image read (FamilySearch); surname reading uncertain",
+      "events": [
+        {
+          "type": "baptism",
+          "date": "1846-02-08",
+          "place": "Mompós, Bolívar, Colombia",
+          "description": "Nacida el 4 de febrero"
+        }
+      ],
+      "migrations": [],
+      "notes": "'Hija legítima de Félix Ca[maño?] i Petrona Díaz'. Fuente: su bautismo de María Polonia, Mompós, 8-II-1846, bautismos 1844-1847, img 145 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9JC-T7LV). Imagen leída el 2026-10-14."
+    },
+    {
+      "id": "col067",
+      "firstName": "Socorro",
+      "lastName": "Camaño",
+      "gender": "female",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [],
+      "migrations": [],
+      "notes": "Fuente: madrina, con Bonifacio Albino, en un bautismo de Mompós, 14-X-1844, bautismos 1844-1857, img 12 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9JC-G9MG-5). Imagen leída el 2026-10-14. No se sabe nada más de ella. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
+    },
+    {
+      "id": "col068",
+      "firstName": "Ygnatio",
+      "lastName": "Camaño",
+      "gender": "male",
+      "source": "familysearch",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "events": [
+        {
+          "type": "custom",
+          "date": "1701-06-26",
+          "place": "Chiscas, Boyacá, Colombia",
+          "description": "Padrino de bautismo"
+        }
+      ],
+      "migrations": [],
+      "notes": "La mención más antigua de un Caamaño en Colombia leída en imagen hasta diciembre de 2026. Fuente: padrino en el bautismo de Juan, hijo de Pascual Frasquito [?] y María, Chiscas (Boyacá), 26-VI-1701, libro de San Antonio de Chiscas 1678-1738, img 26 (https://www.familysearch.org/ark:/61903/3:1:9Q97-YMPZ-KT4). Firma fray Bartolomé Ortiz. Imagen leída el 2026-12-26. No se sabe de dónde venía ni quién era su familia. SIN VÍNCULO documentado con Manuel E. (col003) ni con Trinidad (fs022)."
     }
   ],
   "families": [
@@ -6867,9 +7677,9 @@
       "id": "f006",
       "parents": ["p008", "p009"],
       "children": ["p045", "p046", "p047", "fs074"],
-      "marriagePlace": "San Sebastián de Las Palmas, Morales, Bolívar, Colombia",
-      "notes": "Miguel Caamaño Soto + Rudesinda Rangel, Morales hacia 1873-1874. v42: fusionada con fsf21 y f172.",
-      "marriageDate": "~1874"
+      "marriagePlace": "Rioviejo (parroquia de Morales), Bolívar, Colombia",
+      "notes": "Miguel Caamaño Soto + Rudesinda Rangel, Rioviejo, 7-II-1874. v42: fusionada con fsf21 y f172.",
+      "marriageDate": "1874-02-07"
     },
     {
       "id": "f007",
@@ -6885,8 +7695,9 @@
         "p162",
         "p163"
       ],
-      "marriagePlace": "El Banco, Magdalena, Colombia",
-      "notes": "Benjamín Caamaño + Dominga Castro, El Banco, Magdalena. Hijos confirmados: Emilio (1891), Justina Lucía (1893), Camilo Antonio (1898), Néstor Daniel (1901), Manuel J. + otros ya en el árbol. Film #004001320."
+      "marriagePlace": "Estación Santander (parroquia de Morales), Colombia",
+      "notes": "Benjamín Caamaño + Dominga Castro, casados en la Estación Santander el 4-X-1889. La familia vivió en El Banco, Magdalena. Hijos confirmados: Emilio (1891), Justina Lucía (1893), Camilo Antonio (1898), Néstor Daniel (1901), Manuel J. + otros ya en el árbol. Film #004001320.",
+      "marriageDate": "1889-10-04"
     },
     {
       "id": "f008",
@@ -7633,19 +8444,150 @@
       "parents": ["col019", "col018"],
       "children": [],
       "notes": "Ventura Otálvares + Felipa Caamaño, antes de 1898."
+    },
+    {
+      "id": "fsf29",
+      "parents": ["col020", "col021"],
+      "children": ["col022"],
+      "notes": "Facundo Caamaño + María Manuela García, Arenal. Unión natural, sin matrimonio."
+    },
+    {
+      "id": "fsf30",
+      "parents": ["col022", "col023"],
+      "children": [],
+      "marriagePlace": "Arenal, Bolívar, Colombia",
+      "marriageDate": "1879-09-02",
+      "notes": "José Encarnación García + Juana Agustina Peña, in artículo mortis."
+    },
+    {
+      "id": "fsf31",
+      "parents": ["col024", "col025"],
+      "children": ["col026"],
+      "notes": "Pedro Francisco Caamaño + Águeda López, matrimonio legítimo anterior a 1893, según la boda de su hija."
+    },
+    {
+      "id": "fsf32",
+      "parents": ["col027", "col026"],
+      "children": [],
+      "marriagePlace": "Arenal, Bolívar, Colombia",
+      "marriageDate": "1893-02-16"
+    },
+    {
+      "id": "fsf33",
+      "parents": ["col028", "col029"],
+      "children": ["col030", "col032"],
+      "notes": "Policarpo Caamaño + Tomasa Mejía, de Regidor. Matrimonio legítimo anterior a 1888, según las bodas de sus hijos."
+    },
+    {
+      "id": "fsf34",
+      "parents": ["col030", "col031"],
+      "children": [],
+      "marriagePlace": "Regidor, Bolívar, Colombia",
+      "marriageDate": "1888-04-11"
+    },
+    {
+      "id": "fsf35",
+      "parents": ["col032", "col033"],
+      "children": [],
+      "marriagePlace": "Regidor, Bolívar, Colombia",
+      "marriageDate": "1893-09-09"
+    },
+    {
+      "id": "fsf36",
+      "parents": ["col034", "col035"],
+      "children": ["col036"],
+      "notes": "Nicolás Caamaño + Agustina Caña, Rioviejo. Unión natural, sin matrimonio."
+    },
+    {
+      "id": "fsf37",
+      "parents": ["col037", "col036"],
+      "children": [],
+      "marriagePlace": "Rioviejo, Bolívar, Colombia",
+      "marriageDate": "1889-08-17",
+      "notes": "In artículo mortis."
+    },
+    {
+      "id": "fsf38",
+      "parents": ["col039", "col038"],
+      "children": [],
+      "marriagePlace": "Rioviejo, Bolívar, Colombia",
+      "marriageDate": "1887-01-29"
+    },
+    {
+      "id": "fsf39",
+      "parents": ["fs071", "col040"],
+      "children": [],
+      "notes": "Matías Caamaño Soto + Inés Aistán, antes de 1897."
+    },
+    {
+      "id": "fsf40",
+      "parents": ["col041", "col042"],
+      "children": ["col043"],
+      "notes": "Pedro Francisco Camaño + Donata Graterón, según el bautismo de su nieta (1870)."
+    },
+    {
+      "id": "fsf41",
+      "parents": ["col043", "col044"],
+      "children": ["col045"],
+      "notes": "Melchor Camaño + Jacinta Olave, Norosí. Unión natural, sin matrimonio."
+    },
+    {
+      "id": "fsf42",
+      "parents": ["col047", "col046"],
+      "children": ["col048", "col049", "col050"],
+      "marriagePlace": "El Banco, Magdalena, Colombia",
+      "marriageDate": "1849-08-20"
+    },
+    {
+      "id": "fsf43",
+      "parents": ["col051", "col052"],
+      "children": [],
+      "marriagePlace": "El Banco, Magdalena, Colombia",
+      "marriageDate": "1850-01-16",
+      "notes": "In artículo mortis."
+    },
+    {
+      "id": "fsf44",
+      "parents": ["col053", "col054"],
+      "children": ["col055"],
+      "notes": "Manuel Camaño + Pabla Sierra [?], El Banco, antes de mayo de 1850."
+    },
+    {
+      "id": "fsf45",
+      "parents": ["col057", "col056"],
+      "children": ["col058"],
+      "notes": "Andrés López + María Ramona Camaño, El Banco, antes de marzo de 1847."
+    },
+    {
+      "id": "fsf46",
+      "parents": ["col061", "col060"],
+      "children": ["col062"],
+      "notes": "José María Ezequiel de Mier + Juliana Pastora Camaño, Mompós, antes de septiembre de 1808."
+    },
+    {
+      "id": "fsf47",
+      "parents": ["col063"],
+      "children": ["col064"],
+      "notes": "El bautismo de María Polonia (1846) solo nombra a la abuela paterna."
+    },
+    {
+      "id": "fsf48",
+      "parents": ["col064", "col065"],
+      "children": ["col066"],
+      "notes": "Félix Ca[maño?] + Petrona Díaz, Mompós."
     }
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 43,
+    "version": 44,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
-        "proven": 79,
-        "circumstantial": 303,
+        "proven": 126,
+        "circumstantial": 305,
         "hypothetical": 62
       },
-      "version": 43
+      "version": 44
     }
   }
 }

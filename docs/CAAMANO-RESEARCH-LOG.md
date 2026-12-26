@@ -573,3 +573,28 @@ _End of Session 2026-10-14 (b)._
 The parents of Manuel E. (col003) are still unproven. He is linked to neither Rioviejo couple. Nothing here bears on Galicia.
 
 _End of Session 2026-12-26._
+
+---
+
+## Section: Session 2026-12-26 (b): Morales marriages and image-read entries from the audit (v44)
+
+**Full transcriptions:** `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`. **Applied as v44:** 444 to 493 persons, 117 to 137 families (col020-col068, fsf29-fsf48).
+
+### Results
+
+- **Morales marriages 1868-1894 (100743845), all 199 images read by eye:** no record names the parents of Manuel E. (col003).
+- **Four adult Caamaño men of the mid-1800s, own parents not named:** Facundo (col020) and Pedro Francisco (col024) of Arenal, Policarpo (col028) of Regidor, Nicolás (col034) of Rioviejo.
+- **Nicolasa Camaño (col046), native of Rioviejo,** married in El Banco on 20-VIII-1849. Possible relative of col003, unproven.
+- **Earliest image-read mentions so far:** Ygnatio Camaño, Chiscas, 1701 (col068); Juliana Pastora Camaño, Mompós, 1808 (col060). No link to our line.
+- **Two more records of a Manuel Camaño in El Banco in 1850 (col051, col053).** Kept separate from each other and from col003.
+
+### Corrections
+
+- p013 × p014 married at Estación Santander on 4-X-1889 (record no. 50), not in El Banco. f007 now has the date and place.
+- p008 × p009 married on 7-II-1874 in Rioviejo (no. 24).
+
+### Not applied
+
+- Entries seen only in an automatic index, transcription, catalogue or press stay out of the tree until their image is read. The working register of mentions is not in this public repo, because it includes people who may be living.
+
+_End of Session 2026-12-26 (b)._

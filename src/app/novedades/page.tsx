@@ -27,6 +27,24 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 44,
+    date: "2026-12-26",
+    title: "Más Caamaños del río: Arenal, Regidor, Norosí, El Banco y Mompós",
+    type: "descubrimiento",
+    persons: 493,
+    families: 137,
+    highlights: [
+      "Los matrimonios de Morales de 1868 a 1894 se leyeron completos, imagen por imagen. Ninguno nombra a los padres de Manuel E. Caamaño, el padre de Benjamín.",
+      "Cuatro hombres Caamaño que ya eran adultos a mediados del siglo XIX: Facundo y Pedro Francisco, de Arenal; Policarpo, de Regidor; y Nicolás, de Rioviejo. Entran con sus hijos y sin padres, porque ninguna partida los nombra.",
+      "Nicolasa Camaño, natural de Rioviejo, se casó en El Banco en 1849 y tuvo allí tres hijas. Es del mismo pueblo que Manuel y vivió donde él vivió. Puede ser pariente suya; no está probado.",
+      "Las menciones más antiguas leídas en imagen hasta hoy: Ygnatio Camaño, padrino en Chiscas (Boyacá) en 1701, y Juliana Pastora Camaño, madre en Mompós en 1808. Sin vínculo conocido con la familia.",
+      "Fecha exacta de la boda de Miguel Caamaño Soto y Rudesinda Rangel: 7 de febrero de 1874, en Rioviejo.",
+      "Corrección: Benjamín y Dominga se casaron el 4 de octubre de 1889 en la Estación Santander, no en El Banco. El obispo autorizó la boda por telegrama, porque ella estaba grave, y la presenció el regidor, Miguel Caamaño Soto.",
+      "Hay otros registros de un Manuel Camaño en El Banco en 1850. No se sabe si es el mismo Manuel E., así que van separados.",
+    ],
+    source: "Matrimonios de Morales (1868-1894) · Matrimonios y entierros de El Banco (1847-1863) · Bautismos de Mompós, Norosí y Chiscas",
+  },
+  {
     version: 43,
     date: "2026-12-26",
     title: "Los padres de Trinidad: José Encarnación y María Pantaleona",
