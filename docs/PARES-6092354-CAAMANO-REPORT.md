@@ -65,7 +65,7 @@ Bloque nuclear compuesto por:
 - Bautismos ~1700-1740 para localizar la generación de Santos.
 - Bautismos ~1725-1765 de hijos de Juan y Francisco.
 - Matrimonios ~1700-1770 con apellido "Caamaño" o "de los Santos".
-- Cruzarlo con la **ya solicitada respuesta del AHDS** (email pendiente desde 2026-04-04).
+- Cruzarlo con la **ya solicitada respuesta del AHDS** (respondió el 2026-04-13: no hace búsquedas, solo consulta en persona).
 
 ### Clúster 2: **Los canteros Caamaño** ⭐ [hallazgo paralelo fuerte]
 
@@ -174,7 +174,7 @@ Este es exactamente el patrón que predijo tu investigación previa: **Pablo Caa
 | #   | Acción                                                                                   | Fuente                                       | Objetivo                                                       | Coste              |
 | --- | ---------------------------------------------------------------------------------------- | -------------------------------------------- | -------------------------------------------------------------- | ------------------ |
 | 1   | **Buscar Pedro y Andrés Caamaño canteros en protocolos notariales de Noia 1740-1780**    | AHPA (Archivo Histórico Provincial A Coruña) | Contratos de obra que revelen padres, esposa, hijos, parroquia | Email gratis       |
-| 2   | **Pedir bautismos parroquiales ~1700-1815 a AHDS** (ya solicitado 2026-04-04, follow-up) | AHDS (San Martín Pinario)                    | Cruzar con los 10 nombres del catastro                         | Email gratis       |
+| 2   | **Pedir bautismos parroquiales ~1700-1815 a AHDS** (respondió 2026-04-13: solo consulta en persona) | AHDS (San Martín Pinario)                    | Cruzar con los 10 nombres del catastro                         | Email gratis       |
 | 3   | **Buscar "de los Santos de Caamaño" en libros sacramentales**                            | AHDS                                         | Conectar Francisco de los Santos Thomás con José Tomás Sr.     | Email gratis       |
 | 4   | **Catastro de Ensenada original 1752 (Simancas)** — ya solicitado, follow-up             | Archivo de Simancas                          | Cruzar con estas Comprobaciones                                | Email gratis       |
 | 5   | Padrones de hidalgos de Noia / Santiago ~1700-1770                                       | PARES / ARCG Real Chancillería Valladolid    | Rastrear Don Manuel Caamaño                                    | PARES online       |

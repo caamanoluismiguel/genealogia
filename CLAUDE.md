@@ -54,14 +54,17 @@ h001: Rodrigo García de Caamaño (1100s, conquest of Baeza)
               └→ p001: José Tomás Caamaño Sr (~1815, tradición oral Sta María de Caamaño → Colombia)
                   ⚠ BRECHA 2 (1700-1815) — NOT CLOSED. No primary source links anyone above to p001.
                   ⚠ p001 himself has ZERO primary documents (baptism, passport, marriage)
-                  └→ fs022 Trinidad Caamaño (~1830 Rioviejo, Bolívar) — FIRST documented Caamaño
+                  ✗ v43: Trinidad (fs022) is NOT p001's son — his 1891 marriage names col006 × col007
+                  └→ (oral tradition only) p006: José Tomás Jr (~1840) — hung from p001, disproven as Benjamín's father
+              └→ col006 José Encarnación Caamaño × col007 María Pantaleona Rodríguez (both †<Oct 1891)
+                  └→ fs022 Trinidad Caamaño (~1830 Rioviejo, Bolívar)
                   │   × fs023 Damiana Soto (~1825-†1883 Rioviejo) — AHDS burial record 1883
                   │   │  └→ fs029 Emeteria Soto (†<1883) — her illegitimate mother
                   │   └→ fs026 José Tomás Caamaño Soto "el viudo" (~1850, †1891 Rioviejo)
                   │       × fs027 Dolores Castañeda (1st wife, †<1891)
                   │       × fs028 Suzana Muñoz (2nd wife, 1891 in articulo mortis, de Mompós)
-                  └→ p006: José Tomás Jr (~1840) — oral tradition
-                      └→ p013: Benjamín (~1870)
+              └→ [parents unknown] col003 Manuel E. Caamaño (Rioviejo, †Oct 1869 El Banco) × p007 Faustina Reales ✓
+                      └→ p013: Benjamín (<1870) ✓
                           └→ p023: Néstor (1901) ✓ AHDS partida #1055 El Banco
                               └→ p037: Luis (1949) ✓
                                   └→ p151: Luis Miguel (Dec 1983) ✓
@@ -91,9 +94,9 @@ h001: Rodrigo García de Caamaño (1100s, conquest of Baeza)
 - ✅ **Consello Cultura Galega Emigración** — 0 item hits, AEG doesn't cover costa Barbanza municipalities
 - ⚠️ **Geneanet** — Cloudflare blocking, partial data (larapat tree, panchovilla2018)
 
-**Emails pending OUR action (drafts ready):**
+**Emails:**
 
-1. **AHDS** (`archivo@ahds.es`) — request sacramental books Sta María de Caamaño 1750-1840. Draft in `docs/AHDS-EMAIL-DRAFT.md`. **HIGHEST LEVERAGE**: single baptism record would close Brecha 2.
+1. **AHDS** (`archivo@ahds.es`) — ANSWERED 2026-04-13 (sent 2026-04-04): the archive does no searches on request; its books can only be consulted in person (Mon-Fri 09:30-13:30). Do not list it as pending. Next step would be a visit or a local researcher.
 2. **ARG** (Arquivo do Reino de Galicia) — request Caixa 12625-40 (Francisco Caamaño 1831 Abelleira pleito) + Respuestas Particulares Catastro originales. Draft in `docs/ARG-EMAIL-DRAFT.md`.
 3. **Carlos Mauricio Otálvaro** — Colombian genealogist, email SENT 2026-04-13 with Pedigree Resource File 2024. Awaiting reply.
 
@@ -114,7 +117,7 @@ h001: Rodrigo García de Caamaño (1100s, conquest of Baeza)
 ### Research Data Files
 
 - `docs/CEMLA-PARES-RESEARCH.md` — full analysis of CEMLA (100 passengers), PARES (602 records), Genealogías de Colombia (4 lines), FamilySearch (1,844 records)
-- `docs/AHDS-EMAIL-DRAFT.md` — ready-to-send email to Santiago diocesan archive
+- `docs/AHDS-EMAIL-DRAFT.md` — email sent 2026-04-04 to the Santiago diocesan archive, answered 2026-04-13 (no searches, on-site visits only)
 - `research/cemla-caamano-100.json` — 100 CEMLA ship passenger records
 - `research/familysearch-caamano-1844.json` — 1,844 FamilySearch records from 18 XLS exports
 - `~/Downloads/gen/Caamaño.pdf` — Genealogías de Colombia fascicle (Juan de Caamaño → Bernardo → Antioquia 1744)
@@ -405,7 +408,16 @@ npx tsc --noEmit     # Type check
 | SVG foreignObject   | HTML-styled person cards inside SVG tree layout.                   |
 | Immutable mutations | Pure functions. Easy to test, undo-friendly.                       |
 
-## Current State (v41, 2026-10-14)
+## Current State (v43, 2026-12-26)
+
+- **v43:** 444 personas, 117 familias. Certeza: 79 proven / 303 circumstantial / 62 hypothetical.
+- **Padres de Trinidad (fs022) probados:** José Encarnación Caamaño (col006) × María Pantaleona Rodríguez (col007), segundo matrimonio de Trinidad, Rioviejo, 25-X-1891. Trinidad ya no se considera hijo de p001.
+- **Padres de Manuel E. (col003, padre de Benjamín): SIN DOCUMENTO.** Dos parejas posibles en Rioviejo, ninguna probada: col006 × col007 y Manuel Antonio (col011) × Raimunda Mesa (col012). No enlazar sin una partida que lo diga.
+- **La línea directa documentada es** col003 Manuel E. → p013 Benjamín → p023 Néstor → p037 Luis → p151 Luis Miguel. El esquema de linaje de arriba (v38) que pasa por p001 y p006 es tradición oral.
+- **IDs `col###`:** Caamaños colombianos y sus cónyuges (col001-col019; col004 se fusionó y no se reutiliza).
+- Transcripciones en `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`.
+
+## v41 (2026-10-14)
 
 - **v41:** 430 personas, 115 familias. 15 imágenes FamilySearch de `~/Downloads/Organized/Images/genealogy-scans` transcritas en `docs/FAMILYSEARCH-SCANS-TRANSCRIPTIONS-2026-10.md`. Néstor (p023) nació el 1901-01-03 (partida 1.055); boda con Expectación Garizábal en Guamal 1952-06-16. Manuela Sarmiento de la Cruz = otra unión de Néstor (confirmado por LM; hijos desconocidos). Duplicados fusionados p021→p162, p022→p165. 939V-5K9D-PB es el despacho matrimonial de 1872 de gn061, no las bodas de 1815/1848.
 - **OCR:** no hay MCP útil para letra procesal del XVIII; Transkribus (sin MCP, API de pago) solo vale para el pleito ARChV de 1.588 img. Hasta ahora se transcribe leyendo las imágenes con agentes.
@@ -456,7 +468,7 @@ npx tsc --noEmit     # Type check
 - **Code:** 70+ source files, 9 routes, TypeScript strict, zero errors. Static export to GitHub Pages.
 - **UI:** Slate/teal palette. Country color-coding + country filter (🇨🇴🇩🇴🇪🇨🇦🇷🇪🇸). Semantic zoom. Cinematic timeline with 7 era moods. Branch index for quick-jump. Mobile bottom sheet. Elder-friendly contribute/suggest flows.
 - **Deploy:** GitHub Pages via Actions. Auto-deploys on push to main. ~1 min.
-- **Research:** Emails SENT to AHDS (arquivo@ahds.es) + Archivo de Simancas (referencias.ags@cultura.gob.es). Awaiting responses.
+- **Research:** Emails SENT to AHDS + Archivo de Simancas (referencias.ags@cultura.gob.es). AHDS answered 2026-04-13: no searches, on-site visits only.
 - **Colombian parish records:** FamilySearch Film #004001320 — Santa Iglesia del Carmen + Nuestra Señora de la Candelaria, El Banco, Magdalena. 2,531 images, 888 indexed records. Néstor Daniel confirmed (partida #1055, born Jan 2, 1901). Benjamín + Dominga Castro confirmed. 6+ Caamaño branches documented in El Banco.
 - **DR line:** Diego José Caamaño y Posé → Ramón (Santiago de Compostela) → Álvaro + Ramiro → DR. Source: marielacaamano.blogspot.com. Connection to p001 unconfirmed.
 - **Key routes:** `/tree` (main + country filter + branch index), `/timeline` (cinematic, 7 eras), `/map` (photos + sources), `/historia` (complete rewrite), `/add` (contribute flow with approval), `/person/[id]` (OG + suggest + WhatsApp)
@@ -541,7 +553,7 @@ See `memory/genealogia-future-plans.md` for 20-feature roadmap:
 
 **Research (blocking on external responses):**
 
-1. **✅ AHDS email sent** — awaiting response. Follow up mid-April if no reply. Tel: +34 981 58 38 84.
+1. **✅ AHDS answered 2026-04-13** — it does no searches on request; on-site visits only.
 2. **Access Juan Bezerra Camano pre-marriage file** — Granada diocese, FamilySearch. Would name his Noya parents (~1710-1720).
 3. **Access Salvador + Dolores Caamano 1640 marriage** — Buenos Aires colonial record, may name Spanish parish.
 4. **Catastro de Ensenada (1752)** — email Archivo de Simancas for Santa María de Caamaño household census.

@@ -1,5 +1,7 @@
 # Email Draft — AHDS (Archivo Histórico Diocesano de Santiago)
 
+> **Estado (2026-12-26):** enviado el 4-IV-2026 a `archivo@ahds.es` (la dirección de abajo rebotó). El archivo respondió el 13-IV-2026: no asume búsquedas por encargo y sus fondos se consultan en persona, de lunes a viernes de 09:30 a 13:30. No está pendiente. El borrador se conserva como registro; su hipótesis sobre el padre de Benjamín quedó desmentida en octubre de 2026.
+
 **To:** arquivo@archicompostela.es (or contact form at ahds.es)
 **Subject:** Solicitud de información — Registros parroquiales de Santa María de Caamaño, Porto do Son
 

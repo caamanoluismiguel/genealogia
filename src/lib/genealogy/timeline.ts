@@ -453,14 +453,14 @@ export function buildTimeline(data: GenealogyData): TimelineEvent[] {
     yearLabel: "~1540–1770",
     title: "La Brecha — 200 años sin documentar",
     description:
-      "Entre los nobles de Villagarcía (~1540) y los primeros registros parroquiales de Palmeira (Pablo Caamaño Villa, 1802). La conexión aún no está probada. Se espera respuesta del Arquivo Diocesano de Santiago de Compostela (AHDS).",
+      "Entre los nobles de Villagarcía (~1540) y los primeros registros parroquiales de Palmeira (Pablo Caamaño Villa, 1802). La conexión aún no está probada. Los libros que podrían probarla están en el Archivo Histórico Diocesano de Santiago de Compostela (AHDS) y solo se consultan en persona.",
     country: null,
     type: "gap",
     icon: "❓",
     source: "gap",
     dateConfidence: "approximate",
     sourceNote:
-      "Brecha activa en investigación. Email enviado al AHDS (arquivo@archicompostela.es) en abril 2026.",
+      "Brecha activa en investigación. El AHDS respondió el 13 de abril de 2026 que no hace búsquedas por encargo.",
   });
 
   // Sort by year

@@ -120,7 +120,7 @@ export const MIGRATION_ROUTES: MigrationRoute[] = [
       "Patriarca. Emigró ~1845 desde Sta María de Caamaño con esposa de apellido Soto. Fundó la rama colombiana.",
     source: "Tradición oral familiar",
     sourceNote:
-      "Relato transmitido por generaciones. José Tomás nació ~1815 en la parroquia de Sta María de Caamaño, Porto do Son. Confirmado por email a AHDS (archivo diocesano) en abril 2026.",
+      "Relato transmitido por generaciones. José Tomás nació ~1815 en la parroquia de Sta María de Caamaño, Porto do Son. Sin partida que lo pruebe: el archivo diocesano (AHDS) respondió en abril de 2026 que no hace búsquedas por encargo.",
   },
   {
     id: "r02",

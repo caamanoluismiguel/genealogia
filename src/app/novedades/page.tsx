@@ -27,6 +27,24 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 43,
+    date: "2026-12-26",
+    title: "Los padres de Trinidad: José Encarnación y María Pantaleona",
+    type: "descubrimiento",
+    persons: 444,
+    families: 117,
+    highlights: [
+      "El segundo matrimonio de Trinidad Caamaño (Rioviejo, 25 de octubre de 1891, con Manuela Ortiz) lo llama 'hijo lejítimo de José Encarnacion Caamaño y Mª Pantaliona Rodriguez difuntos'. Es una generación nueva con documento.",
+      "Corrección: Trinidad no era hijo de José Tomás, el patriarca de la tradición. Esa idea nunca tuvo documento y esta partida la contradice.",
+      "Nueva pareja de Rioviejo: Manuel Antonio Caamaño y Raimunda Mesa, padres de Gregoria. Raimunda murió en 1871, de unos 80 años, ya viuda.",
+      "Los padres de Manuel E., el padre de Benjamín, siguen sin documento. Las dos parejas son posibles y ninguna está probada.",
+      "Nuevo hijo de Trinidad y Damiana Soto: Facundo, que se volvió a casar en Rioviejo en 1893.",
+      "Toribio y Canuta Camaño (1871) y Felipa Caamaño (1898) entran sin padres, porque sus partidas de entierro no los nombran. Canuta era natural de Rioviejo y nació hacia 1813, si la edad es exacta: ya había Caamaños allí antes de la fecha que la tradición da para la llegada de José Tomás.",
+      "El archivo diocesano de Santiago respondió en abril que no hace búsquedas por encargo. Sus libros solo se consultan en persona.",
+    ],
+    source: "Matrimonios de Morales (1891 y 1893) · Entierros de Morales y Rioviejo (1871, 1877 y 1898)",
+  },
+  {
     version: 42,
     date: "2026-10-14",
     title: "El padre de Benjamín era Manuel, de Rioviejo",

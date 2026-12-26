@@ -30,7 +30,7 @@ Búsqueda en FamilySearch con la sesión de LM en Chrome. Las secciones "Hallazg
 - **FamilySearch no tiene libros de Morales anteriores a 1868** (catálogo olib:2374281, primer volumen de bautismos 1868-1873) **ni de Rioviejo anteriores a 1883** (olib:2374280). Morales fue cabecera de Arenal, Rioviejo, Norosí y Simití. El bautismo de Manuel (hacia 1830-1845) no está en estos fondos digitalizados.
 - Mompós (Santa Cruz, olib:2246435) sí tiene libros desde 1732. El índice de Caamaño/Camaño en Mompós 1780-1870 no trae a Manuel ni a Trinidad. Falta recorrerlo a ojo.
 - **Matías Caamaño (ALTA):** entierro partida 243, 'Defunciones parroquiales 1876-1898' de San Sebastián de Las Palmas (Morales), img 141-142 de 165, ark `3:1:3QS7-89GZ-C3Z3`. "En la agregación de Rioviejo a los veinte y cinco días del mes de Diciembre del año de mil ochocientos noventa y siete… falleció… el Señor Matías Caamaño el día veinte y cuatro… natural y vecino de esta agregación, casado con la Señora Inés Aistán, que era de cuarenta y ocho años de edad, é hijo legítimo de Trinidad Caamaño y Damiana Soto." Trinidad y Damiana ya tenían hijos hacia 1849. Agregado al árbol como fs071.
-- Felipa Caamaño, entierro en Rioviejo el 1-I-1898 (partida 244, img 142), casada con Ventura Otálvares, natural de la agregación. Padres no nombrados. No agregada.
+- Felipa Caamaño, entierro en Rioviejo el 1-I-1898 (partida 244, img 142), casada con Ventura Otálvares, natural de la agregación. Padres no nombrados. Agregada en la v43 como col018, sin vínculo.
 - El expediente de 'información' matrimonial de Benjamín (1889) se envió a otra parroquia. No está indexado. Podría contener su partida de bautismo.
 
 ## Expediente matrimonial de Benjamín (1889)
@@ -50,7 +50,7 @@ Búsqueda en FamilySearch con la sesión de LM en Chrome. Las secciones "Hallazg
 - En el Árbol Familiar de FamilySearch ya existen "Manuel Camaño" (9F7T-SCD) y "Benjamin Caamaño Real" (P78W-NTC).
 
 ## Hipótesis a probar (NO aplicada al árbol)
-Manuel E. Caamaño (natural de Rioviejo, nacido hacia 1835-1845) podría ser hijo o hermano de Trinidad Caamaño. Falta el documento que lo diga: bautismo de Manuel en Morales/Rioviejo, o su entierro (El Banco, octubre de 1869).
+**Ver la actualización de diciembre de 2026 al final.** Manuel E. Caamaño (natural de Rioviejo, nacido hacia 1835-1845) podría ser hijo o hermano de Trinidad Caamaño. Falta el documento que lo diga: bautismo de Manuel en Morales/Rioviejo, o su entierro (El Banco, octubre de 1869).
 
 ## Siguientes pasos (actualizados tras la revisión de expertos)
 1. Escritura completa de la donación de 1869 (fol. 14v) y protocolos de septiembre a octubre de 1869 de la notaría de El Banco, buscando un testamento de Manuel.
@@ -112,3 +112,13 @@ Transcripción automática; cada cita se leyó en el panel de transcripción, no
 - **Benjamín no aparece** en 1860-1867 (img 43-160), leídas a ojo página por página. Varios "Camargo" del índice descartados.
 - **1868-1869 (img 161-203) no se pudieron leer con seguridad:** las páginas tienen la tinta pasada del otro lado y algunas imágenes no cargan en alta resolución. Benjamín podría estar ahí, o haber nacido antes de 1858, o en otra parroquia. Si nació en 1868-1869, su partida también podría estar anotada como "Benjamín Reales".
 - 1858-1859 (img 4-42) solo quedaron revisadas por índice.
+
+## Actualización, 2026-12-26 (v43)
+Transcripciones completas en `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`.
+- **Padres de Trinidad (fs022), ALTA:** José Encarnación Caamaño y María Pantaleona Rodríguez, ya difuntos, según su segundo matrimonio (Rioviejo, 25-X-1891, con Manuela Ortiz). La hipótesis de que fuera hijo de José Tomás Sr. (p001) queda contradicha.
+- **Segunda pareja de la misma generación, ALTA:** Manuel Antonio Caamaño y Raimunda Mesa, padres de Gregoria. Él murió antes de junio de 1871 y no es Manuel E. (col003).
+- **Padres de Manuel E.: siguen sin documento.** Pudo ser hijo de cualquiera de las dos parejas o de otra. Si fuera hijo de José Encarnación, sería hermano de Trinidad.
+- **Caamaños de Rioviejo sin vínculo:** Toribio (†1871), Canuta (†1871, nacida hacia 1813 si la edad es exacta) y Felipa (†1898).
+- **Entierros de Morales 1868-1939 (vols. 1 y 2):** leídos a ojo. Trinidad no aparece y ninguna partida nombra a los padres de Manuel E. Faltan en la película las páginas 38 y 39 del vol. 2 (marzo a agosto de 1881). Resuelve la parte de entierros del paso 3.
+- **AHDS (Santiago):** respondió el 13-IV-2026 que no hace búsquedas; solo consulta en persona.
+- **En curso:** matrimonios de Morales 1868-1894 (100743845, 199 img), a ojo.

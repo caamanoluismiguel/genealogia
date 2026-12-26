@@ -144,7 +144,7 @@ const MIGRATIONS = [
     push: "Pobreza gallega, crisis del minifundio, hambrunas",
     destinations: "Argentina (#1), Cuba (#2), Colombia, Uruguay, EEUU",
     detail:
-      "La tradición familiar habla de un José Tomás Caamaño que llegó de Santa María de Caamaño (Porto do Son) hacia 1845. Los documentos cuentan otra cosa: la familia ya estaba en Rioviejo hacia 1830, y el padre de Benjamín fue Manuel E. Caamaño, natural de Rioviejo, que murió en El Banco en 1869. Quién cruzó el Atlántico, y cuándo, sigue sin documentarse.",
+      "La tradición familiar habla de un José Tomás Caamaño que llegó de Santa María de Caamaño (Porto do Son) hacia 1845. Los documentos cuentan otra cosa: ya había Caamaños nacidos en Rioviejo hacia 1813 y 1827, según las edades de sus entierros, y el padre de Benjamín fue Manuel E. Caamaño, natural de Rioviejo, que murió en El Banco en 1869. Quién cruzó el Atlántico, y cuándo, sigue sin documentarse.",
     source: "Partidas de El Banco y Morales (FamilySearch) + tradición oral",
   },
   {
@@ -488,8 +488,9 @@ export function HistoriaPage() {
                 ya muy enfermo, y murió pocos días después. Su hijo Benjamín
                 se casó en 1889 y lo nombró como su padre. La familia recordaba
                 a un José Tomás que vino de Galicia. En Rioviejo sí vivió un
-                José Tomás Caamaño Soto, hijo de Trinidad Caamaño, pero el
-                emigrante sigue sin identificarse.
+                José Tomás Caamaño Soto, hijo de Trinidad Caamaño y nieto de José
+                Encarnación Caamaño, pero el emigrante sigue sin identificarse.
+                Tampoco se sabe todavía quiénes fueron los padres de Manuel.
               </p>
               <p className="mt-2 text-xs text-teal-600">
                 📄 Fuente: matrimonios de El Banco (1869) y de Morales (1889),

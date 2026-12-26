@@ -264,7 +264,7 @@ Searched FamilySearch for "Caamaño" with place "Caamaño, O Porto do Son, A Cor
 
 ### Updated Research Priority (2026-04-04)
 
-1. **SEND AHDS EMAIL** — `docs/AHDS-EMAIL-DRAFT.md` → arquivo@archicompostela.es — Santa María de Caamaño parish records (baptisms/marriages 1650-1860). This is THE path to bridging both gaps.
+1. **AHDS EMAIL — ANSWERED 2026-04-13 (no searches, on-site visits only)** — `docs/AHDS-EMAIL-DRAFT.md` → arquivo@archicompostela.es — Santa María de Caamaño parish records (baptisms/marriages 1650-1860). This is THE path to bridging both gaps.
 2. **Access Juan Bezerra Camano pre-marriage file** — Granada diocese, FamilySearch. Would name his Noya-area parents (~1710-1720).
 3. **Access Dolores + Salvador Caamano marriage record** — Buenos Aires, 23 Dec 1640. Colonial-era record may name Spanish parish of origin.
 4. **Check Salvador Varela Caamaño (1687)** — PARES digital viewer for CONTRATACION,5449,N.16. AGI emigration files are very detailed.

@@ -546,3 +546,30 @@ _End of Session 2026-10-14._
 Nothing here touches p001, Trinidad, or Brecha 1 or Brecha 2. The El Banco records only refine dates in a generation that was already proven.
 
 _End of Session 2026-10-14 (b)._
+
+---
+
+## Section: Session 2026-12-26: Morales and Rioviejo, read by eye (v43)
+
+**Full transcriptions:** `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`. **Applied to `src/data/caamano-family.json` as v43:** 430 to 444 persons, 110 to 117 families.
+
+### Results
+
+- **Trinidad Caamaño (fs022), parents proven (HIGH):** José Encarnación Caamaño (col006) and María Pantaleona Rodríguez (col007), both dead, named in his second marriage (Rioviejo, 25-X-1891, to Manuela Ortiz, col008). This contradicts the undocumented idea that he was a son of p001.
+- **Second couple of that generation (HIGH):** Manuel Antonio Caamaño (col011) and Raimunda Mesa (col012, d. 27-VI-1871, about 80), parents of Gregoria (col013, d. 1877). The margin of Gregoria's burial calls her his widow and the body calls her his daughter; both readings are kept.
+- **Facundo (col009):** another son of Trinidad and Damiana Soto, remarried in Rioviejo on 21-II-1893.
+- **Unlinked Caamaños of Rioviejo:** Toribio (col015, d. 1871), Canuta (col017, d. 1871, born about 1813) and Felipa (col018, d. 1898). Their burials name no parents.
+- **Negative:** burials of Morales 1868-1939 (100743837 and 100743838), read by eye page by page. No burial of Trinidad, no record naming the parents of Manuel E. (col003). Known gaps are listed in the transcriptions.
+
+### Corrections
+
+- **AHDS:** answered on 2026-04-13 that it does no searches on request, on-site visits only. Every earlier mention of a pending email is superseded.
+- `migration-routes.ts` said that p001's birthplace was "confirmed by email" with the AHDS. It never was; the text is corrected.
+- fs029 Emeteria Soto is the maternal grandmother of fs026, not his great-grandmother.
+- fs017: a shared first name does not prove descent from p001.
+
+### Epistemic state
+
+The parents of Manuel E. (col003) are still unproven. He is linked to neither Rioviejo couple. Nothing here bears on Galicia.
+
+_End of Session 2026-12-26._
