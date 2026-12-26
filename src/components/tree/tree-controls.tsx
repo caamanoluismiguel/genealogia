@@ -6,6 +6,7 @@
 
 import { useState } from "react";
 import type { Certainty, PersonSource } from "@/lib/genealogy/types";
+import { DEFAULT_SOURCES } from "@/stores/tree-store";
 
 interface TreeControlsProps {
   onZoomIn: () => void;
@@ -302,10 +303,13 @@ export function TreeControls({
 }: TreeControlsProps) {
   const [filtersOpen, setFiltersOpen] = useState(false);
 
-  // Count active non-default filters to show a badge on the filter button
+  // Count changes from the default view to show a badge on the filter button
   const activeFilterCount =
     (visibleSources
-      ? [...visibleSources].filter((s) => s !== "modern").length
+      ? SOURCE_TOGGLES.filter(
+          ({ key }) =>
+            visibleSources.has(key) !== DEFAULT_SOURCES.includes(key),
+        ).length
       : 0) +
     (activeCountry ? 1 : 0) +
     (minCertainty ? 1 : 0);

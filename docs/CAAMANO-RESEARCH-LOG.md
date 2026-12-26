@@ -656,6 +656,6 @@ _End of Session 2026-12-26 (f)._
 ## Section: Session 2026-12-26 (g): drawing (v49)
 
 - `layout.ts`: when both partners have parents on record, one side carries the tree and the other side's parents go one row above their child, with a line.
-- p207 and p208 moved to source `modern` (layer "Familia"), like the rest of the direct family: with source `familysearch` the default view hid them. The other Colombian Caamaños (fs, col) still need the "Censos" layer.
+- p207 and p208 moved to source `modern` (layer "Familia"), like the rest of the direct family: with source `familysearch` the default view hid them. The tree now opens with two layers, "Familia" and "Censos" (`DEFAULT_SOURCES` in `tree-store.ts`), so the other Colombian Caamaños (fs, col) show from the start.
 
 _End of Session 2026-12-26 (g)._

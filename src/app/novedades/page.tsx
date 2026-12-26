@@ -29,13 +29,14 @@ const CHANGELOG: ChangeEntry[] = [
   {
     version: 49,
     date: "2026-12-26",
-    title: "Los padres de cada cónyuge, dibujados encima",
+    title: "El árbol abre con los Caamaño de Colombia a la vista",
     type: "ui",
     persons: 554,
     families: 159,
     highlights: [
       "Antonino Castro y Emilia Erazo aparecen encima de su hija Dominga, con su línea y sin activar ningún filtro.",
-      "Lo mismo vale para las demás parejas en que se conocen los padres de los dos. Con la capa Censos activa, Miguel Caamaño Soto ya cuelga de su padre, Trinidad.",
+      "Lo mismo vale para las demás parejas en que se conocen los padres de los dos. Miguel Caamaño Soto ya cuelga de su padre, Trinidad.",
+      "El árbol abre ahora con dos capas activas, Familia y Censos: 370 personas en lugar de 190. Censos se puede quitar en Filtros.",
     ],
   },
   {
@@ -49,7 +50,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Dominga Castro, la esposa de Benjamín A. Caamaño, era 'hija legítima de Antonino Castro i Emilia Erazo, difuntos ambos'. Lo dice su partida de matrimonio, del 4 de octubre de 1889.",
       "Los nombres ya estaban en las notas de Benjamín; ahora tienen su propia ficha. La partida no dice de dónde eran.",
     ],
-    source: "Matrimonio de Benjamín y Dominga, Estación Santander, 1889 (libro de Morales, número 50)",
+    source:
+      "Matrimonio de Benjamín y Dominga, Estación Santander, 1889 (libro de Morales, número 50)",
   },
   {
     version: 47,
@@ -66,7 +68,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Estevan Caamaño tiene un nieto más, Eulogio José, nacido en 1871, hijo de Martina.",
       "Ninguna de estas partidas nombra a los padres de Manuel E. Caamaño.",
     ],
-    source: "Bautismos de Rioviejo (1871-1894), bautismo y boda en Mompós (1836 y 1850)",
+    source:
+      "Bautismos de Rioviejo (1871-1894), bautismo y boda en Mompós (1836 y 1850)",
   },
   {
     version: 46,
@@ -99,7 +102,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Entran también Estevan Camaño, de Rioviejo, con una hija y una nieta; Juana Bautista Caamaño, madrina en 1876; y, en El Banco, Melchor Camaño (1848) y Ermógenes Camaño [?] (1850).",
       "Ninguna de estas partidas nombra a los padres de Manuel E.",
     ],
-    source: "Bautismos de Morales y Rioviejo (1868-1876) · Entierros de El Banco (1848 y 1850)",
+    source:
+      "Bautismos de Morales y Rioviejo (1868-1876) · Entierros de El Banco (1848 y 1850)",
   },
   {
     version: 44,
@@ -117,7 +121,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Corrección: Benjamín y Dominga se casaron el 4 de octubre de 1889 en la Estación Santander, no en El Banco. El obispo autorizó la boda por telegrama, porque ella estaba grave, y la presenció el regidor, Miguel Caamaño Soto.",
       "Hay otros registros de un Manuel Camaño en El Banco en 1850. No se sabe si es el mismo Manuel E., así que van separados.",
     ],
-    source: "Matrimonios de Morales (1868-1894) · Matrimonios y entierros de El Banco (1847-1863) · Bautismos de Mompós, Norosí y Chiscas",
+    source:
+      "Matrimonios de Morales (1868-1894) · Matrimonios y entierros de El Banco (1847-1863) · Bautismos de Mompós, Norosí y Chiscas",
   },
   {
     version: 43,
@@ -135,7 +140,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Toribio y Canuta Camaño (1871) y Felipa Caamaño (1898) entran sin padres, porque sus partidas de entierro no los nombran. Canuta era natural de Rioviejo y nació hacia 1813, si la edad es exacta: ya había Caamaños allí antes de la fecha que la tradición da para la llegada de José Tomás.",
       "El archivo diocesano de Santiago respondió en abril que no hace búsquedas por encargo. Sus libros solo se consultan en persona.",
     ],
-    source: "Matrimonios de Morales (1891 y 1893) · Entierros de Morales y Rioviejo (1871, 1877 y 1898)",
+    source:
+      "Matrimonios de Morales (1891 y 1893) · Entierros de Morales y Rioviejo (1871, 1877 y 1898)",
   },
   {
     version: 42,
@@ -157,7 +163,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Felicia Eleutina (1864) queda confirmada como hija de Manuel y Faustina.",
       "Nuevo: Matías Caamaño, enterrado en Rioviejo en diciembre de 1897 a los 48 años, 'hijo legítimo de Trinidad Caamaño y Damiana Soto'.",
     ],
-    source: "Matrimonios de Morales (1889) y El Banco (1869) · Entierros de El Banco (1869)",
+    source:
+      "Matrimonios de Morales (1889) y El Banco (1869) · Entierros de El Banco (1869)",
   },
   {
     version: 41,
@@ -188,7 +195,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Ignacio Caamaño, anciano con estancia a cuatro leguas de Mompós, asesinado hacia 1842 junto a su nieta Buenaventura (Semanario de la Provincia de Cartagena, 1843). Es el Caamaño más antiguo hallado en el distrito de Mompós. Sin vínculo probado con Trinidad ni con José Tomás Sr.",
       "La Brecha 2 sigue abierta.",
     ],
-    source: "AGI Contratación 5590 N.6 · 5459 N.9 · 5465 N.1 R.9 · ARChV 3703,1 · Banrep (prensa 1843)",
+    source:
+      "AGI Contratación 5590 N.6 · 5459 N.9 · 5465 N.1 R.9 · ARChV 3703,1 · Banrep (prensa 1843)",
   },
   {
     version: 32,

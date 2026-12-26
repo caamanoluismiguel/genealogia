@@ -5,6 +5,12 @@
 import { create } from "zustand";
 import type { Certainty, PersonSource } from "@/lib/genealogy/types";
 
+/** Layers shown when the tree opens: the family plus the parish records. */
+export const DEFAULT_SOURCES: readonly PersonSource[] = [
+  "modern",
+  "familysearch",
+];
+
 interface TreeState {
   /** Currently selected person ID */
   selectedPersonId: string | null;
@@ -66,7 +72,7 @@ export const useTreeStore = create<TreeState>()((set) => ({
   comparePersonA: null,
   comparePersonB: null,
 
-  visibleSources: new Set<PersonSource>(["modern"]),
+  visibleSources: new Set<PersonSource>(DEFAULT_SOURCES),
   activeCountry: null,
   minCertainty: null,
 
