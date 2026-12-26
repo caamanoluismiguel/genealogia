@@ -235,6 +235,18 @@ Siguen las dos parejas de Rioviejo como posibles padres de Manuel E., ninguna pr
 
 **Límite del método:** lectura a tamaño de página, ampliando solo las partidas con Caamaño y las dudosas. El libro empieza en 1868, así que no alcanza las bodas de la generación de los padres de Manuel.
 
+### 12. Libro de informaciones matrimoniales desde 1886 (grupo 100743844): leído solo en parte
+La lectura se detuvo el 26 de diciembre de 2026 porque FamilySearch empezó a fallar. **El resto del libro queda sin leer.**
+
+**Leído a ojo, página completa:** img 4 a 45, páginas 1 a 42 (20-X-1886 a enero de 1888), salvo las img 33 y 34 (páginas 30 y 31), que no cargaron bien. Son de un expediente de Manuel Esteban Cruzado.
+- **Único Caamaño:** María Efigenia (img 13 y 14; ver sección 2).
+
+**Visto fuera de ese tramo, solo para buscar expedientes citados:** img 53 y 54 (Marto; ver sección 3), 86 y 87 (María Matías Caña; ver sección 4). Las img 51, 52, 64, 65 y 88 a 91 se miraron sin leer el pie de página completo; no se vio ningún Caamaño en lo visible.
+
+**Sin leer:** img 46 a 50, 55 a 63, 66 a 85 y 92 a 280. No se puede decir que no haya Caamaño ahí.
+- Expedientes citados que quedan pendientes: Margarita Caamaño (páginas 180 y 181) y Rufino Caamaño (páginas 192 y 193). Las citas de página no siempre coinciden con el libro.
+- Los expedientes leídos rara vez nombran a los padres de los novios, así que es poco probable, aunque posible, que este libro nombre a los de Manuel.
+
 ---
 
 ## El Banco, Mompós, Norosí y Chiscas: otras partidas leídas en imagen (v44)
@@ -298,8 +310,43 @@ Dirección de cada imagen: https://www.familysearch.org/ark:/61903/3:1: seguido 
 - **José Eustaquio, Rioviejo, 6-II-1876 (ALTA).** Vol. 2, img 284, página 280, partida 531 (29 del año) (3QS7-89GZ-CH39). Hijo natural reconocido de Ano José Pedrosa con Matilde Ballesteros. Madrina: **Juana Bautista Caamaño**, con Manuel de Jesus Campo.
 - **María Eusebia, Rioviejo, 29-VI-1873 (ALTA).** Vol. 2, img 23, página 19, partida 35 (3QS7-89GZ-C453). Nació el 4-III-1873, "hija natural de Natividad Jimenez i Martina Flórez, naturales i vecinas de la agregacion. Abuelos paternos, Escolástico Jimenez i Petrona P. Roble: abuelos maternos **Estevan Camaño i Bernabela Flórez**". Padrinos Basilio Otálvarez i Melchora Cárdenas.
 
-### 3. Estado de la lectura
-- Vol. 2 (100743814): img 4 a 23 (1-IV a 29-VI-1873, páginas 1 a 19) leídas a ojo, e img 284. La img 28 llegó incompleta y la lectura quedó en pausa el 26-XII-2026 porque FamilySearch estaba fallando. Sigue desde la img 24. Partidas 1 a 3 con tinta muy pálida.
+### 3. Partidas señaladas por el índice, abiertas una por una (26-XII-2026)
+Todas del vol. 2 (grupo 100743814).
+
+#### 3a. Benjamín A. Caamaño, padrino en Rioviejo, 9-II-1877 (ALTA, ampliada)
+- Img 368, página 363, partida 634 (29 del año). Imagen: https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C41Z
+
+> "En la Capilla de san Pedro Apóstol, vulgo, de Rioviejo, agregacion dela parroquia de san Sebastian Mártir, vulgo, de Moráles, á los nueve dias del mes de Febrero del año de mil ochocientos setenta y siete: Yo el Presbítero Justo Pastor Sálas, Cura Rector interino dela dicha parroquia y sus agregaciones, bautizé solemnemente á María Sebastiana, que nació el dia veinte de Enero último, es hija natural de Natividad Barbosa, padre no conocido, Abuelos Alejo Barbosa y Juana Zoila Payares, difunta. Son sus padrinos **Benjamin A. Caamaño** y Melchora Cárdenas, á quienes advertí el parentesco espiritual y demas obligaciones de su cargo.– Doi fe. Justo P. Sálas"
+
+- **Prueba** que un Benjamín A. Caamaño estaba en Rioviejo el 9-II-1877, en edad de ser aceptado como padrino.
+- **Se deduce:** es casi seguro Benjamín (p013), por el nombre completo con la inicial y porque su media hermana Rudesinda ya vivía allí, casada con Miguel Caamaño Soto. La partida no nombra a sus padres ni dice de dónde era. Si es él, nació bastante antes de 1869; la partida no da su edad.
+- **No prueba** parentesco con los Caamaño de Rioviejo.
+
+#### 3b. Jacob Andrés, Rioviejo, 29-XII-1874 (ALTA)
+- Img 178 y 179, páginas 173 y 174, partida 332. Imagen: https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C4W6
+- "bautizé solemnemente á Jacob Andrés, que nació el dia veintiocho de Noviembre último, hijo lejítimo de los Señores **Miguel Caamaño Soto i Rudesinda Ranjel, natural del Banco**. Abuelos paternos **Trinidad Caamaño i Damiana Soto**: abuelos maternos, Pedro Pablo Ranjel, difunto, i Faustina Reales. Son padrinos el que suscribe i la Señora Dolores Castañeda".
+- Confirma a los cuatro abuelos. No llama difunta a Faustina.
+
+#### 3c. Simón Tiburcio, Rioviejo, 28-XII-1874 (ALTA)
+- Img 177, página 172, partida 329 (3QS7-89GZ-C4HK). Nació el 28 de octubre último. "hijo natural reconocido, de Natividad Jimenez, tenido con **Martina Caamaño**, ambos dela misma naturaleza i vecindad. Abuelos paternos, Escolástico Jimenez i Petrona P. Roble: abuelos maternos, **Estevan Caamaño i Bernabela Flórez**. Son sus padrinos Basilio Otálvarez i Melchora Cárdenas".
+- **La misma madre lleva dos apellidos:** en junio de 1873 el cura la anotó "Martina Flórez" (partida 35, sección 2) y aquí "Martina Caamaño", con el mismo compañero, los mismos abuelos y los mismos padrinos. A un Caamaño se le puede encontrar con el apellido de la madre.
+- Ni aquí ni en 1873 se llama difunto a Estevan. El silencio no prueba que viviera.
+
+#### 3d. Justa Pastora, Rioviejo, 20-X-1875 (ALTA lo leído; falta el comienzo)
+- Img 251, página 247 (3QS7-89GZ-CH7P); el comienzo está en la img 250, que no abrió. Nació el 8 de agosto último, "hija natural reconocida, de Faustino Morato, habida con **Telésfora Caamaño**, ambos dela misma naturaleza i vecindad. Abuelos paternos Silverio [Acé?] i María de Jesus Morato: abuelos maternos, **Isidro Caamaño i Calista Cañas, difuntos**. Son sus padrinos **Facundo Caamaño i Dolores Padilla de Caamaño**".
+- **Prueba** que Isidro Caamaño y Calista Cañas ya habían muerto en octubre de 1875 y eran padres de Telésfora. Otra pareja de la generación de los abuelos.
+- "Padilla de Caamaño" muestra que Dolores era mujer de un Caamaño. No dice que fuera la de Facundo, ni cuál Facundo es este (hay al menos dos).
+
+#### 3e. Padrinos
+- **Rufa Caamaño**, madrina de Guadalupe José, Rioviejo, 29-XII-1874 (img 177-178, partida 330), con José de los Ángeles Hoyos. ALTA.
+- **Miguel Caamaño Soto**, padrino de José Remigio, Rioviejo, 29-XII-1874 (img 179, página 174, partida 333), con María Flórez de Otálvarez. ALTA.
+
+### 4. Estado de la lectura
+- Ninguna partida leída nombra a los padres de Manuel E. Caamaño (col003).
+- **Leídas a ojo, en orden:** vol. 2, img 4 a 23 (1-IV a 29-VI-1873, páginas 1 a 19). Las partidas 1 a 3 tienen la tinta muy pálida.
+- **Abiertas por el índice:** vol. 2, img 177, 178, 179, 251, 284 y 368; Rioviejo vol. 1 (100744085), img 78.
+- **Lectura detenida el 26-XII-2026:** la img 250 (3QS7-89GZ-CH7K) dio "Unable to Display Image. Try refreshing the page, or come back later". No se reintentó. El mensaje no dice la causa.
+- **Sin leer:** el resto del vol. 2 y todo el vol. 3 (1879-1883).
 
 ---
 
@@ -376,3 +423,14 @@ FamilySearch respondió "servicio no disponible" (código 503) en la img 100 y n
 | Ermógenes Camaño [?], El Banco, 15-II-1850, soltero, cólera; el apellido podría ser Camacho (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9Q1-4) | col092 |
 
 Facundo y Felipa, padrinos en 1868, quedaron anotados en las fichas de col009, col020 y col018, porque no se sabe quiénes son.
+
+## Lo que entró en la v46
+
+| Personas | Id |
+|---|---|
+| Isidro Caamaño, Calista Cañas, su hija Telésfora, Faustino Morato y la nieta Justa Pastora | col093-097 |
+| Simón Tiburcio, hijo de Martina Caamaño (o Flórez, col085) | col098 |
+| Dolores Padilla de Caamaño, madrina | col099 |
+| Rufa Caamaño, madrina | col100 |
+
+Jacob Andrés se identificó con p047, Jacob Caamaño Rangel. El padrino de 1877 quedó anotado en la ficha de Benjamín (p013).

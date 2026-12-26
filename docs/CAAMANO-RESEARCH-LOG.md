@@ -612,3 +612,17 @@ _End of Session 2026-12-26 (b)._
 - Reading of FamilySearch images was paused on 2026-12-26 because the site stopped answering. Index-only leads were not applied.
 
 _End of Session 2026-12-26 (c)._
+
+---
+
+## Section: Session 2026-12-26 (d): index-pointed Morales baptisms (v46)
+
+**Applied as v46:** 517 to 525 persons, 145 to 147 families (col093-col100, fsf57-fsf58).
+
+- **p013 Benjamín A.:** godfather in Rioviejo on 9-II-1877. Identity very likely, not stated. If so, he was born well before 1869.
+- **p047 Jacob:** baptized Jacob Andrés, born 28-XI-1874; all four grandparents named. Match with the adult Jacob inferred from name and parents.
+- **New couple:** Isidro Caamaño and Calista Cañas, both dead by 20-X-1875, parents of Telésfora.
+- **Surname caveat:** Martina (col085) appears as Flórez in 1873 and Caamaño in 1874.
+- No record names the parents of Manuel E. (col003).
+
+_End of Session 2026-12-26 (d)._

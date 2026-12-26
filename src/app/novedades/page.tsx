@@ -27,6 +27,22 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 46,
+    date: "2026-12-26",
+    title: "Benjamín, padrino en Rioviejo en 1877",
+    type: "descubrimiento",
+    persons: 525,
+    families: 147,
+    highlights: [
+      "Un 'Benjamin A. Caamaño' fue padrino en Rioviejo el 9 de febrero de 1877. Es casi seguro el Benjamín de la familia, porque su media hermana Rudesinda vivía allí, aunque la partida no nombra a sus padres. Si es él, nació bastante antes de 1869.",
+      "Jacob Caamaño Rangel ya tiene fecha de nacimiento: 28 de noviembre de 1874. Su bautismo nombra a los cuatro abuelos. Que sea el Jacob que se casó en 1909 se deduce del nombre y de los padres.",
+      "Nueva pareja de la generación de los abuelos: Isidro Caamaño y Calista Cañas, muertos antes de octubre de 1875, con su hija Telésfora y una nieta.",
+      "Martina, la hija de Estevan Caamaño, aparece con dos apellidos: Flórez en 1873 y Caamaño en 1874. Otros Caamaño pueden estar anotados con el apellido de la madre.",
+      "Entran también Simón Tiburcio, hijo de Martina, y dos madrinas: Rufa Caamaño y Dolores Padilla de Caamaño.",
+    ],
+    source: "Bautismos de Morales y Rioviejo (1874-1877)",
+  },
+  {
     version: 45,
     date: "2026-12-26",
     title: "Un Manuel Estevan Caamaño en Rioviejo",
