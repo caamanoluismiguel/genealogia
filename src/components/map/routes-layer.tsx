@@ -327,6 +327,10 @@ export function RoutesLayer() {
                     alt={poi.name}
                     className="h-40 w-full object-cover"
                     loading="lazy"
+                    onError={(e) => {
+                      // Si Commons no responde, la ficha queda sin foto y no con una imagen rota.
+                      e.currentTarget.parentElement?.classList.add("hidden");
+                    }}
                   />
                   <span className="absolute bottom-1 right-1 rounded bg-black/60 px-1.5 py-0.5 text-[9px] text-white">
                     {poi.photoCredit}
