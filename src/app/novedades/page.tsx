@@ -27,6 +27,18 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 49,
+    date: "2026-12-26",
+    title: "Los padres de cada cónyuge, dibujados encima",
+    type: "ui",
+    persons: 554,
+    families: 159,
+    highlights: [
+      "Antonino Castro y Emilia Erazo aparecen encima de su hija Dominga, con su línea y sin activar ningún filtro.",
+      "Lo mismo vale para las demás parejas en que se conocen los padres de los dos. Con la capa Censos activa, Miguel Caamaño Soto ya cuelga de su padre, Trinidad.",
+    ],
+  },
+  {
     version: 48,
     date: "2026-12-26",
     title: "Los padres de Dominga Castro",

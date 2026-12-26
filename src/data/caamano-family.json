@@ -8580,7 +8580,7 @@
       "lastName": "Castro",
       "gender": "male",
       "deathDate": "<1889-10-04",
-      "source": "familysearch",
+      "source": "modern",
       "certainty": "proven",
       "certaintyReason": "Primary record image read (FamilySearch)",
       "events": [],
@@ -8593,7 +8593,7 @@
       "lastName": "Erazo",
       "gender": "female",
       "deathDate": "<1889-10-04",
-      "source": "familysearch",
+      "source": "modern",
       "certainty": "proven",
       "certaintyReason": "Primary record image read (FamilySearch)",
       "events": [],
@@ -9674,7 +9674,7 @@
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 48,
+    "version": 49,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
@@ -9682,7 +9682,7 @@
         "circumstantial": 306,
         "hypothetical": 62
       },
-      "version": 48
+      "version": 49
     }
   }
 }

@@ -650,3 +650,12 @@ _End of Session 2026-12-26 (e)._
 - **Antonino Castro and Emilia Erazo:** parents of p014 Dominga Castro, both dead before 4-X-1889. Source: her marriage entry (image read 2026-10-14). They had been named only in the notes of p013; no reason for leaving them out was found.
 
 _End of Session 2026-12-26 (f)._
+
+---
+
+## Section: Session 2026-12-26 (g): drawing (v49)
+
+- `layout.ts`: when both partners have parents on record, one side carries the tree and the other side's parents go one row above their child, with a line.
+- p207 and p208 moved to source `modern` (layer "Familia"), like the rest of the direct family: with source `familysearch` the default view hid them. The other Colombian Caamaños (fs, col) still need the "Censos" layer.
+
+_End of Session 2026-12-26 (g)._

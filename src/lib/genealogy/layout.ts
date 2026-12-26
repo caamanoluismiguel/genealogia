@@ -59,10 +59,18 @@ export function computeTreeLayout(
     return familyIds?.[0];
   }
 
-  /** Whether at least one parent of this person is in the (filtered) index. */
+  /**
+   * Whether some parent in the (filtered) index would draw this person below
+   * them. A parent only draws the children of their first family, plus those
+   * they had alone.
+   */
   function hasParents(personId: string): boolean {
     const family = index.families.get(index.childIn.get(personId) ?? "");
-    return !!family?.parents.some((id) => index.persons.has(id));
+    return !!family?.parents.some(
+      (id) =>
+        index.persons.has(id) &&
+        (family.parents.length === 1 || getFamilyAsParent(id) === family.id),
+    );
   }
 
   /**
