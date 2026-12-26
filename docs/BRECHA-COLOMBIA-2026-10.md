@@ -59,7 +59,7 @@ Búsqueda en FamilySearch con la sesión de LM en Chrome. Las secciones "Hallazg
 4. Registro civil o bautismo de Luis Alberto (1949) y la tarjeta DAS citada.
 5. Expediente matrimonial de 1889 (San Roque de Aguachica, diócesis de Ocaña, y archivo diocesano de Santa Marta).
 6. Libros de Morales y Rioviejo anteriores a 1868 (Magangué o Cartagena).
-7. Pendientes de imagen: Manuel Felipe en el Rosario, posible identidad Manuel Felipe = Manuel J. (p019/p163), Brígida p109 frente a Eduvigis p183.
+7. Pendientes de imagen: Manuel Felipe en el Rosario, posible identidad Manuel Felipe = Manuel J. (p019/p163), bautismo de María García Caamaño (1917), hija de Eduvigis p183 (separada de Brígida p109 en v50).
 
 ## Mompós, Bautismos 1821-1827 (463 img), revisado completo
 - Sin ningún Caamaño de Rioviejo. El índice marca tres entradas de Mompós: img 92 "Toribia Josefa Caman", img 236 "Toribia Josefa Camango" (no vistas a ojo) e img 230, donde Juliana Pastora Camaño es madrina en un bautismo de 1824 (vista). Misma familia Camaño de Mompós; sin vínculo con Rioviejo.

@@ -29,7 +29,7 @@ Personal genealogy web app for the Caamaño family. **423 persons, 115 families,
 - **PARES persons:** IDs `pa001`-`pa030` (Catastro Ensenada 13 Caamaños + AGI Contratación Muros Luaces chain + AHN OM Caballeros San Juan + Chancillería Valladolid + Inquisición + JARE + AGS)
 - **Geneanet persons:** IDs `gn001`-`gn061` (Bazarra-Caamaño Porto do Son, Jacobo Malvarez, Pedro 1712-1767, Tomás Raimundo Agapito PR, Mexican branch Domingo Antonio → José Luis)
 - **Galiciana persons:** `fs058` (Joseph Caamaño 1803) + `fs059` (Francisco García presbítero) — via testament 1803 Santa María de Caamaño
-- **CEMLA passengers:** IDs `cm001`-`cm007` (Buenos Aires ship manifests — Tomás 1905 family)
+- **CEMLA passengers:** IDs `cm001`-`cm007`, sin `cm005` (unida con `cm001` en v50) (Buenos Aires ship manifests — Tomás 1905 family)
 - **Genealogías de Colombia:** IDs `gc001`-`gc012` (Juan de Caamaño → Antioquia 1744, Clara 1502, Juana María Bogotá 1689, Ecuador presidential line) — **fs051/fs052/fs053 merged here v36** (1713 Martínez Porrúa = gc005-007)
 - **Uruguay:** ID `uy001` (José Caamaño Soto)
 - **Gap marker:** ID `gap001`
@@ -409,9 +409,9 @@ npx tsc --noEmit     # Type check
 | SVG foreignObject   | HTML-styled person cards inside SVG tree layout.                   |
 | Immutable mutations | Pure functions. Easy to test, undo-friendly.                       |
 
-## Current State (v49, 2026-12-26)
+## Current State (v50, 2026-12-26)
 
-- **v49:** 554 personas, 159 familias. Certeza: 186 proven / 306 circumstantial / 62 hypothetical.
+- **v50:** 548 personas, 159 familias. Certeza: 184 proven / 302 circumstantial / 62 hypothetical. Siete duplicados unidos (cm005, h041 a h046 ya no existen; ver el registro, sección (h)).
 - **Posibles registros de Manuel E. (col003) como abuelo, SIN PROBAR y sin enlazar:** Manuel Estevan (col069, Rioviejo) y Manuel E. (col075, Morales).
 - **Caamaños colombianos sin vínculo probado con la línea:** col020-col127 (Arenal, Regidor, Rioviejo, Norosí, El Banco, Mompós, Chiscas). Solo entran los leídos en imagen; lo visto solo en índice no se agrega.
 - **Padres de Trinidad (fs022) probados:** José Encarnación Caamaño (col006) × María Pantaleona Rodríguez (col007), segundo matrimonio de Trinidad, Rioviejo, 25-X-1891. Trinidad ya no se considera hijo de p001.
@@ -443,7 +443,7 @@ npx tsc --noEmit     # Type check
 - **Brecha 0 (p001 → tú):** ✅ CERRADA con partidas primarias (Néstor partida #1055 El Banco, Damiana Soto defunción 1883 AHDS-Magangué).
 - **Brecha 1 (1540-1710 noble→común):** ❌ NO cerrada. ~40% avance (Bernarda de Luces Bazarra, García "El Alto", Depo fondo).
 - **Brecha 2 (1700-1815 p001 padres):** ❌ NO cerrada. Strong candidates identificados en costa Barbanza (fs058 Joseph Caamaño 1803 Sta Mª de Caamaño, fs060 Francisco 1831 Abelleira, fs062 Benito 1837 Muros, pa020-pa022 Luaces-Caamaño chain Muros 1660-1727). **Cero enlace sacramental primario a p001.**
-- **Migración 1713 Muros→Colombia** (Martínez Porrúa Caamaño × Revola Porrúa Amazur, gc005-gc007): DOCUMENTADA vía AGI Contratación + Pedigree Resource File Otálvaro 2024. **NO establecido parentesco con nuestra línea.** Merged v36 en cluster Genealogías de Colombia ya existente.
+- **Migración 1713 Muros→Colombia** (Martínez Porrúa Caamaño × Revola Porrúa Amazur, gc005-gc007): solo según el Pedigree Resource File de Otálvaro (2024); no hay signatura del AGI en el repositorio, y su hijo nació en Muros en 1720 (v50). **NO establecido parentesco con nuestra línea.** Merged v36 en cluster Genealogías de Colombia ya existente.
 - **p001 José Tomás Caamaño Sr:** sin documento primario directo. Existe como construcción narrativa de tradición oral. La evidencia sube la probabilidad del **origen parroquial** (Santa María de Caamaño, Porto do Son) al ~85-90% pero NO prueba al individuo.
 - **Fuentes primarias citables nuevas en esta sesión:**
   - **AGI ES.41091.AGI//CONTRATACION,5590,N.6** — Autos bienes difuntos Ignacio de Luaces (Muros, †Ultramar 1727)
@@ -525,7 +525,7 @@ See `docs/FAMILYSEARCH-FINDINGS.md` for full details.
 
 | ID        | Name               | Born  | Ship              | Port            | Date       | Match                                                                 |
 | --------- | ------------------ | ----- | ----------------- | --------------- | ---------- | --------------------------------------------------------------------- |
-| **cm001** | **Tomás Caamaño**  | ~1863 | P. de Satrústegui | **Villagarcía** | 1905-01-25 | **Same name as patriarch p001!** With children Amalia (6), Manuel (5) |
+| **cm001** | **Tomás Caamaño**  | ~1863 | P. de Satrústegui | **Villagarcía** | 1905-01-25 | Not p001 (b. ~1815). With children Amalia (6), Manuel (5) |
 | cm002     | José María Caamaño | ~1882 | Nile              | Vigo            | 1897-10-23 | Same name as brother p003                                             |
 | cm003     | Felipe Caamaño     | ~1860 | Rosario           | Coruña          | 1899-10-07 | Marinero — same Felipe from census? (fs015)                           |
 | cm004     | Salvador Caamaño   | ~1900 | Darmstadt         | Villagarcía     | 1906-12-12 | Same name as brother p004. With Víctor (42) + Antonia (12)            |

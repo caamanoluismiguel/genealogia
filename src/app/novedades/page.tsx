@@ -27,6 +27,21 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 50,
+    date: "2026-12-26",
+    title: "Personas repetidas y fechas imposibles, corregidas",
+    type: "corrección",
+    persons: 548,
+    families: 159,
+    highlights: [
+      "Siete personas estaban dos veces y ahora tienen una sola ficha, con las fuentes de las dos: Tomás, el pasajero de 1905, y seis de la rama de Ferrol y Romelle. Cuando las fechas no coincidían quedan las dos, marcadas como dudosas.",
+      "Brígida Caamaño y Eduvigis Caamaño Romero estaban mezcladas en una ficha. Ahora son dos mujeres: Eduvigis es la hija de Tomás y Eusebia Romero.",
+      "Se quitaron o se marcaron las fechas que no podían ser, como un nacimiento hacia 1720 en alguien con papeles de 1689. Cada ficha explica el motivo.",
+      "Entra María Inés [?] Molano, con quien Benjamín Caamaño Castro se casó en San Martín (Meta) en 1958.",
+      "Siguen abiertos los padres de García de Caamaño 'El Alto' y cuál de los dos hermanos, Rafael o Joaquín, murió en 1849.",
+    ],
+  },
+  {
     version: 49,
     date: "2026-12-26",
     title: "El árbol abre con los Caamaño de Colombia a la vista",

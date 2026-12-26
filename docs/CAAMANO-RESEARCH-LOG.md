@@ -659,3 +659,22 @@ _End of Session 2026-12-26 (f)._
 - p207 and p208 moved to source `modern` (layer "Familia"), like the rest of the direct family: with source `familysearch` the default view hid them. The tree now opens with two layers, "Familia" and "Censos" (`DEFAULT_SOURCES` in `tree-store.ts`), so the other Colombian Caamaños (fs, col) show from the start.
 
 _End of Session 2026-12-26 (g)._
+
+---
+
+## Section: Session 2026-12-26 (h): duplicates and impossible dates (v50)
+
+**Applied as v50:** 554 to 548 persons, 159 families. Every proposal of the expert workbook ("Duplicados", "Fechas imposibles") was checked against the tree and its cited source first.
+
+- **Merged (removed id into kept id):** cm005 into cm001; h041 into fs037; h042 into fs038; h043 into fs039; h044 into pa017; h045 into fs035; h046 into fs036; family fsf18 into gcf03. The kept record quotes the note of the removed one. Where dates differ both stay in the note, marked doubtful.
+- **Death in 1849:** given to Rafael (pa017) by one source and to Joaquín (pa016) by another. Marked doubtful on both; not decided.
+- **Split:** p109 Brígida (daughter of p045, family list) and p183 Eduvigis (daughter of p195 and p196, index only). Certainty of p109 and p195 lowered to circumstantial: no image has been read.
+- **Dates corrected:** p013 (before 30-VIII-1869), pa014 (1716), p160 and p161 (full dates, index only), h029 (one date), fs026 (entry 78, 128 in pencil).
+- **Dates removed:** h047 (~1720), pa010 (~1695), uy001 (1889 is the year of the voyage), the death in Colombia of gc005 and gc006.
+- **Marked doubtful:** h001, h017, h019, gcf02 with gc005, fs022, p182, p194, col024.
+- **Links removed:** pa011 is no longer a child of pa010 and pa014.
+- **Places:** gn042 (Muros is in A Coruña), fs037 (Romelle in Zas).
+- **Added:** p209 María Inés [?] Molano, second wife of p015 (1958), from the margin note of his baptism (image read 2026-10-14), family f203.
+- **Left as they are:** every pair marked "posible", h019's two sets of parents, and the surnames of p091 and p098, which are for the family to settle.
+
+_End of Session 2026-12-26 (h)._
