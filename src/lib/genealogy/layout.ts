@@ -120,6 +120,23 @@ export function computeTreeLayout(
       }
     }
 
+    // Children either parent had alone, in a family with no other parent
+    // recorded: nothing else in the tree would place them.
+    const soloChildren: { parentId: string; childId: string }[] = [];
+    for (const parentId of family.parents) {
+      for (const otherId of index.parentOf.get(parentId) ?? []) {
+        const other = index.families.get(otherId);
+        if (otherId === familyId || !other || other.parents.length !== 1) {
+          continue;
+        }
+        for (const childId of other.children) {
+          if (placed.has(childId)) continue;
+          const childNode = layoutPerson(childId, generation + 1);
+          if (childNode) soloChildren.push({ parentId, childId });
+        }
+      }
+    }
+
     // Determine the span of children
     const childEndX = cursorX;
     const childrenWidth = childEndX - childStartX;
@@ -129,7 +146,7 @@ export function computeTreeLayout(
 
     // Center parents above children (or use cursor if no children)
     let parentX: number;
-    if (childNodes.length > 0) {
+    if (childNodes.length + soloChildren.length > 0) {
       const childCenter = childStartX + childrenWidth / 2;
       parentX = childCenter - pairWidth / 2;
       // Ensure parents don't overlap with already-placed nodes to the left
@@ -181,6 +198,9 @@ export function computeTreeLayout(
         toId: childNode.personId,
         type: "parent-child",
       });
+    }
+    for (const { parentId, childId } of soloChildren) {
+      edges.push({ fromId: parentId, toId: childId, type: "parent-child" });
     }
 
     // Ensure cursor is past this entire subtree

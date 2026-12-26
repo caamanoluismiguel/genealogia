@@ -408,15 +408,15 @@ npx tsc --noEmit     # Type check
 | SVG foreignObject   | HTML-styled person cards inside SVG tree layout.                   |
 | Immutable mutations | Pure functions. Easy to test, undo-friendly.                       |
 
-## Current State (v46, 2026-12-26)
+## Current State (v47, 2026-12-26)
 
-- **v46:** 525 personas, 147 familias. Certeza: 157 proven / 306 circumstantial / 62 hypothetical.
+- **v47:** 552 personas, 158 familias. Certeza: 184 proven / 306 circumstantial / 62 hypothetical.
 - **Posibles registros de Manuel E. (col003) como abuelo, SIN PROBAR y sin enlazar:** Manuel Estevan (col069, Rioviejo) y Manuel E. (col075, Morales).
-- **Caamaños colombianos sin vínculo probado con la línea:** col020-col100 (Arenal, Regidor, Rioviejo, Norosí, El Banco, Mompós, Chiscas). Solo entran los leídos en imagen; lo visto solo en índice no se agrega.
+- **Caamaños colombianos sin vínculo probado con la línea:** col020-col127 (Arenal, Regidor, Rioviejo, Norosí, El Banco, Mompós, Chiscas). Solo entran los leídos en imagen; lo visto solo en índice no se agrega.
 - **Padres de Trinidad (fs022) probados:** José Encarnación Caamaño (col006) × María Pantaleona Rodríguez (col007), segundo matrimonio de Trinidad, Rioviejo, 25-X-1891. Trinidad ya no se considera hijo de p001.
 - **Padres de Manuel E. (col003, padre de Benjamín): SIN DOCUMENTO.** Dos parejas posibles en Rioviejo, ninguna probada: col006 × col007 y Manuel Antonio (col011) × Raimunda Mesa (col012). No enlazar sin una partida que lo diga.
 - **La línea directa documentada es** col003 Manuel E. → p013 Benjamín → p023 Néstor → p037 Luis → p151 Luis Miguel. El esquema de linaje de arriba (v38) que pasa por p001 y p006 es tradición oral.
-- **IDs `col###`:** Caamaños colombianos y sus cónyuges (col001-col100; col004 se fusionó y no se reutiliza).
+- **IDs `col###`:** Caamaños colombianos y sus cónyuges (col001-col127; col004 se fusionó y no se reutiliza).
 - Transcripciones en `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`.
 
 ## v41 (2026-10-14)
@@ -438,7 +438,7 @@ npx tsc --noEmit     # Type check
 
 - **Data:** **423 personas, 115 familias, versión 38**. **+82 personas en una sesión** integrando PARES/AGI Contratación, AHN Órdenes Militares, Galiciana (testamento 1803 Sta María de Caamaño), Real Audiencia de Galicia, Real Chancillería Valladolid, Inquisición Córdoba, JARE México, DR Luaces-Caamaño chain de Muros.
 - **Código:** TypeScript strict, `npx tsc --noEmit` clean, `npm run build` OK (427 rutas estáticas).
-- **Deploy:** commit `9fab5ca` (v38) en main, GitHub Actions verde, sitio live.
+- **Deploy:** v38 en main, GitHub Actions verde, sitio live.
 - **Brecha 0 (p001 → tú):** ✅ CERRADA con partidas primarias (Néstor partida #1055 El Banco, Damiana Soto defunción 1883 AHDS-Magangué).
 - **Brecha 1 (1540-1710 noble→común):** ❌ NO cerrada. ~40% avance (Bernarda de Luces Bazarra, García "El Alto", Depo fondo).
 - **Brecha 2 (1700-1815 p001 padres):** ❌ NO cerrada. Strong candidates identificados en costa Barbanza (fs058 Joseph Caamaño 1803 Sta Mª de Caamaño, fs060 Francisco 1831 Abelleira, fs062 Benito 1837 Muros, pa020-pa022 Luaces-Caamaño chain Muros 1660-1727). **Cero enlace sacramental primario a p001.**

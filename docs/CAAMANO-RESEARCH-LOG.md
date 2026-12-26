@@ -626,3 +626,17 @@ _End of Session 2026-12-26 (c)._
 - No record names the parents of Manuel E. (col003).
 
 _End of Session 2026-12-26 (d)._
+
+---
+
+## Section: Session 2026-12-26 (e): remaining index-pointed entries (v47)
+
+**Applied as v47:** 525 to 552 persons, 147 to 158 families (col101-col127, fsf59-fsf69).
+
+- **Felipe Camaño and María del Rosario Soto (col106-107):** parents of María Asunción (col109), named in the baptism of Justo Rufino, Rioviejo, 24-III-1873. That she is the María Asunción of 1876 is inferred from the same partner, dead in both entries, and the same place.
+- **José de los Santos Caamaño (col101)** and Vicenta Tafur; **Pedro José Camaño (col114)** and Águeda López, kept apart from col024 and col025.
+- **Mompós:** Segundo Camaño and Francisca Muñoz (col120-121), daughter Margarita Josefa, baptized 1836, married 1850.
+- **Layout:** `layout.ts` now also places children a parent had alone in a second family (Eulogio José, col119). Earlier positions are unchanged.
+- No record names the parents of Manuel E. (col003), and none of these couples is linked to him.
+
+_End of Session 2026-12-26 (e)._

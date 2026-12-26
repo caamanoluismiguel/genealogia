@@ -135,9 +135,17 @@ Transcripciones completas en `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`.
 - **Manuel E. Camaño (col075):** padre de María Andrea Avelina Campo, de Morales, con Inés Faustina Campo (bautismo del 30-V-1873, que no lo llama difunto).
 - **A favor de que sean col003:** el nombre, la inicial y, en el primero, el pueblo. **En contra:** col003 murió en octubre de 1869 y las dos partidas de 1873 no lo dicen. Ninguna nombra El Banco, a Faustina Reales ni a Benjamín.
 - **Qué lo resolvería:** un entierro o un matrimonio de Ramón Aquilino o de María Andrea Avelina que diga cuándo o dónde murió su padre.
-- **Estado de la lectura:** en pausa el 26-XII-2026 porque FamilySearch dejó de responder. Bautismos 1873-1883: leídas las img 4 a 23, 177 a 179, 251, 284 y 368 de 486. Bautismos 1868-1873: leídas 17 imágenes de unas 340.
+- **Estado de la lectura:** en pausa el 26-XII-2026 porque FamilySearch dejó de responder. Bautismos 1873-1883: leídas las img 4 a 23, 143, 177 a 179, 251, 281, 284 y 368 de 486. Bautismos 1868-1873: leídas 17 imágenes de unas 340.
 
 ## Actualización, 2026-12-26, cuarta tanda (v46)
 - **Benjamín en Rioviejo, 9-II-1877:** 'Benjamin A. Caamaño' es padrino de María Sebastiana. Casi seguro p013. Si es él, nació bastante antes de 1869, lo que obliga a buscar su bautismo antes de 1860 también.
 - **Isidro Caamaño (col093) × Calista Cañas (col094),** difuntos en octubre de 1875: otra pareja de la generación de los padres de Manuel E. Sin vínculo documentado con él.
 - **Ojo con los apellidos:** Martina, hija de Estevan Caamaño, sale como Flórez en 1873 y como Caamaño en 1874. Buscar también por el apellido de la madre.
+
+## Actualización, 2026-12-26, quinta tanda (v47)
+- **Tres parejas más en Rioviejo, sin vínculo documentado con Manuel E. (col003):** Felipe Camaño (col106) × María del Rosario Soto, padres de María Asunción; José de los Santos Caamaño (col101, muerto antes de septiembre de 1874) × Vicenta Tafur; Pedro José Camaño (col114) × Águeda López.
+- **Felipe es otro candidato por generación:** su hija ya era abuela en 1875. Ninguna partida lo une a Manuel E.
+- **Pedro José y Pedro Francisco (col024):** los dos con una Águeda López. Pueden ser el mismo hombre; sin probar.
+- **Manuel Estevan (col069):** su muerte antes de febrero de 1876 queda más firme, pero el mismo cura ya anotaba difuntos en 1872 y en 1873 no lo llamó así. Sigue sin probarse que sea col003.
+- **Mompós:** Segundo Camaño (col120) × Francisca Muñoz, hacia 1836. Nada los une a Rioviejo.
+- **Lectura en FamilySearch detenida** el 26-XII-2026. Quedan sin leer el resto de los bautismos de Morales de 1868 a 1883 y las informaciones matrimoniales desde 1886.

@@ -270,7 +270,7 @@ De los matrimonios de Morales entraron: Arenal, col020-027; Regidor, col028-033;
 
 ---
 
-## Bautismos de Morales, 1873 a 1883: partidas con un Caamaño (EN CURSO)
+## Bautismos de Morales, 1873 a 1883, y otras partidas señaladas con un Caamaño
 
 Leído a ojo en FamilySearch desde el 26 de diciembre de 2026. Las dudas de lectura llevan [?]. "Ab." = abuelos.
 Dirección de cada imagen: https://www.familysearch.org/ark:/61903/3:1: seguido del código.
@@ -341,12 +341,73 @@ Todas del vol. 2 (grupo 100743814).
 - **Rufa Caamaño**, madrina de Guadalupe José, Rioviejo, 29-XII-1874 (img 177-178, partida 330), con José de los Ángeles Hoyos. ALTA.
 - **Miguel Caamaño Soto**, padrino de José Remigio, Rioviejo, 29-XII-1874 (img 179, página 174, partida 333), con María Flórez de Otálvarez. ALTA.
 
-### 4. Estado de la lectura
+### 4. Otras partidas señaladas por el índice (26-XII-2026)
+El número de cada una es el de la lista de pendientes. Ninguna nombra a los padres de Manuel E. Caamaño (col003).
+
+#### Nº 10. Ignacio José, Rioviejo, 12-IX-1874 (ALTA)
+- Morales, vol. 2 (100743814), img 143 de 486, página 138, partida 263. https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C4C2
+
+> "En la Capilla de san Pedro Apóstol, vulgo, de Rioviejo, agregacion dela parroquia de san Sebastian Mártir, vulgo, de Morales, á los doce dias del mes de Setiembre de mil ochocientos setenta i cuatro: Yo el Presbítero Justo Pastor Sálas, Cura Rector interino de la espresada i sus agregaciones, bautizé solemnemente á Ignacio José, que nació el dia treinta i uno de Julio último, hijo natural reconocido de Antonio Dita i **Genoveva Tafur**: el primero natural de Chiriguaná, vecino dela doctrina, i la segunda natural i vecina dela misma doctrina. Abuelos paternos, Hilario Dita i Manuela Crespin Rubio [?]: abuelos maternos, **José delos Santos Caamaño, difunto, i Vicenta Tafur**. Son padrinos Evaristo Ballestero i Anastasia Basilisa Hernandez, á quienes advertí el parentesco espiritual i demas obligaciones de su cargo. Doi fé. Justo P. Sálas"
+
+- **Prueba:** José de los Santos Caamaño ya había muerto el 12-IX-1874. Era padre de Genoveva, natural de Rioviejo, que lleva el apellido de la madre.
+- **Corrige al índice:** Chiriguaná es de donde era Antonio Dita, no la familia Caamaño. La partida no dice de dónde era José de los Santos.
+
+#### Nº 9. Rufina María, Rioviejo, 5-II-1876 (ALTA)
+- Morales, vol. 2, img 281, página 277, partida 525 (23 del año). https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-CH9B
+- Nació el 16 de noviembre último, "hija natural reconocida, de José Angel Mendoza habida con Juana Agustina Dita, naturales y vecinos dela agregacion. Abuelos paternos, Marcos Mendoza, difunto y **Mª Asuncion Caamaño**: abuelos maternos, Rafael Villamisar, difunto, i Victorina Dita". Padrinos Sábas Vides y Antonina Pedrosa.
+- **Prueba** que María Asunción Caamaño fue mujer de Marcos Mendoza y madre de José Ángel. No la llama difunta.
+- Es el mismo día y el mismo cura que la partida que llama difuntos a Manuel Estevan y a Antonia Aquilina (1a). Ese día el cura sí separó, abuelo por abuelo, a los muertos de los demás. Eso da más peso a aquel "difuntos".
+
+#### Nº 7. Pablo Antonio, Rioviejo, 16-XII-1872 (ALTA; copia posterior)
+- Rioviejo, vol. 1 (100744085), img 64 de 94, página 37/60, partida 105. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS24-WWWX-R
+- Nació el 17 de agosto último, "hijo natural de Noé G. Piñerez i **Feliciana Camaño**, el primero natural de Chiriguaná i la segunda natural i vecina de la agregacion. Abuelos paternos, Francisco G. Piñerez i Teodora Reales, difuntos: el primero natural de Mompós i la segunda de Chiriguaná: abuelos maternos, **Pedro José Camaño i Agueda López**. Son padrinos Felipe Díaz i María Josefa Avílez".
+- **No prueba** que Pedro José sea el Pedro Francisco casado con Águeda López, padre de Margarita (Arenal, 1893). El nombre de la esposa coincide y es posible.
+- Teodora Reales era de Chiriguaná. Nada la une aquí a Faustina Reales, que era de El Banco.
+
+#### Nº 8. Dos partidas en la misma página, Rioviejo, marzo de 1873 (ALTA; copia posterior)
+- Rioviejo, vol. 1, img 84 de 94, página 57/80. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS24-WWWF-C
+- **Final de la partida 137:** "[a]buelos maternos, **Felipe Camaño i María del Rosario Soto**. Son padrinos José de Jesús Silva i Gregoria Lozano". Felipe se lee claro: no es Felipa. María del Rosario Soto es la abuela, no la niña bautizada, como hacía pensar el índice. El comienzo está en "Nº 8 bis".
+- **Partida 138:** María Anunciación, nacida y bautizada el 25-III-1873, hija natural de Epifanio Soto i María de los Santos Caña. Padrino, **Facundo Camaño**.
+
+#### Nº 8 bis. Justo Rufino, Rioviejo, 24-III-1873: los padres de María Asunción Caamaño (ALTA; copia posterior)
+- Página anterior, abierta el 26-XII-2026. Rioviejo, vol. 1 (100744085), img 83 de 94, página 56, partida 137. https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS24-WWWJ-V (sigue en WWWF-C)
+
+> "En la Capilla de San Pedro Apóstol de Rioviejo, agregacion de la parroquia de San Sebastian Martir (vulgo de Morales), a los veinte i cuatro días del mes de Marzo de mil ochocientos setenta i tres:– Yo el Presbítero Justo Pastor Salas, Cura Rector interino de la expresada i sus agregaciones, bautizé solemnemente a Justo Rufino, que nació el día diez i nueve de Julio del año pasado mil ochocientos setenta i dos, hijo natural de **Marcos Mendoza, difunto, i Asuncion Camaño**, de la misma naturaleza i vecindad. Abuelos paternos, Jerman Mendoza, difunto, i Gregoria García: abuelos maternos, **Felipe Camaño i María del Rosario Soto**. Son padrinos José de Jesús Silva i Gregoria Lozano, a quienes advertí el parentesco espiritual é impúseles las demas obligaciones de su cargo. Doi fé.– Justo P. Salas.– (Rubricado)."
+
+- **Prueba** que Asunción Camaño, de Rioviejo, era hija de Felipe Camaño y María del Rosario Soto.
+- **Es la María Asunción Caamaño del nº 9** (1876): mismo compañero, Marcos Mendoza, difunto en las dos, y mismo pueblo. Identificación entre dos partidas, confianza ALTA.
+- Asunción ya era abuela en 1875, así que Felipe y María del Rosario son de la generación de los padres de Manuel E., o cercana. Es otra pareja posible, **sin nada que la una a él**.
+- El cura llama difuntos a Marcos y a Jerman, y no a Felipe ni a María del Rosario.
+- El apellido Soto coincide con el de Damiana Soto, mujer de Trinidad. Nada más las une aquí.
+- **En la misma página, partida 136 [?]:** María Alejandra, nacida el 28 de febrero último, hija natural de Vicente Corredor i Pía Gómez. Padrinos **Miguel Camaño Soto** i Susana Muñoz.
+
+#### Nº 6. Eulojio José, Rioviejo, 30-VI-1871 (ALTA; copia posterior)
+- Morales, apéndice (100743827), img 186 de 204, página 183. https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-4946-7
+- El índice decía 1874; la partida dice **1871**. Nació el 11 de marzo último, "hijo natural de **Martina Camaño**, natural y vecina de la agregacion. Abuelos maternos **Estevan Camaño y Bernabéla Flórez**. Son padrinos Basilio Otálvarez y Melchora Cárde[nas]". El final está en la página siguiente, no abierta.
+- No llama difunto a Estevan. Va con las dos partidas de 1873 y 1874 (secciones 2 y 3c).
+
+#### Nº 4 y 5. Margarita Camaño, Mompós (ALTA)
+- **Bautismo, 28-IV-1836**, img 21 de 66. https://www.familysearch.org/ark:/61903/3:1:3QS7-99JC-GZ42 . "â Margarita Josefa que nació el dia veinte y tres de Feb.º [?] del corr.te año hija legma. de **Segundo Camaño, y Fran.ca Muñoz**, fué su padrino Manuel Muñoz". El mes de nacimiento es de lectura MEDIA.
+- **Boda, 2-VII-1850**, img 63 de 218. https://www.familysearch.org/ark:/61903/3:1:3QS7-99F9-H9Z . "de Benigno Vega [apellido MEDIA], viudo de Luciana Castro, con Margarita Camaño, hija lma. de **Segundo Camaño y Francisca Muñoz**: fueron testigos Dionisio Neira [?] y Juan de Dios [Balcázar?]".
+- Las dos juntas fijan el nombre del padre: Segundo. Es casi seguro la misma Margarita (mismos padres y ciudad; tendría 14 años en la boda).
+- Ninguna dice de dónde eran. **Nada las une a Rioviejo.**
+
+#### Nº 1 y 2. Los Aquilino, Rioviejo (ALTA; copia posterior, libro de 324 imágenes)
+- **Teodoro Urbino, 30-XII-1894**, img 230, página 227, nº 385. https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-H5J1 . Nació el 9 de noviembre último, hijo natural de **Ramón Nonato Aquilino** y Cleotilde Berdasco. Padrinos **Matías Caamaño** y María Inés Aislant. No nombra abuelos. Ramón seguía vivo o al menos no se le llama difunto.
+- **José Anastasio, 2-II-1890**, img 57, página 54, nº 90. https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-H55L . Hijo natural de María Constantina Aquilina. Padrinos **José María Caamaño** y Juana Francisca Jiménez. No nombra abuelos: que María Constantina fuera hermana de Ramón sigue siendo suposición.
+- En la página de Teodoro también está el bautismo de Ángel [Mira?], nº 384 [?], nacido un 19 de junio, hijo natural de Daniel Puerta y Eusebia Jiménez; abuelos maternos **Natividad Jiménez R. y Martina Caamaño**. Eusebia es, casi seguro, la María Eusebia bautizada en 1873 (sección 2).
+
+### 5. ¿Es Manuel Estevan el padre de Benjamín? Lo que cambia
+- **Sigue sin probarse.** Ninguna de estas nueve lo aclara.
+- **A favor:** el "difuntos" de 1876 es más firme, por lo dicho en el nº 9.
+- **En contra:** el mismo cura ya anotaba difuntos en diciembre de 1872 (nº 7) y en junio de 1873, así que su silencio sobre Manuel en febrero y mayo de 1873 pesa un poco más de lo que parecía. Aun así puede ser omisión: la partida de febrero de 1873 decía que solo se conocía a la abuela materna, y la de 1876 ya nombra también al abuelo; la primera tenía menos datos.
+
+### 6. Estado de la lectura
 - Ninguna partida leída nombra a los padres de Manuel E. Caamaño (col003).
+- **Partidas con un Caamaño en este archivo: 24.**
 - **Leídas a ojo, en orden:** vol. 2, img 4 a 23 (1-IV a 29-VI-1873, páginas 1 a 19). Las partidas 1 a 3 tienen la tinta muy pálida.
-- **Abiertas por el índice:** vol. 2, img 177, 178, 179, 251, 284 y 368; Rioviejo vol. 1 (100744085), img 78.
-- **Lectura detenida el 26-XII-2026:** la img 250 (3QS7-89GZ-CH7K) dio "Unable to Display Image. Try refreshing the page, or come back later". No se reintentó. El mensaje no dice la causa.
-- **Sin leer:** el resto del vol. 2 y todo el vol. 3 (1879-1883).
+- **Abiertas por el índice:** vol. 2, img 143, 177, 178, 179, 251, 281, 284 y 368; Rioviejo vol. 1 (100744085), img 64, 78, 83 y 84; Rioviejo, libro de 324 img, img 57 y 230; apéndice (100743827), img 186; Mompós, dos.
+- **No abrió:** vol. 2, img 250 (3QS7-89GZ-CH7K): "Unable to Display Image". No se reintentó.
 
 ---
 
@@ -434,3 +495,20 @@ Facundo y Felipa, padrinos en 1868, quedaron anotados en las fichas de col009, c
 | Rufa Caamaño, madrina | col100 |
 
 Jacob Andrés se identificó con p047, Jacob Caamaño Rangel. El padrino de 1877 quedó anotado en la ficha de Benjamín (p013).
+
+## Lo que entró en la v47
+
+| Personas | Id |
+|---|---|
+| José de los Santos Caamaño, Vicenta Tafur, su hija Genoveva, Antonio Dita y el nieto Ignacio José | col101-105 |
+| Felipe Camaño y María del Rosario Soto | col106-107 |
+| Marcos Mendoza, María Asunción Caamaño (hija de Felipe), sus hijos Justo Rufino y José Ángel, Juana Agustina Dita y la nieta Rufina María | col108-113 |
+| Pedro José Camaño, Águeda López, su hija Feliciana, Noé G. Piñerez y el nieto Pablo Antonio | col114-118 |
+| Eulogio José, hijo de Martina Caamaño (col085) | col119 |
+| Segundo Camaño, Francisca Muñoz, su hija Margarita Josefa y Benigno Vega [?] (Mompós) | col120-123 |
+| Teodoro Urbino, hijo de Ramón Aquilino (col071) | col124 |
+| José María Caamaño, padrino en 1890 | col125 |
+| Daniel Puerta y Ángel [Mira?], hijo de Eusebia Jiménez (col087) | col126-127 |
+
+Que la Asunción de 1873 y la María Asunción de 1876 sean la misma se deduce de su compañero, Marcos Mendoza, difunto en las dos partidas, y del pueblo.
+Miguel Camaño Soto, padrino en la partida 136 [?], no trae padres en ella: el apellido Soto no lo hace hijo de Felipe.

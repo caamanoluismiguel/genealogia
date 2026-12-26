@@ -27,6 +27,23 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 47,
+    date: "2026-12-26",
+    title: "Tres parejas Caamaño más en Rioviejo y una en Mompós",
+    type: "descubrimiento",
+    persons: 552,
+    families: 158,
+    highlights: [
+      "Felipe Camaño y María del Rosario Soto fueron los padres de María Asunción Caamaño, de Rioviejo. Lo dice el bautismo de su nieto Justo Rufino, el 24 de marzo de 1873. Son de la generación de los padres de Manuel, o cercana, pero nada los une a él.",
+      "José de los Santos Caamaño, muerto antes de septiembre de 1874, y Vicenta Tafur tuvieron a Genoveva, que lleva el apellido de la madre.",
+      "Pedro José Camaño y Águeda López tuvieron a Feliciana. Puede ser el Pedro Francisco de Arenal, casado también con una Águeda López, pero ninguna partida lo dice y por eso van separados.",
+      "En Mompós, Segundo Camaño y Francisca Muñoz bautizaron a Margarita Josefa en 1836. Se casó allí en 1850. Nada los une a Rioviejo.",
+      "Estevan Caamaño tiene un nieto más, Eulogio José, nacido en 1871, hijo de Martina.",
+      "Ninguna de estas partidas nombra a los padres de Manuel E. Caamaño.",
+    ],
+    source: "Bautismos de Rioviejo (1871-1894), bautismo y boda en Mompós (1836 y 1850)",
+  },
+  {
     version: 46,
     date: "2026-12-26",
     title: "Benjamín, padrino en Rioviejo en 1877",
