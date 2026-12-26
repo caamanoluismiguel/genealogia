@@ -255,3 +255,124 @@ Extractos de la auditoría del 26 de diciembre de 2026, salvo donde dice octubre
 | Norosí, 3-X-1870 | Justa Rufina, nacida el 19-VII, hija natural de Melchor Camaño y Jacinta Olave; abuelos paternos Pedro Francisco Camaño y Donata Graterón. Copia posterior del libro | col041-045 | https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494V-3 |
 
 De los matrimonios de Morales entraron: Arenal, col020-027; Regidor, col028-033; Rioviejo, col034-039. María Inés Aistán, esposa de Matías, es col040.
+
+---
+
+## Bautismos de Morales, 1873 a 1883: partidas con un Caamaño (EN CURSO)
+
+Leído a ojo en FamilySearch desde el 26 de diciembre de 2026. Las dudas de lectura llevan [?]. "Ab." = abuelos.
+Dirección de cada imagen: https://www.familysearch.org/ark:/61903/3:1: seguido del código.
+
+### 1. Un Manuel E. / Manuel Esteban Caamaño como abuelo
+
+#### 1a. José Justiniano, Rioviejo, 5-II-1876 (ALTA, ampliada)
+- Bautismos de Morales, vol. 2 (grupo 100743814), img 284 de 486, página 280, partida 530 (28 del año). Imagen: https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-CH39
+
+> "En la Capilla de san Pedro Apóstol vulgo, de Rioviejo, agregacion de la parroq[ui]ª de san Sebastian Mártir, vulgo, de Moráles, á los cinco dias del mes de Febrero del año de mil ochocientos setenta y seis: Yo el Presbítero Justo Pastor Sálas, Cura Rector interino de la espresada y sus agregaciones, bautizé solemnemente á José Justiniano, que nació el dia dieziocho de mayo último, es hijo natural reconocido, de **Ramon Aquilino**, habido con Clotilde Verdazco, ambos naturales y vecinos de la agregacion. Abuelos paternos, **Manuel Estevan Caamaño y Antonia Aquilina, difuntos**: abuelos maternos José Nazario Moreno y María Bonifacia Verdazco, difuntos. Son sus padrinos Adolfo Flórez y Petrona Campo, á quienes advertí el parentesco espiritual y demas obligaciones de su cargo.– Doi fe. Justo P. Sálas"
+
+#### 1b. María Isabel, Rioviejo, 4-II-1873 (ALTA; es una copia posterior del libro)
+- Bautismos de Rioviejo, vol. 1 (grupo 100744085), img 78 de 94, página 51 (otra foliación: 79), partida 128. Imagen: https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS24-WWWL-L
+- El índice puso "María Babel" y "Pamaño"; la partida dice María Isabel y Camaño.
+
+> "En la Capilla de San Pedro Apóstol de Rioviejo agregacion de la parroquia de San Sebastian Mártir (vulgo de Morales), a los cuatro días del mes de Febrero de mil ochocientos setenta i tres: Yo el Presbítero Justo Pastor Salas, Cura Rector interino de dicha parroquia i sus agregaciones, bautizé solemnemente a María Isabel, que nació el día diez i nueve de Noviembre del año anterior mil ochocientos setenta i dos, hija natural de **Ramón Aquilino Camaño** i Clotilde Verdasco, naturales i vecinos de la agregacion. Abuelos paternos, **Manuel Camaño i Antonia Aquilino**: abuelos maternos Bonifacia Verdasco, única que se conoce. Son padrinos Adolfo Flórez i Petrona Campo, a quienes advertí el parentesco espiritual é impúseles las demas obligaciones de su cargo. Doi fé.– Justo P. Salas.– (Rubricado)."
+
+#### 1c. José de los Santos, Morales, 30-V-1873 (ALTA, ampliada)
+- Vol. 2 (grupo 100743814), img 9 de 486, página 6, partida 11. Imagen: https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C45W
+
+> "En la Iglesia parroquial de San Sebastian de Moráles, á treinta de Mayo de mil ochocientos setenta i tres: Yo el Presbítero Justo Pastor Sálas, Cura Rector interino de ella i sus agregaciones, bautizé solemnemente á José de los Santos, que nació el dia siete de Marzo último, hijo natural de Ildefonso Jimenez i **María Andrea Avelina Campo**, vecinos de la parroquia. Abuelos paternos, Pascacio Jimenez i María Juliana Tafur: abuelos maternos **Manuel E. Camaño é Ines Faustina Campo**. Son padrinos Calisto Guerra i Bonifacia Manrique, á quienes advertí el parentesco espiritual é impúseles las demas obligaciones de su cargo. Doi fé. Justo P. Sálas"
+
+#### Qué prueban
+- Existió un **Manuel Estevan Caamaño**, ya muerto el 5-II-1876, padre de Ramón Aquilino, natural y vecino de Rioviejo, con Antonia Aquilina, también muerta.
+- 1a y 1b son la misma familia: mismos padres, mismos padrinos y la misma abuela.
+- Un **Manuel E. Camaño** fue padre de María Andrea Avelina Campo, vecina de Morales, con Inés Faustina Campo.
+
+#### Qué NO prueban
+- **Que sea Manuel E. Caamaño (col003), padre de Benjamín.** Coinciden el nombre, la inicial y, en el caso de Ramón, el pueblo; y estar muerto en 1876 no choca con su muerte en octubre de 1869. Ninguna partida nombra El Banco, a Faustina Reales, a Benjamín ni la fecha de la muerte.
+- En contra, o por explicar: las dos partidas de 1873 no lo llaman difunto. Puede ser omisión del cura, porque la de febrero de 1873 tampoco dice nada de Antonia, pero también cabe que muriera entre 1873 y 1876; en ese caso no sería col003.
+- Que el Manuel Estevan de 1a y el Manuel E. de 1c sean el mismo hombre. Es posible, no está dicho.
+- Ninguna de las tres dice de dónde era Manuel ni nombra a sus padres.
+- "Inés Faustina Campo" no es Faustina Reales: es otro apellido y nada las une.
+
+### 2. Otras partidas
+- **María Dorotea, Morales, 1-VI-1873 (ALTA).** Vol. 2, img 9 y 11, páginas 6 y 7, partida 12 (3QS7-89GZ-C45W y C45L). Nació el 6-II-1873, "hija natural de José Pilar Badillos i Francisca Rincon, de esta naturaleza i vecindad. Abuelos paternos, **Juan Ignacio Badillos i Gregoria Camaño**; abuelos maternos, Julian Rincon i Catalina Moráles". Padrinos José Nicanor Romero i Edevina Rodriguez.
+- **José Eustaquio, Rioviejo, 6-II-1876 (ALTA).** Vol. 2, img 284, página 280, partida 531 (29 del año) (3QS7-89GZ-CH39). Hijo natural reconocido de Ano José Pedrosa con Matilde Ballesteros. Madrina: **Juana Bautista Caamaño**, con Manuel de Jesus Campo.
+- **María Eusebia, Rioviejo, 29-VI-1873 (ALTA).** Vol. 2, img 23, página 19, partida 35 (3QS7-89GZ-C453). Nació el 4-III-1873, "hija natural de Natividad Jimenez i Martina Flórez, naturales i vecinas de la agregacion. Abuelos paternos, Escolástico Jimenez i Petrona P. Roble: abuelos maternos **Estevan Camaño i Bernabela Flórez**". Padrinos Basilio Otálvarez i Melchora Cárdenas.
+
+### 3. Estado de la lectura
+- Vol. 2 (100743814): img 4 a 23 (1-IV a 29-VI-1873, páginas 1 a 19) leídas a ojo, e img 284. La img 28 llegó incompleta y la lectura quedó en pausa el 26-XII-2026 porque FamilySearch estaba fallando. Sigue desde la img 24. Partidas 1 a 3 con tinta muy pálida.
+
+---
+
+## Bautismos de Morales, 1868 a 1873: partidas con un Caamaño (EN CURSO)
+
+Leído a ojo en FamilySearch, en la imagen, el 26 de diciembre de 2026. Las dudas de lectura llevan [?]. **Lectura en pausa**: van 17 imágenes completas de unas 340.
+
+### Resultado hasta ahora
+- Tres partidas con un Caamaño, las tres como padrino o madrina.
+- **Ninguna nombra a los padres de Manuel E. Caamaño (col003).** Tampoco aparece Benjamín.
+- Las partidas de 1868 leídas no nombran a los abuelos. Las de octubre de 1870 en adelante que se han visto (img 158, 185 y 200) sí.
+
+### Partidas
+Libro: Bautismos de Morales, apéndice, grupo de imágenes 100743827 (204 img). Es una copia posterior: el copista escribe "(Rubricado)" donde iba la firma. No lleva número de partida en este tramo.
+
+#### 1. Facundo Camaño, padrino, 30-VI-1868 (ALTA)
+- Img 85, página 82: https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-4945-7
+- Al margen: "José Trinidad".
+
+> "En la Iglesia de San Pedro de Rioviejo agregación a la de esta parroquia de San Sebastian de Morales, a los treinta dias del mes de Junio del año de mil ochocientos sesenta i ocho: Yó el Presbítero Justo Pastor Salas, Cura Administrador de la parroquial espresada i sus anexidades, bauticé solemnemente, puse oleo i crisma a José (Natividad) Trinidad, que nació el día siete del presente, hijo natural de Antonia Ballesteros, vecina de la dicha agregación: fueron padrinos **Facundo Camaño i Dolores Padilla**, á quienes advertí el parentesco espiritual é impúseles de las demas obligaciones de su cargo, de que certifico.- Justo P. Salas. (Rubricado) Natividad- entre paréntesis y subrayado- no vale.- Trinidad- vale.-"
+
+#### 2. Facundo Camaño, padrino, 6-VII-1868 (ALTA)
+- Img 86, página 83: https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-4942-F
+- Al margen: "María Herminia".
+
+> "En la Iglesia de San Pedro de Rioviejo agregación á la de esta parroquia de San Sebastian de Morales, á los seis días del mes de Julio del año de mil ochocientos sesenta y ocho: Yó el Presbítero Justo Pastor Salas, Cura Administrador de la parroquial espresada i sus anexidades, bauticé solemnemente, puse óleo i crisma á María Herminia, que nació el día veintiocho de Mayo último, hija natural de Inocencia Durán, vecina de la dicha agregacion: fueron padrinos **Facundo Camaño i Dolores Padilla**, á quienes advertí el parentesco espiritual é impúseles las demás obligaciones de su cargo, de que certifico.- Justo P. Salas.- (Rubricado)."
+
+**Qué prueban 1 y 2:** un Facundo Camaño ya podía ser padrino en Rioviejo en junio y julio de 1868, las dos veces con Dolores Padilla.
+**Qué no prueban:** no dicen su edad, de dónde era, ni que Dolores Padilla fuera su mujer. Tampoco dicen si es el Facundo que tuvo un hijo en Arenal hacia 1847 o el Facundo hijo de Trinidad que se casó en 1893.
+
+#### 3. Felipa Camaño, madrina, octubre de 1868 (nombre ALTA; el resto PENDIENTE)
+- Final de la partida en img 100, página 97: https://www.familysearch.org/ark:/61903/3:1:3QS7-99GZ-494L-6
+- El comienzo está en la img 99, que no cargó. Falta saber el niño, los padres y el día. La partida siguiente de la misma página es de Norosí, 28-X-1868.
+
+> "…gregacion: fueron padrinos **Manuel Herrera y Felipa Camaño**, a quienes advertí el parentesco espiritual é impúseles las demas obligaciones de su cargo, de que certifico.- Justo P. Salas.- (Rubricado)."
+
+**Qué no prueba:** no dice que sea la Felipa Caamaño enterrada en Rioviejo en 1898 (col018), casada con Ventura Otálvares.
+
+#### Descartado
+- Img 92, Arenal, 31-VIII-1868: el padrino es "Melchor Carreño", no Camaño. Se amplió para comprobarlo.
+
+### Imágenes leídas y pendientes
+**Grupo 100743827.** La página N es la imagen N+3.
+
+| Imágenes | Qué son | Estado |
+|---|---|---|
+| 1-81 | Copias de 1918 a 1939, casi todas de Norosí y Buenavista. En la 81 hay una partida de junio de 1873 empezada y sin terminar | Fuera del encargo. Solo vistas la 4, 60, 75 y 79 a 81 |
+| 82-98 | 24-VI a 26-X-1868 | Leídas a ojo. La 83, 84 y 88 a 91, a tamaño menor |
+| 99 | Octubre de 1868 | No cargó |
+| 100 | Octubre de 1868 | Leída la parte de arriba y la mitad; falta repasarla entera |
+| 101-204 | Fin de 1868 a octubre de 1871, por lo visto en 158, 185 y 200 | Sin leer |
+
+**Grupo 100743812, vol. 1, img 69-287 (1868-1873):** sin abrir. Ahí están 1872 y 1873, que la copia no parece tener.
+
+### Por qué está en pausa
+FamilySearch respondió "servicio no disponible" (código 503) en la img 100 y no cargó la 99, a pesar de ir a unos diez segundos por imagen. Antes había pasado lo mismo con otras dos. Las demás lecturas usan la misma cuenta.
+
+### Por dónde seguir
+1. Img 99 a 204 de la copia.
+2. En el vol. 1, las partidas de 1872 y 1873. La de febrero de 1873 que el índice da con un Manuel Esteban Caamaño la lee la tarea de 1873 a 1883.
+
+---
+
+## Lo que entró en la v45
+
+| Personas | Id |
+|---|---|
+| Manuel Estevan Caamaño, Antonia Aquilina, su hijo Ramón Aquilino, Clotilde Verdasco y los nietos María Isabel y José Justiniano | col069-074 |
+| Manuel E. Camaño, Inés Faustina Campo, su hija María Andrea Avelina, Ildefonso Jiménez y el nieto José de los Santos | col075-079 |
+| José Pilar Badillos (hijo de Gregoria Caamaño), Francisca Rincón y María Dorotea | col080-082 |
+| Estevan Camaño, Bernabela Flórez, su hija Martina, Natividad Jiménez y la nieta María Eusebia | col083-087 |
+| Juana Bautista Caamaño, madrina | col088 |
+| Melchor Camaño, Benedicta Rolles [¿Robles?] y José Gil, El Banco, 1-III-1848 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9QB-H) | col089-091 |
+| Ermógenes Camaño [?], El Banco, 15-II-1850, soltero, cólera; el apellido podría ser Camacho (https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F9Q1-4) | col092 |
+
+Facundo y Felipa, padrinos en 1868, quedaron anotados en las fichas de col009, col020 y col018, porque no se sabe quiénes son.

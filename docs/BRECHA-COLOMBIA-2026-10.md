@@ -129,3 +129,10 @@ Transcripciones completas en `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`.
 - **Otros Manuel Camaño en El Banco:** uno casó in artículo mortis con Martina Vergara el 16-I-1850 (col051); otro, o el mismo, tenía una hija con Pabla Sierra [?] en mayo de 1850 (col053). No se sabe si alguno es Manuel E.
 - **Pista abierta:** la información jurídica que pidió el obispo antes de la boda de Miguel Caamaño Soto (7-II-1874). El original fue a la Curia de Santa Marta y el libro de 1873 no está en FamilySearch.
 - **En curso:** informaciones matrimoniales de Morales desde 1886 (100743844) y bautismos de Morales 1868-1883, que nombran a los abuelos.
+
+## Actualización, 2026-12-26, tercera tanda (v45): ¿Manuel E. como abuelo?
+- **Manuel Estevan Caamaño (col069):** padre de Ramón Aquilino, de Rioviejo, con Antonia Aquilina. Un bautismo del 5-II-1876 dice que los dos eran difuntos; otro del 4-II-1873 lo llama Manuel Camaño y no dice que hubiera muerto.
+- **Manuel E. Camaño (col075):** padre de María Andrea Avelina Campo, de Morales, con Inés Faustina Campo (bautismo del 30-V-1873, que no lo llama difunto).
+- **A favor de que sean col003:** el nombre, la inicial y, en el primero, el pueblo. **En contra:** col003 murió en octubre de 1869 y las dos partidas de 1873 no lo dicen. Ninguna nombra El Banco, a Faustina Reales ni a Benjamín.
+- **Qué lo resolvería:** un entierro o un matrimonio de Ramón Aquilino o de María Andrea Avelina que diga cuándo o dónde murió su padre.
+- **Estado de la lectura:** en pausa el 26-XII-2026 porque FamilySearch dejó de responder. Bautismos 1873-1883: leídas las img 4 a 23 y 284 de 486. Bautismos 1868-1873: leídas 17 imágenes de unas 340.

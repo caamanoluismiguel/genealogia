@@ -27,6 +27,23 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 45,
+    date: "2026-12-26",
+    title: "Un Manuel Estevan Caamaño en Rioviejo",
+    type: "descubrimiento",
+    persons: 517,
+    families: 145,
+    highlights: [
+      "Un bautismo de Rioviejo de 1876 nombra como abuelos a 'Manuel Estevan Caamaño y Antonia Aquilina, difuntos'. Podría ser Manuel E., el padre de Benjamín: coinciden el nombre, la inicial y el pueblo. No está probado, así que va separado.",
+      "Lo que falta explicar: un bautismo de 1873 de la misma familia no lo llama difunto, y Manuel E. murió en 1869. Puede ser un olvido del cura.",
+      "Otro bautismo, de Morales en 1873, nombra a un Manuel E. Camaño como abuelo, con Inés Faustina Campo. Tampoco se sabe si es él.",
+      "Un hijo de Gregoria Caamaño, José Pilar Badillos, y una nieta, María Dorotea, bautizada en Morales en 1873.",
+      "Entran también Estevan Camaño, de Rioviejo, con una hija y una nieta; Juana Bautista Caamaño, madrina en 1876; y, en El Banco, Melchor Camaño (1848) y Ermógenes Camaño [?] (1850).",
+      "Ninguna de estas partidas nombra a los padres de Manuel E.",
+    ],
+    source: "Bautismos de Morales y Rioviejo (1868-1876) · Entierros de El Banco (1848 y 1850)",
+  },
+  {
     version: 44,
     date: "2026-12-26",
     title: "Más Caamaños del río: Arenal, Regidor, Norosí, El Banco y Mompós",

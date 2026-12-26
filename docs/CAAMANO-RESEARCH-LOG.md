@@ -598,3 +598,17 @@ _End of Session 2026-12-26._
 - Entries seen only in an automatic index, transcription, catalogue or press stay out of the tree until their image is read. The working register of mentions is not in this public repo, because it includes people who may be living.
 
 _End of Session 2026-12-26 (b)._
+
+---
+
+## Section: Session 2026-12-26 (c): Morales and Rioviejo baptisms, first part (v45)
+
+**Applied as v45:** 493 to 517 persons, 137 to 145 families (col069-col092, fsf49-fsf56).
+
+- **Manuel Estevan Caamaño (col069)** of Rioviejo, dead by 5-II-1876, and **Manuel E. Camaño (col075)**, grandfather in Morales in 1873, may each be col003. Unproven: the 1873 entries do not call him dead although col003 died in 1869. Not linked.
+- **José Pilar Badillos (col080),** son of Gregoria Caamaño (col013).
+- **Estevan Camaño (col083)** of Rioviejo, with a daughter and a granddaughter.
+- **El Banco burials:** a son of Melchor Camaño (1848) and Ermógenes Camaño [?] (1850, surname doubtful).
+- Reading of FamilySearch images was paused on 2026-12-26 because the site stopped answering. Index-only leads were not applied.
+
+_End of Session 2026-12-26 (c)._

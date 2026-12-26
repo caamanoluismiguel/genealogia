@@ -408,14 +408,15 @@ npx tsc --noEmit     # Type check
 | SVG foreignObject   | HTML-styled person cards inside SVG tree layout.                   |
 | Immutable mutations | Pure functions. Easy to test, undo-friendly.                       |
 
-## Current State (v44, 2026-12-26)
+## Current State (v45, 2026-12-26)
 
-- **v44:** 493 personas, 137 familias. Certeza: 126 proven / 305 circumstantial / 62 hypothetical.
-- **Caamaños colombianos sin vínculo probado con la línea:** col020-col068 (Arenal, Regidor, Rioviejo, Norosí, El Banco, Mompós, Chiscas). Solo entran los leídos en imagen; lo visto solo en índice no se agrega.
+- **v45:** 517 personas, 145 familias. Certeza: 149 proven / 306 circumstantial / 62 hypothetical.
+- **Posibles registros de Manuel E. (col003) como abuelo, SIN PROBAR y sin enlazar:** Manuel Estevan (col069, Rioviejo) y Manuel E. (col075, Morales).
+- **Caamaños colombianos sin vínculo probado con la línea:** col020-col092 (Arenal, Regidor, Rioviejo, Norosí, El Banco, Mompós, Chiscas). Solo entran los leídos en imagen; lo visto solo en índice no se agrega.
 - **Padres de Trinidad (fs022) probados:** José Encarnación Caamaño (col006) × María Pantaleona Rodríguez (col007), segundo matrimonio de Trinidad, Rioviejo, 25-X-1891. Trinidad ya no se considera hijo de p001.
 - **Padres de Manuel E. (col003, padre de Benjamín): SIN DOCUMENTO.** Dos parejas posibles en Rioviejo, ninguna probada: col006 × col007 y Manuel Antonio (col011) × Raimunda Mesa (col012). No enlazar sin una partida que lo diga.
 - **La línea directa documentada es** col003 Manuel E. → p013 Benjamín → p023 Néstor → p037 Luis → p151 Luis Miguel. El esquema de linaje de arriba (v38) que pasa por p001 y p006 es tradición oral.
-- **IDs `col###`:** Caamaños colombianos y sus cónyuges (col001-col068; col004 se fusionó y no se reutiliza).
+- **IDs `col###`:** Caamaños colombianos y sus cónyuges (col001-col092; col004 se fusionó y no se reutiliza).
 - Transcripciones en `docs/MORALES-RIOVIEJO-TRANSCRIPCIONES-2026-12.md`.
 
 ## v41 (2026-10-14)
