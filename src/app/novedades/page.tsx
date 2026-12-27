@@ -27,6 +27,20 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 55,
+    date: "2026-12-26",
+    title: "Faustina Lucía, no Justina Lucía",
+    type: "corrección",
+    persons: 547,
+    families: 159,
+    highlights: [
+      "La hija de Benjamín y Dominga nacida en 1893 se llamaba Faustina Lucía. El índice decía Justina, pero en la partida de bautismo la primera letra es una F.",
+      "Estaba dos veces en el árbol. La otra ficha, Faustina, venía de la memoria de la familia. Es muy probable que sean la misma, por el nombre y los padres, y ahora tiene una sola.",
+      "Una licencia de inhumación de Barranquilla, del 27 de abril de 1972, nombra a la señorita Faustina Caamaño Castro, de El Banco, hija de los dos.",
+    ],
+    source: "Bautismos de El Banco (1894) · Licencias de inhumación de Barranquilla (1972)",
+  },
+  {
     version: 54,
     date: "2026-12-26",
     title: "Una media hermana «muy probable», y tres fichas reservadas",
@@ -312,7 +326,7 @@ const CHANGELOG: ChangeEntry[] = [
     persons: 263,
     families: 76,
     highlights: [
-      "El Banco, Magdalena confirmado como residencia familiar por registros de bautismo: Emilio (1891), Justina Lucía (1893), Camilo Antonio (1898), Néstor Daniel (1901). FamilySearch Film #004001320.",
+      "El Banco, Magdalena confirmado como residencia familiar por registros de bautismo: Emilio (1891), Faustina Lucía (1893), Camilo Antonio (1898), Néstor Daniel (1901). FamilySearch Film #004001320.",
       "Néstor Daniel Caamaño Castro (p023): partida de bautismo #1055, 2 de enero de 1901 — primer documento primario de la línea directa.",
       "Línea dominicana añadida: Diego José Caamaño y Posé → Ramón → Álvaro y Ramiro → RD. Fuente: marielacaamano.blogspot.com.",
       "Cluster de Granada (FamilySearch): Juan Becerra Camaño (~1745, nacido en Noya, Coruña). Su expediente pre-matrimonial nombraría a sus padres — alta prioridad.",

@@ -97,11 +97,11 @@ describe("evidence", () => {
 
   it("grades the link of each child, not of the family", () => {
     const level = (id: string) => linkLevel(index.childIn.get(id), id);
-    for (const id of ["p013", "p023", "p009", "p047", "fs022"])
+    for (const id of ["p013", "p023", "p009", "p047", "p161", "fs022"])
       expect(level(id)).toBe("leido");
-    for (const id of ["p037", "p010", "p011", "p017", "p018", "p045", "pa004"])
+    for (const id of ["p037", "p010", "p011", "p018", "p045", "pa004"])
       expect(level(id)).toBe("sin");
-    for (const id of ["p046", "p161", "p163"]) expect(level(id)).toBe("indirecto");
+    for (const id of ["p046", "p163"]) expect(level(id)).toBe("indirecto");
   });
 
   it("shows only a year for someone who may be alive", () => {

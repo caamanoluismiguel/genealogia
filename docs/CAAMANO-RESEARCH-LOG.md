@@ -741,3 +741,15 @@ _End of Session 2026-12-26 (l)._
 - **Pending in the expert workbook:** sheets Documentos (D104), Hipótesis y conflictos (H01, H30) and Línea directa still state the kinship as a fact. Until they change, rerunning `scripts/evidencia_desde_libro.py` brings back the old wording of D104 and H01.
 
 _End of Session 2026-12-26 (m)._
+
+---
+
+## Section: Session 2026-12-26 (n): Faustina Lucía, not Justina Lucía (v55)
+
+**Applied as v55:** 547 persons and 159 families. One duplicate merged (p017 into p161).
+
+- **Name corrected:** the baptism of p161 (El Banco, entry 54, 1-II-1894, born 6-VII-1893) reads Faustina Lucía. The index says Justina; in the image the first letter matches the F of "Fueron" by the same priest (medium to high reading).
+- **Merged, very likely the same woman:** p017, "Faustina", came from family memory with no dates or spouse. A burial licence (Barranquilla, 27-IV-1972) names "Señorita Faustina Caamaño Castro", single, from El Banco, daughter of Benjamín and Dominga. Its age is blurred, seventy-something; the 1893 birth gives 78. Same name, parents and town, and no other Faustina of theirs is known. No record states it, and an earlier Faustina who died young is not ruled out.
+- **Evidence:** D159 (baptism) and D160 (licence) were added to `evidencia.json` by hand. The expert workbook does not have them yet; rerunning the script before it does would drop them.
+
+_End of Session 2026-12-26 (n)._

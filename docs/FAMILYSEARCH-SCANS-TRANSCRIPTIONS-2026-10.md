@@ -154,5 +154,5 @@ Film o DGS 004494392, imagen 1217. "Acta de nacimiento", formulario impreso, fol
 ## F. Próximos pasos
 
 - FamilySearch, Puebla: abrir la imagen **siguiente a 939V-5K9D-PB** para la boda de Luisa, y localizar las actas reales de 1815 y 1848.
-- Film 004001320: buscar la partida de **Emilio (1891‑92)** y la de **Justina Lucía (1893‑94)**, y el libro de matrimonios de Guamal de 1952.
+- Film 004001320: buscar la partida de **Emilio (1891‑92)** y la de **Justina Lucía (1893‑94)** (leída el 26-XII-2026: dice Faustina Lucía), y el libro de matrimonios de Guamal de 1952.
 - Archivo parroquial de San Martín (Meta): la boda de Benjamín Caamaño Castro de 1958.

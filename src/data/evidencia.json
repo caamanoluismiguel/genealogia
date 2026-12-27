@@ -1,6 +1,6 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 54,
+ "arbol": 55,
  "documentos": [
   {
    "id": "D001",
@@ -3226,6 +3226,32 @@
    ]
   },
   {
+   "id": "D159",
+   "titulo": "Bautismo de Faustina Lucía, hija de Benjamín Caamaño y Dominga Castro",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1894-02-01",
+   "escrita": "primero de febrero de mil ochocientos noventa y cuatro",
+   "anio": 1894,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco, film 004001320, img. 21 de 1.412, p. 16, partida 54",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; media a alta en la inicial del nombre",
+   "texto": "54 / Faustina Lucía Caamaño. En la Santa Iglesia del Banco, a primero de febrero de mil ochocientos noventa y cuatro, bauticé solemnemente a Faustina Lucía, que nació el seis de Julio del año pasado, hija legítima de Benjamín Caamaño y Dominga Castro. Fueron sus padrinos Cerveleón Molina B. y Emilia A. Villarreal, a quienes advertí el parentesco y demás obligaciones: lo certifico, Noé Cañizares. Pbro.",
+   "prueba": "Nació el 6-VII-1893 y era hija de Benjamín y Dominga.",
+   "cuidado": "El índice dice Justina Lucía. En la imagen, la primera letra es igual a la F de «Fueron», del mismo cura. No nombra abuelos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F15T"
+   ],
+   "personas": [
+    "p161",
+    "p013",
+    "p014"
+   ]
+  },
+  {
    "id": "D136",
    "titulo": "Bautismo de Ángel [Mira?], nieto de Martina Caamaño",
    "tipo": "Bautismo",
@@ -3726,6 +3752,32 @@
    ]
   },
   {
+   "id": "D160",
+   "titulo": "Licencia de inhumación de Faustina Caamaño Castro",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1972-04-27",
+   "escrita": "27 de abril de 1972",
+   "anio": 1972,
+   "lugar": "Barranquilla, Atlántico",
+   "archivo": "Barranquilla, en FamilySearch",
+   "ref": "Licencias de inhumación, img. 388 de 440",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta en el nombre y los padres; la edad está borrosa",
+   "texto": "\"Señorita: Faustina Caamaño Castro\", soltera, de El Banco, hija de Benjamín Caamaño y Dominga Castro.",
+   "prueba": "Que Benjamín y Dominga tuvieron una hija Faustina, enterrada en Barranquilla en 1972.",
+   "cuidado": "No dice Faustina Lucía ni cuándo nació. Es muy probable que sea la bautizada en 1894.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-FBTY"
+   ],
+   "personas": [
+    "p161",
+    "p013",
+    "p014"
+   ]
+  },
+  {
    "id": "D158",
    "titulo": "Permiso de inhumación de Camilo Caamaño Castro",
    "tipo": "Permiso de inhumación",
@@ -4009,7 +4061,6 @@
   "p014": "Documento leído en la imagen",
   "p015": "Documento leído en la imagen",
   "p016": "Dato de familia, sin documento",
-  "p017": "Dato de familia, sin documento",
   "p018": "Dato de familia, sin documento",
   "p019": "Solo transcripción automática",
   "p020": "Dato de familia, sin documento",
@@ -4083,7 +4134,7 @@
   "cm006": "Solo índice",
   "cm007": "Solo índice",
   "p160": "Solo transcripción automática",
-  "p161": "Solo índice",
+  "p161": "Documento leído en la imagen",
   "p162": "Documento leído en la imagen",
   "p163": "Solo índice",
   "p164": "Solo índice",
@@ -4571,11 +4622,9 @@
   "p045": "Sin documento",
   "p046": "Solo transcripción automática",
   "fs074": "Solo transcripción automática",
-  "p017": "Sin documento",
   "p018": "Sin documento",
   "p019": "Solo transcripción automática",
   "p160": "Solo transcripción automática",
-  "p161": "Solo índice",
   "p163": "Solo índice",
   "p031": "Sin documento",
   "p032": "Sin documento",
