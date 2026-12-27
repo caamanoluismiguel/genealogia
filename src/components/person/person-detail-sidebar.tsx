@@ -7,6 +7,7 @@
 
 import { useState } from "react";
 import type { Person } from "@/lib/genealogy/types";
+import { FanButton } from "@/components/abanicos/fan-button";
 import { EvidenceSummary } from "@/components/person/evidence-summary";
 import { getResearchLinks } from "@/lib/genealogy/research-links";
 
@@ -601,6 +602,8 @@ export function PersonDetailSidebar({
 
           {/* Body */}
           <div className="flex-1 space-y-5 p-5">
+            <FanButton personId={person.id} />
+
             {/* Information section */}
             <section>
               <SectionHeader icon={<IconCalendar />} label="Informacion" />

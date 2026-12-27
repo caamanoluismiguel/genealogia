@@ -2,7 +2,12 @@ import { describe, expect, it } from "vitest";
 import familyData from "../../data/caamano-family.json";
 import type { GenealogyData } from "./types";
 import { buildPersonIndex } from "./index-builder";
-import { buildAncestry, repeatedAncestors, slotBelow } from "./ancestry";
+import {
+  buildAncestry,
+  hasKnownParent,
+  repeatedAncestors,
+  slotBelow,
+} from "./ancestry";
 import { AMONG_OTHERS, CONNECTIONS } from "./connections";
 import { buildFanCatalogue } from "./families";
 import {
@@ -81,6 +86,13 @@ describe("buildAncestry", () => {
     expect(repeatedAncestors(a)).toEqual([
       { parents: ["p233", "p234"], children: ["p224", "p232"] },
     ]);
+  });
+
+  it("offers a fan only to whoever has a name to show in it", () => {
+    for (const id of index.persons.keys())
+      expect(hasKnownParent(id, index)).toBe(
+        buildAncestry(id, index).slots.some((s) => s.kind === "person"),
+      );
   });
 
   it("works for every person in the tree", () => {

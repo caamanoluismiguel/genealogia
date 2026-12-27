@@ -14,6 +14,7 @@ import {
   undocumented,
   type LinkLevel,
 } from "@/lib/genealogy/evidence";
+import { hasKnownParent } from "@/lib/genealogy/ancestry";
 import type { PersonIndex } from "@/lib/genealogy/types";
 import { ReadingChip } from "@/components/documentos/doc-card";
 
@@ -130,12 +131,15 @@ export function PersonEvidence({
               </li>
             ))}
           </ul>
-          <Link
-            href={`/linea?de=${personId}`}
-            className="mt-3 inline-flex min-h-[44px] items-center font-semibold text-teal-900 underline underline-offset-4"
-          >
-            Ver su línea y dónde se está buscando
-          </Link>
+          {/* With a known parent, the fan button above goes to the same page. */}
+          {!hasKnownParent(personId, index) && (
+            <Link
+              href={`/linea?de=${personId}`}
+              className="mt-3 inline-flex min-h-[44px] items-center font-semibold text-teal-900 underline underline-offset-4"
+            >
+              Ver su línea y dónde se está buscando
+            </Link>
+          )}
         </div>
       )}
     </section>

@@ -6,6 +6,7 @@ import { loadFamilyData } from "@/lib/data/loader";
 import { buildPersonIndex } from "@/lib/genealogy/index-builder";
 import Link from "next/link";
 import type { Person } from "@/lib/genealogy/types";
+import { FanButton } from "@/components/abanicos/fan-button";
 import { SuggestEditButton } from "@/components/person/suggest-edit";
 import { WhatsAppShareButton } from "@/components/person/whatsapp-share";
 import {
@@ -318,6 +319,10 @@ export default async function PersonPage({ params }: PersonPageProps) {
             </div>
           )}
         </div>
+      </div>
+
+      <div className="mt-4">
+        <FanButton personId={person.id} />
       </div>
 
       <PersonEvidence personId={person.id} index={index} />

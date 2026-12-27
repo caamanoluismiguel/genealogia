@@ -158,6 +158,14 @@ export function buildAncestry(
   return { rootId, slots, counts, depth };
 }
 
+/** Whether a fan opened from this person would show at least one name. */
+export function hasKnownParent(id: string, index: PersonIndex): boolean {
+  const family = index.families.get(index.childIn.get(id) ?? "");
+  return !!family?.parents.some(
+    (p) => index.persons.has(p) && index.persons.get(p)!.source !== "gap",
+  );
+}
+
 /** The place just below this one, on the same side of the fan. */
 export function slotBelow(
   ancestry: Ancestry,
