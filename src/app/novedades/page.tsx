@@ -27,6 +27,22 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 59,
+    date: "2026-12-26",
+    title: "Emilio Caamaño Castro y Emma Laino, con documentos leídos",
+    type: "descubrimiento",
+    persons: 558,
+    families: 163,
+    source:
+      "Parroquias de El Banco y de Convención, y licencias de inhumación de Barranquilla y Bogotá, en FamilySearch",
+    highlights: [
+      "El bautismo de Emilio (1892) y su boda (1928) nombran a sus padres, Benjamín Caamaño y Dominga Castro. Antes solo había una transcripción automática.",
+      "Corrección: Emilio no consta como nacido en El Banco. Su bautismo dice que nació «en el Chocó», un sitio que todavía no se ha ubicado.",
+      "Emma Elena Laino Navarro ya tiene fechas, de 1903 a 1976, y padres: Domingo Laino y Emigdia Navarro. Los papeles dan dos lugares para su nacimiento, Convención y Carmen, y quedan los dos.",
+      "Benjamín Caamaño Laino, muerto en Bogotá en 1993, también tiene un documento leído que nombra a sus padres. Sus hermanos siguen sin uno.",
+    ],
+  },
+  {
     version: 58,
     date: "2026-12-26",
     title: "Los padres de Mariano Garizábal y de Mercedes Gutiérrez",
@@ -78,7 +94,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Una licencia de inhumación de Barranquilla, del 27 de abril de 1972, nombra a la señorita Faustina Caamaño Castro, de El Banco, hija de los dos.",
       "Cuatro uniones entre padres e hijos dicen ahora «Solo transcripción automática»: una máquina leyó el papel y nadie lo ha confirmado.",
     ],
-    source: "Bautismos de El Banco (1894) · Licencias de inhumación de Barranquilla (1972)",
+    source:
+      "Bautismos de El Banco (1894) · Licencias de inhumación de Barranquilla (1972)",
   },
   {
     version: 54,
@@ -135,7 +152,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Gerónima Micaela Rojas era de Simaña, que probablemente es el de La Gloria, Cesar. La partida no dice cuál.",
       "A Ignacio Caamaño lo enterraron en 'la parroquia de San Fernando'. Hay dos cerca de Mompós, uno en Bolívar y otro en Magdalena, y la fuente no dice cuál. Los dos quedan anotados.",
     ],
-    source: "Matrimonios de Morales (1889 y 1893) · Semanario de la Provincia de Cartagena (1843)",
+    source:
+      "Matrimonios de Morales (1889 y 1893) · Semanario de la Provincia de Cartagena (1843)",
   },
   {
     version: 50,

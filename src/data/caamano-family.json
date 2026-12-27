@@ -507,15 +507,19 @@
     },
     {
       "id": "p039",
-      "firstName": "Benjamin",
+      "firstName": "Benjamín",
       "lastName": "Caamaño Laino",
       "gender": "male",
       "birthPlace": "Colombia",
       "events": [],
       "migrations": [],
       "source": "modern",
-      "certainty": "circumstantial",
-      "certaintyReason": "Modern family oral history w/ coherent dates"
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "birthDate": "~1931",
+      "deathDate": "1993-09-07",
+      "deathPlace": "Bogotá, Cundinamarca, Colombia",
+      "notes": "Hijo de Emilio Caamaño y Emma Laino. Licencia de inhumación en Bogotá, 10-IX-1993: Benjamín Caamaño, muerto el 7-IX-1993 a los 62 años, hijo de Emilio Caamaño y Ema Laino (https://www.familysearch.org/ark:/61903/3:1:3QHV-D3CW-19VV-Y). Imagen leída el 26-XII-2026. Su segundo apellido salió 'Ladino' en el papel, junto a un 'Laino' tachado. El año de nacimiento se calcula por la edad; el papel no dice dónde nació."
     },
     {
       "id": "p040",
@@ -3051,25 +3055,25 @@
       "lastName": "Caamaño Castro",
       "gender": "male",
       "birthDate": "1891-02-14",
-      "birthPlace": "El Banco, Magdalena, Colombia",
-      "notes": "Hijo de Benjamín A. Caamaño y Dominga Castro, n. 1891 en El Banco. Boda 4-VIII-1928 con Emma Laino (1:1:F2RV-GJF). Matrícula en el Colegio Mayor de Nuestra Señora del Rosario, Bogotá, 7-II-1910: 'Emilio Camaño de 19 años de edad, natural de El Banco, hijo del Sr. Benjamín Caamaño' (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDW-FQD5-2, transcripción automática). En agosto de 1921 era vecino de Bocas del Rosario y apoderado de Esteban Cantillo de El Banco en una transacción ante notario en Bucaramanga; firma 'Emilio Caamaño C.' (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDW-Q9LB-M). v42: fusionado con el duplicado p025. v50: nació el 14-II-1891 y se bautizó en El Banco el 6-V-1892 (solo índice de FamilySearch, imagen sin leer: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F1ZB). Cuadra con los 19 años que tenía en febrero de 1910.",
+      "birthPlace": "'El Chocó', sitio sin ubicar, Colombia",
+      "notes": "Hijo legítimo de Benjamín Caamaño y Dominga Castro, según su bautismo y su boda, los dos leídos en imagen el 26-XII-2026. Partida de bautismo de El Banco, 6-V-1892: nació 'en el Chocó' el 14-II-1891 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F1ZB). Lo había bautizado antes, en privado y por necesidad, el cura de Morales, Bernabé Trespalacios; en El Banco le pusieron óleo y crisma. v59: LUGAR DE NACIMIENTO CORREGIDO: antes decía El Banco, y la partida no lo dice. 'El Chocó' puede ser un sitio cercano a Morales, porque lo bautizó ese cura, pero no está comprobado. La matrícula del Colegio del Rosario, Bogotá, 7-II-1910, lo llama 'Emilio Camaño de 19 años de edad, natural de El Banco, hijo del Sr. Benjamín Caamaño' (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDW-FQD5-2, transcripción automática); la edad cuadra. Boda en El Banco el 4-VIII-1928 con Emma Laino (p164), partida 434 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R); la nota al margen de su bautismo la repite. En agosto de 1921 era vecino de Bocas del Rosario y apoderado de Esteban Cantillo de El Banco en una transacción ante notario en Bucaramanga; firma 'Emilio Caamaño C.' (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSDW-Q9LB-M, transcripción automática). Ya había muerto en diciembre de 1976, cuando la licencia de entierro de Emma la llama viuda. v42: fusionado con el duplicado p025.",
       "events": [
         {
           "type": "baptism",
           "date": "1892-05-06",
           "place": "El Banco, Magdalena, Colombia",
-          "description": "Fecha del índice; imagen sin leer"
+          "description": "Óleo y crisma; ya lo había bautizado en privado el cura de Morales. Padrinos: Manuel J. Navarro y Socorro M.ª Martínez, en representación de Antonia López de Navarro (último apellido, lectura media)."
         },
         {
           "type": "marriage",
           "date": "1928-08-04",
-          "place": "El Banco, Magdalena",
-          "description": "Casado con Emma Luino"
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Con Emma Laino. Partida 434, p. 244. Testigos: Domingo Laino y Jorge Luis Quijano."
         }
       ],
       "migrations": [],
-      "certainty": "circumstantial",
-      "certaintyReason": "FamilySearch index and full-text transcripts; images not read"
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)"
     },
     {
       "id": "p161",
@@ -3146,15 +3150,31 @@
     {
       "id": "p164",
       "source": "modern",
-      "firstName": "Emma",
-      "lastName": "Laino",
+      "firstName": "Emma Elena",
+      "lastName": "Laino Navarro",
       "gender": "female",
-      "birthPlace": "El Banco, Magdalena, Colombia",
-      "notes": "Esposa de Emilio Caamaño Castro. Boda en El Banco el 4-VIII-1928; hija de Domingo Laino y Emigdia Navarro según el índice (que escribe 'Luino'). Sus hijos usan 'Laino'. v42: fusionada con el duplicado p026.",
-      "events": [],
+      "birthDate": "1903-06-13",
+      "birthPlace": "Convención o Carmen, Norte de Santander, Colombia",
+      "deathDate": "1976-12-15",
+      "deathPlace": "Barranquilla, Atlántico, Colombia",
+      "notes": "Hija legítima de Domingo Laino (p219) y Emigdia Navarro (p220). Bautismo en San José de Convención, Norte de Santander, 4-I-1904, p. 188: Emma Elena, nacida el 13-VI-1903 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7). La nota al margen dice que se casó en El Banco con Emilio Caamaño en agosto de 1928, y eso confirma que es la misma. Boda en El Banco el 4-VIII-1928 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R). Licencia de inhumación en Barranquilla, 15-XII-1976: 'Emma Laino viuda de Caamaño', murió ese día, viuda de Emilio Caamaño (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-C5QD). Imágenes leídas el 26-XII-2026. LUGAR DE NACIMIENTO, DOS VERSIONES: la bautizaron en Convención, y la licencia de 1976 dice que nació en Carmen, Norte de Santander. La licencia le da 71 años; según su bautismo tenía 73, y para la fecha vale más el bautismo. v59: antes decía que era de El Banco, sin documento. El apellido se lee Laino; 'Luino' es error del índice. v42: fusionada con el duplicado p026.",
+      "events": [
+        {
+          "type": "baptism",
+          "date": "1904-01-04",
+          "place": "San José de Convención, Norte de Santander, Colombia",
+          "description": "Padrinos: Antonio Rugiero y Rosina M. de Rugiero."
+        },
+        {
+          "type": "marriage",
+          "date": "1928-08-04",
+          "place": "El Banco, Magdalena, Colombia",
+          "description": "Con Emilio Caamaño Castro."
+        }
+      ],
       "migrations": [],
-      "certainty": "circumstantial",
-      "certaintyReason": "Modern family oral history w/ coherent dates"
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)"
     },
     {
       "id": "p165",
@@ -8581,6 +8601,30 @@
       "certainty": "proven",
       "certaintyReason": "Primary record image read (FamilySearch)",
       "notes": "Hija legítima de Mariano Garizábal y Mercedes Gutiérrez. Enterrada en Santa Ana el 18-VI-1929, a los pocos días de nacida. Fuente: entierros de Santa Ana, rollo 4001321, elemento 17, img. 62 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L98Q-HNMK). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "p219",
+      "firstName": "Domingo",
+      "lastName": "Laino",
+      "gender": "male",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Padre de Emma Elena Laino Navarro (p164). Lo dicen tres papeles leídos en imagen el 26-XII-2026: el bautismo de Emma (Convención, 4-I-1904, https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7), su boda (El Banco, 4-VIII-1928, https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R) y su licencia de inhumación (Barranquilla, 15-XII-1976, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-C5QD). Un Domingo Laino fue testigo de esa boda; el papel no dice si era él. Su origen no consta en ningún documento leído."
+    },
+    {
+      "id": "p220",
+      "firstName": "Emigdia",
+      "lastName": "Navarro",
+      "gender": "female",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Madre de Emma Elena Laino Navarro (p164). Lo dicen tres papeles leídos en imagen el 26-XII-2026: el bautismo de Emma (Convención, 4-I-1904, https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7), su boda (El Banco, 4-VIII-1928, https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R) y su licencia de inhumación (Barranquilla, 15-XII-1976, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-C5QD)."
     }
   ],
   "families": [
@@ -9006,7 +9050,7 @@
       "children": ["p038", "p039", "p040", "p041", "p042", "p043", "p170"],
       "marriageDate": "1928-08-04",
       "marriagePlace": "El Banco, Magdalena, Colombia",
-      "notes": "Emilio Caamaño Castro + Emma Laino (el índice de la boda dice 'Luino'), El Banco 4-VIII-1928 (1:1:F2RV-GJF). v42: fusionada con la familia duplicada f012."
+      "notes": "Emilio Caamaño Castro + Emma Laino Navarro, El Banco 4-VIII-1928, partida 434, p. 244 (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R). Imagen leída el 26-XII-2026; 'Luino' es error del índice. De los hijos, solo Benjamín (p039) tiene un documento leído que nombre a los dos padres. v42: fusionada con la familia duplicada f012."
     },
     {
       "id": "f161",
@@ -9672,19 +9716,25 @@
       "parents": ["p214", "p215"],
       "children": ["p211"],
       "notes": "Nicomedes Gutiérrez + Expectación Mejía. Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "f207",
+      "parents": ["p219", "p220"],
+      "children": ["p164"],
+      "notes": "Domingo Laino + Emigdia Navarro. Emma sale como hija legítima en su bautismo (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7) y en su boda (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R). La boda de ellos no se ha encontrado."
     }
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 58,
+    "version": 59,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
-        "proven": 194,
-        "circumstantial": 300,
+        "proven": 199,
+        "circumstantial": 297,
         "hypothetical": 62
       },
-      "version": 58
+      "version": 59
     }
   }
 }

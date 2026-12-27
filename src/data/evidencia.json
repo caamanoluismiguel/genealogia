@@ -1,7 +1,61 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 58,
+ "arbol": 59,
  "documentos": [
+  {
+   "id": "D163",
+   "titulo": "Bautismo de Emilio, hijo de Benjamín Caamaño y Dominga Castro",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1892-05-06",
+   "escrita": "6-V-1892",
+   "anio": 1892,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco, film 004001320, img. 197 de 1.412",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; media en un apellido de la madrina",
+   "texto": "Resumen: nació \"en el Chocó\" el 14 de febrero del año anterior, hijo legítimo de Benjamín N. Caamaño y Dominga Castro. Ya lo había bautizado en privado, por necesidad, el presbítero Bernabé Trespalacios, cura de Morales; en El Banco le pusieron óleo y crisma. Padrinos: Manuel J. Navarro y Socorro M.ª Martínez, en representación de Antonia López de Navarro. Cura: Noé Cañizares. Nota al margen: \"Contrajo matrimonio en esta parroquia el 4 de agosto de 1928 con Emma Laino. Duque, Pbro.\"",
+   "prueba": "Que Emilio nació el 14-II-1891 y era hijo de Benjamín y Dominga.",
+   "cuidado": "No dice que naciera en El Banco. \"El Chocó\" puede ser un sitio cercano a Morales, porque lo bautizó ese cura; no está comprobado. No nombra abuelos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F1ZB"
+   ],
+   "personas": [
+    "p160",
+    "p013",
+    "p014",
+    "p164"
+   ]
+  },
+  {
+   "id": "D164",
+   "titulo": "Bautismo de Emma Elena, hija de Domingo Laino y Emigdia Navarro",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1904-01-04",
+   "escrita": "4-I-1904",
+   "anio": 1904,
+   "lugar": "Convención, Norte de Santander",
+   "archivo": "Parroquia de San José de Convención, en FamilySearch",
+   "ref": "Bautismos de Convención, rollo 7501396, elemento 8, img. 104 de 163, p. 188",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; media en el nombre del cura",
+   "texto": "Resumen: Emma Elena, nacida el 13 de junio del año anterior, hija legítima de Domingo Laino y Emigdia Navarro. Padrinos: Antonio Rugiero y Rosina M. de Rugiero. Cura: Benito Ovalle. Nota al margen: contrajo matrimonio en El Banco con Emilio Caamaño en agosto de 1928.",
+   "prueba": "Que Emma nació el 13-VI-1903, quiénes fueron sus padres y que es la esposa de Emilio.",
+   "cuidado": "El día de la boda en la nota parece un 8; la partida de la boda dice 4.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7"
+   ],
+   "personas": [
+    "p164",
+    "p219",
+    "p220",
+    "p160"
+   ]
+  },
   {
    "id": "D161",
    "titulo": "Información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez",
@@ -56,6 +110,59 @@
     "p218",
     "p210",
     "p211"
+   ]
+  },
+  {
+   "id": "D165",
+   "titulo": "Licencia de inhumación de Emma Laino, viuda de Caamaño",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1976-12-15",
+   "escrita": "15-XII-1976",
+   "anio": 1976,
+   "lugar": "Barranquilla, Atlántico",
+   "archivo": "Barranquilla, en FamilySearch",
+   "ref": "Licencias de inhumación, rollo 7976346, elemento 2, img. 166 de 373",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta: está escrita a máquina",
+   "texto": "Resumen: Emma Laino viuda de Caamaño murió ese día, a los 71 años, viuda de Emilio Caamaño, hija de Domingo Laino y Emigdia Navarro, nacida en Carmen, Norte de Santander.",
+   "prueba": "Cuándo murió Emma y que Emilio ya había muerto.",
+   "cuidado": "La edad y el lugar no cuadran del todo con su bautismo: por él tenía 73 años y la bautizaron en Convención. El índice pone julio; la imagen dice diciembre.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-C5QD"
+   ],
+   "personas": [
+    "p164",
+    "p160",
+    "p219",
+    "p220"
+   ]
+  },
+  {
+   "id": "D166",
+   "titulo": "Licencia de inhumación de Benjamín Caamaño Laino",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1993-09-10",
+   "escrita": "10-IX-1993",
+   "anio": 1993,
+   "lugar": "Bogotá",
+   "archivo": "Bogotá, en FamilySearch",
+   "ref": "Licencias de inhumación de Bogotá",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Benjamín Caamaño, muerto en Bogotá el 7-IX-1993 a los 62 años, hijo de Emilio Caamaño y Ema Laino.",
+   "prueba": "Que Benjamín era hijo de Emilio y Emma.",
+   "cuidado": "Su segundo apellido salió \"Ladino\" en el papel, junto a un \"Laino\" tachado. La licencia también nombra a su esposa; aquí no se pone porque puede estar viva.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QHV-D3CW-19VV-Y"
+   ],
+   "personas": [
+    "p039",
+    "p160",
+    "p164"
    ]
   },
   {
@@ -3692,29 +3799,33 @@
   },
   {
    "id": "D151",
-   "titulo": "Matrimonio de Emilio Caamaño y Emma Luino",
+   "titulo": "Matrimonio de Emilio Caamaño y Emma Laino",
    "tipo": "Matrimonio",
    "grupo": "boda",
    "orden": "1928-08-04",
    "escrita": "4-VIII-1928",
    "anio": 1928,
    "lugar": "El Banco, Magdalena",
-   "archivo": "FamilySearch, índice",
-   "lectura": "Solo índice",
-   "leido": "2026-10-14",
-   "confianza": "Media a baja: el índice se equivoca",
-   "texto": "Hija de Domingo Luino y Emigdia Navarro. El índice da por padres de él a Benjamín Caamaño y Dominga Castro.",
-   "prueba": "Lo que dice el índice.",
-   "cuidado": "Solo se vio la ficha del índice; falta abrir la imagen.",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Emilio, hijo legítimo de Benjamín Caamaño y Dominga Castro, y Emma, hija legítima de Domingo Laino y Emigdia Navarro. Testigos: Domingo Laino y Jorge Luis Quijano. Cura: Carlos G. Duque.",
+   "prueba": "Quiénes fueron los padres de Emilio y los de Emma.",
+   "cuidado": "El índice escribe Luino; en la imagen dice Laino. No nombra abuelos.",
    "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R",
     "https://www.familysearch.org/ark:/61903/1:1:F2RV-GJF"
    ],
    "personas": [
     "p160",
     "p164",
     "p013",
-    "p014"
-   ]
+    "p014",
+    "p219",
+    "p220"
+   ],
+   "ref": "Matrimonios de El Banco, rollo 4001320, elemento 15, img. 145 de 174, p. 244, n.º 434"
   },
   {
    "id": "D152",
@@ -4192,11 +4303,11 @@
   "gc012": "Genealogía publicada, libro o blog",
   "cm006": "Solo índice",
   "cm007": "Solo índice",
-  "p160": "Solo transcripción automática",
+  "p160": "Documento leído en la imagen",
   "p161": "Documento leído en la imagen",
   "p162": "Documento leído en la imagen",
   "p163": "Solo índice",
-  "p164": "Solo índice",
+  "p164": "Documento leído en la imagen",
   "p165": "Documento leído en la imagen",
   "p166": "Solo índice",
   "p169": "Solo índice",
@@ -4519,7 +4630,10 @@
   "p213": "Documento leído en la imagen",
   "p214": "Documento leído en la imagen",
   "p215": "Documento leído en la imagen",
-  "p218": "Documento leído en la imagen"
+  "p218": "Documento leído en la imagen",
+  "p039": "Documento leído en la imagen",
+  "p219": "Documento leído en la imagen",
+  "p220": "Documento leído en la imagen"
  },
  "lazos": {
   "f001": "Sin documento",
@@ -4580,7 +4694,7 @@
   "gcf03": "Sin documento",
   "gcf04": "Genealogía publicada, libro o blog",
   "cmf02": "Sin documento",
-  "f160": "Solo índice",
+  "f160": "Documento leído en la imagen",
   "f161": "Documento leído en la imagen",
   "f162": "Solo índice",
   "f171": "Sin documento",
@@ -4683,7 +4797,8 @@
   "f203": "Documento leído en la imagen",
   "f204": "Documento leído en la imagen",
   "f205": "Documento leído en la imagen",
-  "f206": "Documento leído en la imagen"
+  "f206": "Documento leído en la imagen",
+  "f207": "Documento leído en la imagen"
  },
  "lazosHijo": {
   "p010": "Sin documento",
@@ -4693,7 +4808,6 @@
   "fs074": "Solo transcripción automática",
   "p018": "Sin documento",
   "p019": "Solo transcripción automática",
-  "p160": "Solo transcripción automática",
   "p163": "Solo índice",
   "p031": "Sin documento",
   "p032": "Sin documento",
@@ -4702,6 +4816,12 @@
   "pa004": "Sin documento",
   "pa005": "Sin documento",
   "fs024": "Solo índice",
-  "p024": "Dicho por la familia"
+  "p024": "Dicho por la familia",
+  "p040": "Sin documento",
+  "p041": "Sin documento",
+  "p042": "Sin documento",
+  "p038": "Solo índice",
+  "p043": "Solo índice",
+  "p170": "Solo índice"
  }
 }

@@ -67,7 +67,8 @@ describe("relate", () => {
   it("knows when a path rests on a machine reading", () => {
     const machine = (a: string, b: string) =>
       relate(index, a, b).chain.some((s) => s.machine);
-    expect(machine("p013", "p038")).toBe(true); // through Emilio, p160
+    expect(machine("p013", "p019")).toBe(true);
+    expect(machine("p013", "p039")).toBe(false); // through Emilio, p160
     expect(machine("p013", "p023")).toBe(false);
   });
 

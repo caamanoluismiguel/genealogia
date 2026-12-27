@@ -493,9 +493,9 @@ _End of Session 2026-04-13._
 ### Results (hits / classification)
 
 - **AGN:** "Caamaño" 9 hits, "Camaño" 8, "Rioviejo" 5. Nothing for our line. The only Caribbean item is **Gabriel de Caamaño/Camaño, corregidor**, at San Benito Abad and Sampués in 1742 (`ADUANAS-CARTAS.SC.3,10,D.181`; `REAL-HACIENDA-CARTAS.SC.52,7,D.84`), with possible 1736 and 1763 entries. CIRCUMSTANTIAL.
-- **Banrep, the key find:** *Semanario de la Provincia de Cartagena* n.° 28, 22 Jan 1843 (item p17054coll26/8092). The Tribunal de Cartagena (19 Dec 1842) confirms the death sentence on José Antonio Linares for murdering **Ignacio Caamaño**, an elderly man on his estancia four leagues from Mompós on the Magdalena (killed 20 Jan, buried 22 Jan at the **parroquia de San Fernando**). Linares also killed Ignacio's **granddaughter Buenaventura Caamaño, aged 9**. CIRCUMSTANTIAL: it proves a Caamaño family in the Mompós district around 1842 but gives no link to Trinidad or p001.
-- **Banrep:** **B. A. Caamaño, El Banco (Magdalena), 1898** (*El Autonomista* nos. 47-55). CIRCUMSTANTIAL; may be Benjamín (p013), unproven. **Justo J. Caamaño, Ciénaga, 1852** (*Gaceta Oficial* 1401). **Dr. Manuel F. Caamaño**, lawyer and judge in Santa Marta (1913), governor of Magdalena (1939). CIRCUMSTANTIAL; possibly p019, unproven.
-- **Banrep secondary source:** Barreto & Caamaño, *El Banco: ayer, hoy y siempre* (Pro Gama, Santa Marta, 2001). A local history of El Banco; get a copy.
+- **Banrep, the key find:** _Semanario de la Provincia de Cartagena_ n.° 28, 22 Jan 1843 (item p17054coll26/8092). The Tribunal de Cartagena (19 Dec 1842) confirms the death sentence on José Antonio Linares for murdering **Ignacio Caamaño**, an elderly man on his estancia four leagues from Mompós on the Magdalena (killed 20 Jan, buried 22 Jan at the **parroquia de San Fernando**). Linares also killed Ignacio's **granddaughter Buenaventura Caamaño, aged 9**. CIRCUMSTANTIAL: it proves a Caamaño family in the Mompós district around 1842 but gives no link to Trinidad or p001.
+- **Banrep:** **B. A. Caamaño, El Banco (Magdalena), 1898** (_El Autonomista_ nos. 47-55). CIRCUMSTANTIAL; may be Benjamín (p013), unproven. **Justo J. Caamaño, Ciénaga, 1852** (_Gaceta Oficial_ 1401). **Dr. Manuel F. Caamaño**, lawyer and judge in Santa Marta (1913), governor of Magdalena (1939). CIRCUMSTANTIAL; possibly p019, unproven.
+- **Banrep secondary source:** Barreto & Caamaño, _El Banco: ayer, hoy y siempre_ (Pro Gama, Santa Marta, 2001). A local history of El Banco; get a copy.
 - **Wikidata:** 50 people via P734 and 180 via full-text search; **0 Colombian**. NOISE.
 - **Internet Archive:** "José Tomás Caamaño" 0, "Caamaño Reales" 0, "Trinidad Caamaño" 2 (Ecuador). "Caamaño Soto" points to Costa Rica. NOISE.
 
@@ -508,7 +508,7 @@ _End of Session 2026-04-13._
 
 1. FamilySearch, Colombia parish records: burials at **San Fernando (Bolívar), Jan 1841-42**, to find Ignacio Caamaño's origin, age and spouse. Then baptisms of **Buenaventura Caamaño** around 1833 in Mompós or Ancón.
 2. Archivo Histórico de Cartagena / Mompós: the causa criminal against José Antonio Linares, 1842 (Juzgado 2.° Circuito de Mompós, then Tribunal de Cartagena).
-3. Get *El Banco: ayer, hoy y siempre* (2001) and contact co-author Miguel Caamaño.
+3. Get _El Banco: ayer, hoy y siempre_ (2001) and contact co-author Miguel Caamaño.
 4. Search the BNC Prensa XIX by hand in a browser (automated access is blocked).
 5. Search Google Books by hand (Restrepo Sáenz, Flórez de Ocáriz); still pending.
 
@@ -788,3 +788,17 @@ _End of Session 2026-12-26 (p)._
 _End of Session 2026-12-26 (q)._
 
 **Tree drawing (same night):** Mariano's family was drawn far from María Expectación once it had other children. `layout.ts` now follows a line through children without a family of their own, and puts the brothers and sisters in the same row. Checked against the previous drawing with the full tree and seven filters: no line lost, only the one from Mariano to María Expectación gained.
+
+---
+
+## Section: Session 2026-12-26 (r): Emilio Caamaño Castro and Emma Laino (v59)
+
+- **p160 Emilio**, index to read document. Baptism, El Banco, 6-V-1892 (**D163**), and marriage, El Banco, 4-VIII-1928, n. 434 (**D151**, was index only): legitimate son of Benjamín Caamaño and Dominga Castro in both. The baptism says he was born "en el Chocó" on 14-II-1891, **not in El Banco**. The place is not located; it may be near Morales, because the priest of Morales had baptised him privately. It must not be written as the department of Chocó. The 1910 school register (machine transcription) calls him a native of El Banco.
+- **p164** is now Emma Elena Laino Navarro, born 13-VI-1903, baptised in Convención 4-I-1904 (**D164**), died in Barranquilla 15-XII-1976 (**D165**). Birthplace has two versions: baptised in Convención; the 1976 licence says Carmen, Norte de Santander.
+- New **p219** Domingo Laino and **p220** Emigdia Navarro (family **f207**), her parents. Her brothers and sisters are index only and were not added.
+- **p039 Benjamín Caamaño Laino**: burial licence, Bogotá, 10-IX-1993 (**D166**), names both parents. His wife is not named on the site, as she may be alive.
+- f160 now rests on a read document, so the other children have their own link value: p038, p043, p170 index only; p040, p041, p042 no document. **p042 Carmelo has no document that ties him to Emilio.**
+- `historical-map.json`: the two El Banco records (baptism and marriage) updated by hand.
+- 558 persons, 163 families, 164 documents. The workbook has none of v54 to v59 yet.
+
+_End of Session 2026-12-26 (r)._
