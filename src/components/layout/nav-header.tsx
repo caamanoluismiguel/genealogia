@@ -2,39 +2,51 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import type { ReactNode } from "react";
 
-const NAV_LINKS = [
-  { href: "/tree", label: "Árbol", icon: "🌳" },
-  { href: "/linea", label: "Línea directa", icon: "🧬" },
-  { href: "/documentos", label: "Documentos", icon: "📜" },
-  {
-    href: "/timeline",
-    label: "Línea del Tiempo",
-    icon: "📅",
-    mobileLabel: "Tiempo",
-  },
-  { href: "/map", label: "Mapa", icon: "🗺️" },
-  { href: "/historia", label: "Historia", icon: "📖" },
-  {
-    href: "/estadisticas",
-    label: "Estadísticas",
-    icon: "📊",
-    mobileHide: true,
-  },
-  { href: "/novedades", label: "Novedades", icon: "✨", mobileHide: true },
-  { href: "/research", label: "Investigar", icon: "🔬", mobileHide: true },
-  { href: "/add", label: "Contribuir", icon: "✏️" },
-] as const;
+/** `short` replaces `label` below the xl width, where the full bar won't fit. */
+const NAV_LINKS: { href: string; label: string; short?: string }[] = [
+  { href: "/tree", label: "Árbol" },
+  { href: "/linea", label: "Línea directa", short: "Línea" },
+  { href: "/abanicos", label: "Abanicos" },
+  { href: "/documentos", label: "Documentos" },
+  { href: "/timeline", label: "Línea del Tiempo", short: "Tiempo" },
+  { href: "/map", label: "Mapa" },
+  { href: "/historia", label: "Historia" },
+  { href: "/estadisticas", label: "Estadísticas" },
+  { href: "/novedades", label: "Novedades" },
+  { href: "/research", label: "Investigar" },
+  { href: "/add", label: "Contribuir" },
+];
+
+/** A small fan chart. The folding-fan emoji is missing on older phones. */
+function FanIcon() {
+  return (
+    <svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true">
+      <path d="M1 15a11 11 0 0 1 5.5-9.5L12 15Z" fill="#0d9488" />
+      <path d="M6.5 5.5a11 11 0 0 1 11 0L12 15Z" fill="#f59e0b" />
+      <path d="M17.5 5.5A11 11 0 0 1 23 15H12Z" fill="#7c3aed" />
+      <path
+        d="M6 15a6 6 0 0 1 12 0M12 15 6.5 5.5M12 15l5.5-9.5"
+        fill="none"
+        stroke="#fff"
+        strokeWidth="1.25"
+      />
+      <path d="M9 15a3 3 0 0 1 6 0Z" fill="#334155" />
+    </svg>
+  );
+}
 
 // Mobile bottom tab items (subset for bottom bar)
-const MOBILE_TABS = [
+const MOBILE_TABS: { href: string; label: string; icon: ReactNode }[] = [
   { href: "/tree", label: "Árbol", icon: "🌳" },
   { href: "/linea", label: "Línea", icon: "🧬" },
+  { href: "/abanicos", label: "Abanicos", icon: <FanIcon /> },
   { href: "/timeline", label: "Tiempo", icon: "📅" },
   { href: "/map", label: "Mapa", icon: "🗺️" },
   { href: "/historia", label: "Historia", icon: "📖" },
   { href: "/add", label: "Contribuir", icon: "✏️" },
-] as const;
+];
 
 function FamilyCrest() {
   return (
@@ -92,26 +104,36 @@ export function NavHeader() {
           >
             <FamilyCrest />
             <span className="font-serif text-sm font-semibold tracking-wide text-slate-950 md:text-base">
-              <span className="hidden sm:inline">Genealogía</span> Caamaño
+              <span className="hidden sm:max-md:inline xl:inline">
+                Genealogía
+              </span>{" "}
+              Caamaño
             </span>
           </Link>
 
           {/* Desktop nav links — hidden on mobile */}
-          <div className="hidden min-w-0 items-center gap-1 overflow-x-auto md:flex">
-            {NAV_LINKS.map(({ href, label }) => {
+          <div className="hidden min-w-0 items-center overflow-x-auto md:flex xl:gap-1">
+            {NAV_LINKS.map(({ href, label, short }) => {
               const isActive =
                 pathname === href || pathname.startsWith(`${href}/`);
               return (
                 <Link
                   key={href}
                   href={href}
-                  className={`shrink-0 whitespace-nowrap rounded-md px-2 py-1.5 text-sm font-medium transition-colors duration-150 2xl:px-3 ${
+                  className={`shrink-0 whitespace-nowrap rounded-md px-1.5 py-1.5 text-sm font-medium transition-colors duration-150 xl:px-2 2xl:px-3 ${
                     isActive
                       ? "bg-slate-200 text-slate-800"
                       : "text-slate-700 hover:bg-slate-100 hover:text-slate-950"
                   }`}
                 >
-                  {label}
+                  {short ? (
+                    <>
+                      <span className="xl:hidden">{short}</span>
+                      <span className="hidden xl:inline">{label}</span>
+                    </>
+                  ) : (
+                    label
+                  )}
                 </Link>
               );
             })}
@@ -147,7 +169,9 @@ export function NavHeader() {
                   isActive ? "text-teal-600" : "text-slate-500"
                 }`}
               >
-                <span className="text-lg leading-none">{icon}</span>
+                <span className="flex h-[18px] items-center text-lg leading-none">
+                  {icon}
+                </span>
                 <span className="text-[10px] font-medium leading-none">
                   {label}
                 </span>
