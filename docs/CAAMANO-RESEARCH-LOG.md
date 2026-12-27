@@ -810,10 +810,26 @@ _End of Session 2026-12-26 (r)._
 - **Family testimony** (Luis Miguel, 26-XII-2026): his mother's parents were Pablo Emilio Morales Romero (**p221**) and Gloria Estela Riveros (**p222**), who were cousins; her father was Pedro Armenjo Riveros (**p231**). No document read shows any of the three links.
 - **Read in image** (burial licences, Bogotá): Edgar Eliécer Morales Romero, 1992 (**D172**), son of Eliodoro Morales (**p223**) and Ricarcinda Romero (**p224**); José Joaquín Morales Ardila, 1976 (**D170**), son of Isaías Morales (**p226**) and Rosa María Ardila (**p227**); Rosa María Ardila, 1960 (**D167**), daughter of Juan Ardila (**p229**) and Isabel Sanabria (**p230**); Carlina Romero, 1980 (**D171**), widow of Pedro Armenjo Riveros, daughter of Eliécer Romero (**p233**) and Clara Romero (**p234**). Cemetery index of Heliodoro, 1970 (**D169**). Index only: Heliodoro's 1968 card (**D168**).
 - **Very likely, no document:** Pablo Emilio as son of Heliodoro and Ricarcinda. **Deduced:** Heliodoro as son of Isaías. Both are marked so on the site.
-- **Not linked:** Ricarcinda and Carlina as sisters (it would explain the cousins, but it is only an idea); Carmen Lucía Romero de Ardila (1992, read), whose parents have the same names as Carlina's. The other brothers named by the family have no document and may be alive.
+- **Not linked:** Ricarcinda and Carlina as sisters (linked in v61, on the family's word, see section t); Carmen Lucía Romero de Ardila (1992, read), whose parents have the same names as Carlina's. The other brothers named by the family have no document and may be alive.
 - `evidencia.json` has two new link values, "Muy probable" and "Deducido". Like "Dicho por la familia", they count as undocumented; `undocumented()` in `evidence.ts` gives the label and the reason.
 - 572 persons, 169 families, 170 documents, 16 questions. The workbook has none of v54 to v60 yet.
 
 _End of Session 2026-12-26 (s)._
 
 **Tree drawing (same night):** the line of a wife that goes back further than her husband's tree now hangs above her (`layout.ts`), and the first row moves up when needed. Compared with the previous code on the full tree and 15 filters: no couple lost its line, and without the new branch the drawing is the same.
+
+---
+
+## Section: Session 2026-12-26 (t): the Romero sisters, Cupertina Reales and four other findings (v61)
+
+- **Ricarcinda (p224) and Carlina (p232) were sisters**, on the word of Luis Miguel (26-XII-2026). p224 is now a child of f213 with the mark "Dicho por la familia"; Carlina's link stays read in image. Pablo Emilio and Gloria Estela would be first cousins, and Eliécer and Clara (p233, p234) come up twice in the direct line. Best paper to look for: the couple's church marriage, which should note a dispensation (question P17).
+- **Cupertina Reales (p243)**, very likely daughter of Faustina Reales (p007): D183 (1872) calls the maternal grandmother "la Señora Faustina Reales", medium to high reading; the index says "Paublina". Benjamín and Felicia were godparents of her granddaughter (D185, 1898). No entry says they were siblings. Husband Blas Cerpa (p244), children p245 to p248, granddaughter p250 (D179 to D184). If right, Faustina was born about 1833 or before (question P18, P05 updated).
+- **Ángela Sofía (p241)**, b. 24-XII-1892, very likely daughter of Felicia Eleutina (p012) (D177). Felicia and Benjamín as godparents: D186, D187; Felicia alone: D188.
+- **Felicia Caamaño Molano (p242)**, c. 1935-1992 (D178), daughter of Benjamín Caamaño Castro (p015) and María Inés Molano (p209), whose first name is now confirmed. p016, the wife "Felicia" of family memory, is probably a confusion with her; the record stays, with a note, until the family answers. Her husband is not named: he may be alive.
+- **Garizábal**: Agustina Mercedes (p235) and Mariano (p236), buried in Santa Ana in 1919 and 1920 (D173, D174); Serapio Garizábal Guzmán (p237), brother of Mariano, with Edelmira Barros (p238) and her parents (D175, D176).
+- D103 is now read in image: Faustina Reales, godmother at Regidor (13-V-1874) and Rioviejo (11-XI-1877).
+- **Left out, index only:** Catalina del Carmen Cerpa, Avelina and Antonio Garizábal, "Mario Garizábal" (d. Barranquilla 1952).
+- Tree drawing: cousins who married, and uncles married without children, no longer break a line; the fan says when someone comes up twice.
+- 588 persons, 175 families, 186 documents, 18 questions. The workbook has none of v54 to v61 yet.
+
+_End of Session 2026-12-26 (t)._

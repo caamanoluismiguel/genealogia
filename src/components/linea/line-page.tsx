@@ -9,6 +9,8 @@ import {
   ancestorLabel,
   buildAncestry,
   generationLabel,
+  repeatedAncestors,
+  slotBelow,
   type AncestorSlot,
 } from "@/lib/genealogy/ancestry";
 import {
@@ -72,11 +74,10 @@ export function LinePage() {
   }, [rootId]);
   const selected = ancestry.slots.find((s) => s.key === selectedKey) ?? null;
   const gaps = ancestry.slots.filter((s) => s.kind === "gap");
-  const slotOf = (id: string) => ancestry.slots.find((s) => s.personId === id);
   /** Steps on the way down to the root that no document shows, nearest first. */
   const weakBelow = (slot: AncestorSlot) => {
     const steps: AncestorSlot[] = [];
-    for (let s = slotOf(slot.childId); s; s = slotOf(s.childId))
+    for (let s = slotBelow(ancestry, slot); s; s = slotBelow(ancestry, s))
       if (undocumented(s.familyId, s.childId)) steps.push(s);
     return steps;
   };
@@ -88,7 +89,10 @@ export function LinePage() {
       hinges.set(
         t.childId,
         ancestry.slots.filter(
-          (x) => x.childId === t.childId && x.kind === "person",
+          (x) =>
+            x.childId === t.childId &&
+            x.kind === "person" &&
+            slotBelow(ancestry, x) === slotBelow(ancestry, t),
         ),
       );
   }
@@ -292,6 +296,18 @@ export function LinePage() {
           </ul>
         </div>
       )}
+
+      {repeatedAncestors(ancestry).map(({ parents, children }) => (
+        <p
+          key={children.join()}
+          className="mt-3 max-w-prose text-base leading-relaxed text-slate-800"
+        >
+          {parents.map((id) => names[id]).join(" y ")}{" "}
+          {parents.length === 1 ? "sale" : "salen"} dos veces porque esta línea
+          llega a {parents.length === 1 ? "esa persona" : "ellos"} por{" "}
+          {children.map((id) => names[id]).join(" y por ")}.
+        </p>
+      ))}
 
       <dl className="mt-3 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-4">
         {ancestry.counts.map((c) => (

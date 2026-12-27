@@ -113,8 +113,9 @@ export function computeTreeLayout(
   /**
    * Everyone in a root couple's descent who married into another tree, from the
    * top down. Follows the only child with a family of their own; brothers and
-   * sisters without one do not stop the walk. `fork` is where it stopped
-   * because several children have families: that tree draws all of them.
+   * sisters without one, or without children, do not stop the walk. `fork` is where it stopped
+   * because several children have families: that tree draws all of them. When
+   * those children lead to one couple, cousins who married, it goes on below.
    */
   function marriedInto(rootId: string): { found: string[]; fork?: string } {
     const found: string[] = [];
@@ -123,27 +124,59 @@ export function computeTreeLayout(
     while (currentId && !seen.has(currentId)) {
       seen.add(currentId);
       const family = index.families.get(getFamilyAsParent(currentId) ?? "");
-      const next: string[] =
+      let next: string[] =
         family?.children.filter(
           (id) =>
             index.childIn.get(id) === family.id &&
             getFamilyAsParent(id) !== undefined,
         ) ?? [];
-      if (next.length > 1) return { found, fork: currentId };
-      currentId = next[0];
+      const withChildren = next.filter(
+        (id) => index.families.get(getFamilyAsParent(id)!)!.children.length > 0,
+      );
+      if (withChildren.length === 1) next = withChildren;
+      const meeting: string | undefined =
+        next.length > 1 ? whereTheyMeet(next) : next[0];
+      if (next.length > 1 && !meeting) return { found, fork: currentId };
+      currentId = meeting;
       if (currentId && partnerWithParents(currentId)) found.push(currentId);
     }
     return { found };
   }
 
-  /** Everyone below a person, through every family on record. */
+  /** The first person all of them descend to, one child with a family at a time. */
+  function whereTheyMeet(ids: string[]): string | undefined {
+    const [first, ...rest] = ids.map((id) => {
+      const line: string[] = [];
+      let at: string | undefined = id;
+      while (at && !line.includes(at)) {
+        line.push(at);
+        const family = index.families.get(getFamilyAsParent(at) ?? "");
+        const next: string[] =
+          family?.children.filter(
+            (childId) => getFamilyAsParent(childId) !== undefined,
+          ) ?? [];
+        at = next.length === 1 ? next[0] : undefined;
+      }
+      return line;
+    });
+    return first.find((id) => rest.every((line) => line.includes(id)));
+  }
+
+  /** Everyone a person's tree draws below them. */
   function descendantsOf(personId: string, into: Set<string>): void {
-    for (const familyId of index.parentOf.get(personId) ?? [])
-      for (const childId of index.families.get(familyId)?.children ?? [])
+    for (const familyId of index.parentOf.get(personId) ?? []) {
+      const family = index.families.get(familyId);
+      if (
+        family?.parents.length !== 1 &&
+        familyId !== getFamilyAsParent(personId)
+      )
+        continue;
+      for (const childId of family?.children ?? [])
         if (!into.has(childId)) {
           into.add(childId);
           descendantsOf(childId, into);
         }
+    }
   }
 
   /** The free x in a row closest to the wanted one. */
@@ -166,11 +199,37 @@ export function computeTreeLayout(
     );
   }
 
+  /** Hang a whole line above someone, and join whoever is in it twice over. */
+  function hangLineAbove(childId: string): void {
+    const line = new Set<string>();
+    const climb = (id: string) => {
+      const family = index.families.get(index.childIn.get(id) ?? "");
+      for (const parentId of family?.parents ?? [])
+        if (!line.has(parentId)) {
+          line.add(parentId);
+          climb(parentId);
+        }
+    };
+    climb(childId);
+    const waiting: [parentId: string, childId: string][] = [];
+    placeParentsAbove(childId, line, waiting);
+    for (const [fromId, toId] of waiting)
+      if (
+        placed.has(toId) &&
+        !edges.some((e) => e.type === "parent-child" && e.toId === toId)
+      )
+        edges.push({ fromId, toId, type: "parent-child" });
+  }
+
   /**
    * Place the parents of someone already drawn beside their partner, one row
    * above and as close as the row allows. Repeats upwards.
    */
-  function placeParentsAbove(childId: string): void {
+  function placeParentsAbove(
+    childId: string,
+    line: Set<string>,
+    waiting: [parentId: string, childId: string][],
+  ): void {
     const child = nodeMap.get(childId);
     const family = index.families.get(index.childIn.get(childId) ?? "");
     if (!child || !family) return;
@@ -206,24 +265,48 @@ export function computeTreeLayout(
     edges.push({ fromId: parentIds[0], toId: childId, type: "parent-child" });
 
     // Brothers and sisters go in the child's row, as close as it allows.
+    const beside: string[] = [];
+    // One who is an ancestor too gets a place beside their own partner.
     for (const siblingId of family.children) {
+      if (siblingId !== childId && line.has(siblingId)) {
+        waiting.push([parentIds[0], siblingId]);
+        continue;
+      }
       if (placed.has(siblingId) || !index.persons.has(siblingId)) continue;
-      const node: LayoutNode = {
-        personId: siblingId,
-        x: findFreeX(child.x, NODE_WIDTH, child.y),
-        y: child.y,
-        generation: child.generation,
-      };
-      nodes.push(node);
-      nodeMap.set(siblingId, node);
-      placed.add(siblingId);
+      const partnerId = index.families
+        .get(getFamilyAsParent(siblingId) ?? "")
+        ?.parents.find(
+          (id) => id !== siblingId && index.persons.has(id) && !placed.has(id),
+        );
+      const pair = partnerId ? [siblingId, partnerId] : [siblingId];
+      const pairX = findFreeX(
+        child.x,
+        pair.length * (NODE_WIDTH + SIBLING_GAP) - SIBLING_GAP,
+        child.y,
+      );
+      pair.forEach((personId, i) => {
+        const node: LayoutNode = {
+          personId,
+          x: pairX + i * (NODE_WIDTH + SIBLING_GAP),
+          y: child.y,
+          generation: child.generation,
+        };
+        nodes.push(node);
+        nodeMap.set(personId, node);
+        placed.add(personId);
+      });
+      if (partnerId) {
+        edges.push({ fromId: siblingId, toId: partnerId, type: "spouse" });
+        beside.push(partnerId);
+      }
       edges.push({
         fromId: parentIds[0],
         toId: siblingId,
         type: "parent-child",
       });
     }
-    parentIds.forEach(placeParentsAbove);
+    for (const id of [...parentIds, ...beside])
+      placeParentsAbove(id, line, waiting);
   }
 
   /**
@@ -431,7 +514,7 @@ export function computeTreeLayout(
     cursorX += FAMILY_GAP; // extra gap between root family groups
   }
 
-  inLaws.forEach(placeParentsAbove);
+  inLaws.forEach(hangLineAbove);
 
   // Nobody is left out: whoever found no room above gets a tree of their own
   for (const rootId of deferred) {

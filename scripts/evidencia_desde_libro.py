@@ -142,6 +142,8 @@ for f in arbol["families"]:
 lazos_hijo["p024"] = "Dicho por la familia"
 # La rama de María Cristina, de Une: testimonio de Luis Miguel, y dos uniones que ningún documento dice.
 lazos_hijo.update({"p206": "Dicho por la familia", "p222": "Dicho por la familia", "p221": "Muy probable", "p223": "Deducido"})
+# Ricarcinda, hermana de Carlina según la familia; Cupertina y Ángela Sofía, por deducción.
+lazos_hijo.update({"p224": "Dicho por la familia", "p243": "Muy probable", "p241": "Muy probable"})
 
 salida = {"fuente": Path(sys.argv[1]).stem, "arbol": arbol["meta"]["version"], "documentos": documentos,
           "preguntas": preguntas, "respaldo": respaldo, "lazos": lazos, "lazosHijo": lazos_hijo}

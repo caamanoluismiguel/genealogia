@@ -1,6 +1,6 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 60,
+ "arbol": 61,
  "documentos": [
   {
    "id": "D001",
@@ -1739,6 +1739,31 @@
    ]
   },
   {
+   "id": "D179",
+   "titulo": "Matrimonio de Blas Cerpa y Cupertina Reales",
+   "tipo": "Matrimonio",
+   "grupo": "boda",
+   "orden": "1863-07-10",
+   "escrita": "10-VII-1863",
+   "anio": 1863,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Matrimonios de El Banco",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; el día lo da el índice",
+   "texto": "Resumen: Blas Cerpa con Cupertina Reales, natural y vecina de El Banco. Testigos: Pedro Blanquicet e Isidro Rojas.",
+   "prueba": "Que Cupertina ya estaba en edad de casarse en 1863.",
+   "cuidado": "No nombra a los padres de ninguno de los dos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97P-L"
+   ],
+   "personas": [
+    "p243",
+    "p244"
+   ]
+  },
+  {
    "id": "D079",
    "titulo": "Entierro de Timotea Camaño",
    "tipo": "Entierro",
@@ -1789,6 +1814,32 @@
    ]
   },
   {
+   "id": "D180",
+   "titulo": "Bautismo de Juan, hijo de Blas Cerpa y Cupertina Reales",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1864-07-02",
+   "escrita": "2-VII-1864",
+   "anio": 1864,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Juan, hijo de Blas Cerpa y Cupertina Reales.",
+   "prueba": "Un hijo de la pareja.",
+   "cuidado": "No se anotaron abuelos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F9SM-S"
+   ],
+   "personas": [
+    "p245",
+    "p244",
+    "p243"
+   ]
+  },
+  {
    "id": "D081",
    "titulo": "Bautismo de Estevana Josefa, hija de Juan Salas y Nicolasa Camaño",
    "tipo": "Bautismo",
@@ -1809,6 +1860,32 @@
     "col050",
     "col046",
     "col047"
+   ]
+  },
+  {
+   "id": "D181",
+   "titulo": "Bautismo de Timoteo Antonio, hijo de Blas Cerpa y Cupertina Reales",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1866-05-12",
+   "escrita": "12-V-1866",
+   "anio": 1866,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Timoteo Antonio, hijo de Blas Cerpa y Cupertina Reales. Padrinos: Juan Pablo Palomino y María Isabel [Olea].",
+   "prueba": "Un hijo de la pareja.",
+   "cuidado": "El apellido de la madrina no es seguro.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-F995-J"
+   ],
+   "personas": [
+    "p246",
+    "p244",
+    "p243"
    ]
   },
   {
@@ -2003,6 +2080,32 @@
    ]
   },
   {
+   "id": "D182",
+   "titulo": "Bautismo de Eugenio de Jesús, hijo de Blas Cerpa y Josefa Cupertina Reales",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1870-11-03",
+   "escrita": "3-XI-1870",
+   "anio": 1870,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Eugenio de Jesús, hijo de Blas Cerpa y \"Josefa Cupertina Reales\". Padrinos: José de Jesús García y Eustaquia Martínez.",
+   "prueba": "Un hijo de la pareja, y el nombre completo de Cupertina.",
+   "cuidado": "No se anotaron abuelos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9QP-H"
+   ],
+   "personas": [
+    "p247",
+    "p244",
+    "p243"
+   ]
+  },
+  {
    "id": "D090",
    "titulo": "Entierro de Canuta Camaño",
    "tipo": "Entierro",
@@ -2103,6 +2206,33 @@
     "col085",
     "col083",
     "col084"
+   ]
+  },
+  {
+   "id": "D183",
+   "titulo": "Bautismo de José Concepción, que nombra a su abuela Faustina Reales",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1872-03-08",
+   "escrita": "8-III-1872",
+   "anio": 1872,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Media a alta en el nombre Faustina; alta en lo demás",
+   "texto": "Resumen: José Concepción, hijo legítimo de Blas Cerpa y Cupertina Reales. Abuela materna: \"la Señora Faustina Reales\", sin abuelo. Abuelo paterno: Timoteo Cerpa; el nombre de la abuela paterna es dudoso. Madrina: Eustaquia Martínez.",
+   "prueba": "Que la madre de Cupertina se llamaba Faustina Reales.",
+   "cuidado": "El índice pone \"Paublina\" donde se lee Faustina: conviene que otra persona mire esa palabra. No dice que sea la misma Faustina que se casó con Manuel E. Caamaño.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F93Y-2"
+   ],
+   "personas": [
+    "p248",
+    "p244",
+    "p243",
+    "p007"
    ]
   },
   {
@@ -2348,31 +2478,6 @@
    ]
   },
   {
-   "id": "D103",
-   "titulo": "Dos bautismos en Morales con Faustina Reales como madrina",
-   "tipo": "Bautismo",
-   "grupo": "nacer",
-   "orden": "1874",
-   "escrita": "1874 y 1877",
-   "anio": 1874,
-   "lugar": "Morales, Bolívar",
-   "archivo": "Archivo Diocesano de Magangué, en FamilySearch",
-   "ref": "Bautismos de Morales, vol. 2, 1873-1883, grupo 100743814",
-   "lectura": "Solo transcripción automática",
-   "leido": "2026-10-14",
-   "confianza": "Media",
-   "texto": "Resumen: Faustina Reales es madrina en 1874 y en 1877.",
-   "prueba": "Que Faustina tenía trato con la gente de Morales después de enviudar.",
-   "cuidado": "Falta ver las imágenes.",
-   "enlaces": [
-    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C4X2",
-    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C4KN"
-   ],
-   "personas": [
-    "p007"
-   ]
-  },
-  {
    "id": "D104",
    "titulo": "Matrimonio de Miguel Caamaño Soto y Rudesinda Rangel",
    "tipo": "Matrimonio",
@@ -2398,6 +2503,31 @@
     "fs022",
     "fs023",
     "col005",
+    "p007"
+   ]
+  },
+  {
+   "id": "D103",
+   "titulo": "Dos bautismos con Faustina Reales como madrina, en Regidor y Rioviejo",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1874-05-13",
+   "escrita": "13-V-1874 y 11-XI-1877",
+   "anio": 1874,
+   "lugar": "Regidor y Rioviejo, Bolívar",
+   "archivo": "Archivo Diocesano de Magangué, en FamilySearch",
+   "ref": "Bautismos de Morales, vol. 2, 1873-1883, grupo 100743814, partidas 178 y 811",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Faustina Reales es madrina de Antonina María (Regidor, 13-V-1874, con José Antonio Almendrales) y de Paulino José (Rioviejo, 11-XI-1877, con Manuel Isabel Montecino), hijos de Dimas Quiñones, natural de Mompós, y Toribia Perea.",
+   "prueba": "Que Faustina vivía en noviembre de 1877 y tenía trato con la gente de Morales después de enviudar.",
+   "cuidado": "No dice de quién era viuda ni nombra a sus padres.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C4X2",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-C4KN"
+   ],
+   "personas": [
     "p007"
    ]
   },
@@ -2857,6 +2987,31 @@
    ]
   },
   {
+   "id": "D186",
+   "titulo": "Bautismo en Simití con Benjamín y Felicia Caamaño como padrinos",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1887-12-21",
+   "escrita": "21-XII-1887",
+   "anio": 1887,
+   "lugar": "Simití, Bolívar",
+   "archivo": "Parroquia de Simití, en FamilySearch",
+   "ref": "Bautismos de Simití, partida 626",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Benjamín y Felicia Caamaño son los padrinos.",
+   "prueba": "Que los dos hermanos andaban por Simití dos años antes de la boda de él.",
+   "cuidado": "No los llama hermanos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L92N-26PT"
+   ],
+   "personas": [
+    "p013",
+    "p012"
+   ]
+  },
+  {
    "id": "D122",
    "titulo": "Información matrimonial de Marto Caamaño y María Josefa Díaz",
    "tipo": "Información matrimonial",
@@ -3060,6 +3215,30 @@
    "cuidado": "Nadie del árbol. No está probado el vínculo con gn045, que murió en el mismo barrio en 1858."
   },
   {
+   "id": "D188",
+   "titulo": "Bautismo en Morales con Felicia Caamaño como madrina",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1891-02-24",
+   "escrita": "24-II-1891",
+   "anio": 1891,
+   "lugar": "Morales, Bolívar",
+   "archivo": "Archivo Diocesano de Magangué, en FamilySearch",
+   "ref": "Bautismos de Morales",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Felicia Caamaño es la madrina, con Ezequiel Mendoza.",
+   "prueba": "Que Felicia tenía trato con la gente de Morales.",
+   "cuidado": "No nombra a sus padres.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GZ-CHPK"
+   ],
+   "personas": [
+    "p012"
+   ]
+  },
+  {
    "id": "D130",
    "titulo": "Información matrimonial de Trinidad Caamaño y Manuela Ortiz",
    "tipo": "Información matrimonial",
@@ -3167,6 +3346,31 @@
     "p013",
     "p014",
     "p164"
+   ]
+  },
+  {
+   "id": "D177",
+   "titulo": "Bautismo de Ángela Sofía, hija de Felicia Caamaño",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1893-02-08",
+   "escrita": "8-II-1893",
+   "anio": 1893,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Ángela Sofía, nacida el 24-XII-1892, \"hija natural de Felicia Caamaño\". Padrinos: un señor Bustamante y Victoria P. de Esparragoza.",
+   "prueba": "Que una Felicia Caamaño tuvo una hija en El Banco en 1892.",
+   "cuidado": "No nombra abuelos. Que sea Felicia, la hermana de Benjamín, es muy probable, pero la partida no lo dice.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F1CZ"
+   ],
+   "personas": [
+    "p241",
+    "p012"
    ]
   },
   {
@@ -3359,6 +3563,59 @@
    ]
   },
   {
+   "id": "D187",
+   "titulo": "Bautismo en El Banco con Benjamín y Felicia Caamaño como padrinos",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1895-02-02",
+   "escrita": "2-II-1895",
+   "anio": 1895,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco, n.º 245",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Benjamín y Felicia Caamaño son los padrinos.",
+   "prueba": "Que Felicia seguía en El Banco en 1895.",
+   "cuidado": "No los llama hermanos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F9M7-K"
+   ],
+   "personas": [
+    "p013",
+    "p012"
+   ]
+  },
+  {
+   "id": "D184",
+   "titulo": "Matrimonio de Juan Cerpa y Sebastiana Vargas",
+   "tipo": "Matrimonio",
+   "grupo": "boda",
+   "orden": "1896-03-02",
+   "escrita": "2-III-1896",
+   "anio": 1896,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Matrimonios de El Banco, dos imágenes",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Juan Cerpa, hijo legítimo de Blas de J. Cerpa y Cupertina Reales, con Sebastiana Vargas, hija de Manuel Vargas. Testigo: Francisco Esparragoza.",
+   "prueba": "Con quién se casó Juan.",
+   "cuidado": "La madre de Sebastiana no quedó anotada.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F9W1-7",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97P-J"
+   ],
+   "personas": [
+    "p245",
+    "p249",
+    "p244",
+    "p243"
+   ]
+  },
+  {
    "id": "D139",
    "titulo": "Bautismo de Benjamín, hijo de Benjamín A. Caamaño y Dominga Castro",
    "tipo": "Bautismo",
@@ -3435,6 +3692,34 @@
    "personas": [
     "col018",
     "col019"
+   ]
+  },
+  {
+   "id": "D185",
+   "titulo": "Bautismo de Cupertina Cerpa, ahijada de Benjamín y Felicia Caamaño",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1898-03-23",
+   "escrita": "23-III-1898",
+   "anio": 1898,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Cupertina, nacida el 13-XI-1897, hija de Juan Cerpa y Sebastiana Vargas. Padrinos: \"Benjamín A. Caamaño y Felicia E. Caamaño\".",
+   "prueba": "Que Benjamín y Felicia apadrinaron juntos a una nieta de Cupertina Reales.",
+   "cuidado": "Un padrino no prueba parentesco: la partida no dice que Cupertina fuera hermana de ellos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F11Q"
+   ],
+   "personas": [
+    "p250",
+    "p245",
+    "p249",
+    "p013",
+    "p012"
    ]
   },
   {
@@ -3644,6 +3929,32 @@
    ]
   },
   {
+   "id": "D173",
+   "titulo": "Entierro de Agustina Mercedes, hija de Mariano Garizábal y Mercedes Gutiérrez",
+   "tipo": "Entierro",
+   "grupo": "morir",
+   "orden": "1919-12-07",
+   "escrita": "7-XII-1919",
+   "anio": 1919,
+   "lugar": "Santa Ana, Magdalena",
+   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
+   "ref": "Defunciones 1915-1934, rollo 4001321, elemento 17, img. 23 de 83, n.º 40",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Agustina Mercedes Garizábal, de 3 años, hija legítima de Mariano Garizábal y Mercedes Gutiérrez.",
+   "prueba": "Que la familia vivía en Santa Ana en diciembre de 1919.",
+   "cuidado": "No nombra a María Expectación.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HNXZ"
+   ],
+   "personas": [
+    "p235",
+    "p210",
+    "p211"
+   ]
+  },
+  {
    "id": "D148",
    "titulo": "Matrimonio de Manuel J. Caamaño y Andrea Bustamante",
    "tipo": "Matrimonio",
@@ -3667,6 +3978,61 @@
     "p166",
     "p013",
     "p014"
+   ]
+  },
+  {
+   "id": "D174",
+   "titulo": "Entierro de Mariano, hijo de Mariano Garizábal y Mercedes Gutiérrez",
+   "tipo": "Entierro",
+   "grupo": "morir",
+   "orden": "1920-06-25",
+   "escrita": "25-VI-1920",
+   "anio": 1920,
+   "lugar": "Santa Ana, Magdalena",
+   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
+   "ref": "Defunciones 1915-1934, rollo 4001321, elemento 17, img. 26 de 83, n.º 57",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta en los nombres",
+   "texto": "Resumen: Mariano Garizábal, de pocos días de nacido, hijo legítimo de Mariano Garizábal y Mercedes Gutiérrez.",
+   "prueba": "Que la familia seguía en Santa Ana un año antes de que naciera María Expectación.",
+   "cuidado": "No la nombra a ella.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-898Q-HN5X"
+   ],
+   "personas": [
+    "p236",
+    "p210",
+    "p211"
+   ]
+  },
+  {
+   "id": "D175",
+   "titulo": "Matrimonio de Serapio Garizábal y Edelmira Barros",
+   "tipo": "Matrimonio",
+   "grupo": "boda",
+   "orden": "1921-07",
+   "escrita": "julio de 1921",
+   "anio": 1921,
+   "lugar": "Puerto Colombia, Atlántico",
+   "archivo": "Parroquia de Puerto Colombia, en FamilySearch",
+   "ref": "Matrimonios 1904-1946, rollo 7568851, elemento 4, img. 28 de 195, n.º 103",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta en los nombres",
+   "texto": "Resumen: Serapio Garizábal, hijo de Serapio Garizábal y Carmen Guzmán, con Edelmira Barros, hija de Lorenzo Barros y María Josefa Vásquez.",
+   "prueba": "Que Mariano tuvo un hermano, Serapio, y quiénes fueron los padres de Edelmira.",
+   "cuidado": "El día 24 lo da el índice.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-996R-34CS"
+   ],
+   "personas": [
+    "p237",
+    "p238",
+    "p212",
+    "p213",
+    "p239",
+    "p240"
    ]
   },
   {
@@ -3840,6 +4206,32 @@
    "cuidado": "Solo la descripción del catálogo; no se ha visto el documento.",
    "personas": [
     "pa019"
+   ]
+  },
+  {
+   "id": "D176",
+   "titulo": "Defunción de Serapio Garizábal Guzmán",
+   "tipo": "Certificación de defunción",
+   "grupo": "morir",
+   "orden": "1946-12-10",
+   "escrita": "10-XII-1946",
+   "anio": 1946,
+   "lugar": "Cartagena, Bolívar",
+   "archivo": "Notaría Primera de Cartagena, en FamilySearch",
+   "ref": "Defunciones, p. 182, img. 185 de 642",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta en los nombres; media en el lugar de nacimiento",
+   "texto": "Resumen: Serapio Garizábal Guzmán, de 52 años, hijo de Serapio Garizábal y Carmen Guzmán.",
+   "prueba": "Cuándo y dónde murió, y otra vez quiénes fueron sus padres.",
+   "cuidado": "El lugar de nacimiento parece Mompós.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QHV-53L9-MKHY"
+   ],
+   "personas": [
+    "p237",
+    "p212",
+    "p213"
    ]
   },
   {
@@ -4098,6 +4490,32 @@
    ]
   },
   {
+   "id": "D178",
+   "titulo": "Licencia de inhumación de Felicia Caamaño Molano",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1992-08-10",
+   "escrita": "10-VIII-1992",
+   "anio": 1992,
+   "lugar": "Bogotá",
+   "archivo": "Bogotá, en FamilySearch",
+   "ref": "Licencias de inhumación de Bogotá",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Felicia Caamaño, nacida en Acacías, muerta el 9-VIII-1992 a los 57 años, hija de Benjamín Caamaño y María Inés Molano.",
+   "prueba": "Que Benjamín Caamaño Castro tuvo una hija llamada Felicia, y el apellido de María Inés.",
+   "cuidado": "Dice solo Benjamín Caamaño: se une a Caamaño Castro por la esposa, María Inés Molano, y por Acacías, que queda cerca de San Martín, donde se casaron.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34B-8TWS"
+   ],
+   "personas": [
+    "p242",
+    "p015",
+    "p209"
+   ]
+  },
+  {
    "id": "D166",
    "titulo": "Licencia de inhumación de Benjamín Caamaño Laino",
    "tipo": "Licencia de inhumación",
@@ -4246,14 +4664,16 @@
    "id": "P05",
    "pregunta": "¿Quiénes fueron los padres de Faustina Reales?",
    "personas": [
-    "p007"
+    "p007",
+    "p243"
    ],
-   "sabe": "Era natural y vecina de El Banco. Es muy probable que antes de Manuel tuviera a Rudesinda con Pedro Pablo Rangel.",
+   "sabe": "Era natural y vecina de El Banco. Es muy probable que antes de Manuel tuviera a Rudesinda con Pedro Pablo Rangel, y también a Cupertina Reales, que se casó en 1863. Si es así, Faustina nació hacia 1833 o antes.",
    "docs": [
     "D087",
-    "D104"
+    "D104",
+    "D183"
    ],
-   "papel": "Su bautismo o su boda con Pedro Pablo Rangel.",
+   "papel": "Su bautismo, que sería anterior a 1834, o su boda con Pedro Pablo Rangel. También su entierro, después de noviembre de 1877.",
    "donde": "Catedral de El Banco.",
    "estado": "Carta del 26-XII-2026.",
    "falta": "padres",
@@ -4267,13 +4687,14 @@
     "p210",
     "p211"
    ],
-   "sabe": "Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. El expediente matrimonial de los dos, de 1912, no la nombra. Ningún documento leído la une a ellos todavía.",
+   "sabe": "Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. El expediente matrimonial de los dos, de 1912, no la nombra. Ningún documento leído la une a ellos todavía. La familia estaba en Santa Ana en 1919 y en 1920, así que su bautismo, de 1921, se busca primero ahí.",
    "docs": [
     "D144",
-    "D161"
+    "D161",
+    "D174"
    ],
-   "papel": "Su boda en Guamal (1952) y su bautismo.",
-   "donde": "Parroquias de Guamal y de Santa Ana.",
+   "papel": "Su bautismo y su boda en Guamal (1952).",
+   "donde": "Parroquias de Santa Ana y de Guamal.",
    "estado": "Cartas del 26-XII-2026.",
    "falta": "lazo",
    "de": "p210"
@@ -4384,7 +4805,7 @@
     "D172",
     "D168"
    ],
-   "papel": "Su bautismo o su partida de matrimonio, que suele nombrar a los padres de los dos.",
+   "papel": "Su partida de matrimonio, que suele nombrar a los padres de los dos, o su bautismo.",
    "donde": "La parroquia de Une y la familia.",
    "estado": "Sin empezar.",
    "falta": "lazo",
@@ -4402,7 +4823,7 @@
    "docs": [
     "D171"
    ],
-   "papel": "Su bautismo o su partida de matrimonio con Pablo Emilio.",
+   "papel": "Su partida de matrimonio con Pablo Emilio, o su bautismo.",
    "donde": "La parroquia de Une y la familia.",
    "estado": "Preguntado a la familia.",
    "falta": "lazo",
@@ -4427,6 +4848,47 @@
    "estado": "Sin empezar.",
    "falta": "lazo",
    "de": "p226"
+  },
+  {
+   "id": "P17",
+   "pregunta": "¿Qué documento muestra que Ricarcinda y Carlina Romero eran hermanas?",
+   "personas": [
+    "p224",
+    "p232",
+    "p233",
+    "p234"
+   ],
+   "sabe": "Luis Miguel cuenta que eran hermanas, y que por eso sus abuelos eran primos. Los padres de Carlina, Eliécer y Clara Romero, están en un documento leído. Los de Ricarcinda, no.",
+   "docs": [
+    "D171",
+    "D172"
+   ],
+   "papel": "La partida de matrimonio de Pablo Emilio y Gloria Estela: una boda entre primos hermanos por la Iglesia pedía una dispensa, y la partida suele anotarla. También sirve el bautismo de Ricarcinda.",
+   "donde": "La parroquia de Une y la familia.",
+   "estado": "Preguntado a la familia.",
+   "falta": "lazo",
+   "de": "p233"
+  },
+  {
+   "id": "P18",
+   "pregunta": "¿Fue Cupertina Reales hermana de Benjamín y Felicia por parte de mamá?",
+   "personas": [
+    "p243",
+    "p007",
+    "p013",
+    "p012"
+   ],
+   "sabe": "Es muy probable. Una partida de 1872 llama Faustina Reales a la madre de Cupertina, y Benjamín y Felicia apadrinaron juntos a una nieta suya en 1898. Ninguna partida dice que fueran hermanos.",
+   "docs": [
+    "D183",
+    "D185",
+    "D179"
+   ],
+   "papel": "El bautismo de Cupertina, anterior a 1850, o el testamento o el entierro de Faustina.",
+   "donde": "Catedral de El Banco.",
+   "estado": "Sin empezar.",
+   "falta": "lazo",
+   "de": "p007"
   }
  ],
  "respaldo": {
@@ -4862,7 +5324,24 @@
   "p233": "Documento leído en la imagen",
   "p234": "Documento leído en la imagen",
   "p221": "Dato de familia, sin documento",
-  "p222": "Dato de familia, sin documento"
+  "p222": "Dato de familia, sin documento",
+  "p235": "Documento leído en la imagen",
+  "p236": "Documento leído en la imagen",
+  "p237": "Documento leído en la imagen",
+  "p238": "Documento leído en la imagen",
+  "p239": "Documento leído en la imagen",
+  "p240": "Documento leído en la imagen",
+  "p241": "Documento leído en la imagen",
+  "p242": "Documento leído en la imagen",
+  "p243": "Documento leído en la imagen",
+  "p244": "Documento leído en la imagen",
+  "p245": "Documento leído en la imagen",
+  "p246": "Documento leído en la imagen",
+  "p247": "Documento leído en la imagen",
+  "p248": "Documento leído en la imagen",
+  "p249": "Documento leído en la imagen",
+  "p250": "Documento leído en la imagen",
+  "p209": "Documento leído en la imagen"
  },
  "lazos": {
   "f001": "Sin documento",
@@ -5033,7 +5512,13 @@
   "f210": "Documento leído en la imagen",
   "f211": "Documento leído en la imagen",
   "f212": "Documento leído en la imagen",
-  "f213": "Documento leído en la imagen"
+  "f213": "Documento leído en la imagen",
+  "f214": "Documento leído en la imagen",
+  "f215": "Documento leído en la imagen",
+  "f216": "Documento leído en la imagen",
+  "f217": "Documento leído en la imagen",
+  "f218": "Documento leído en la imagen",
+  "f219": "Documento leído en la imagen"
  },
  "lazosHijo": {
   "p010": "Sin documento",
@@ -5061,6 +5546,9 @@
   "p206": "Dicho por la familia",
   "p222": "Dicho por la familia",
   "p221": "Muy probable",
-  "p223": "Deducido"
+  "p223": "Deducido",
+  "p224": "Dicho por la familia",
+  "p241": "Muy probable",
+  "p243": "Muy probable"
  }
 }

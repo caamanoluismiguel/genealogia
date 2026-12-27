@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import familyData from "../../data/caamano-family.json";
 import type { GenealogyData } from "./types";
 import { buildPersonIndex } from "./index-builder";
-import { buildAncestry } from "./ancestry";
+import { buildAncestry, repeatedAncestors, slotBelow } from "./ancestry";
 import { AMONG_OTHERS, CONNECTIONS } from "./connections";
 import { buildFanCatalogue } from "./families";
 import {
@@ -62,11 +62,25 @@ describe("buildAncestry", () => {
 
   it("keeps each slot inside the one it hangs from", () => {
     for (const s of a.slots) {
-      const child = a.slots.find((c) => c.personId === s.childId);
-      if (!child) continue;
+      const child = slotBelow(a, s);
+      if (s.generation === 1) continue;
+      if (!child) throw new Error(`${s.key} hangs from nobody`);
       expect(s.start).toBeGreaterThanOrEqual(child.start - 1e-9);
       expect(s.end).toBeLessThanOrEqual(child.end + 1e-9);
     }
+  });
+
+  it("tells apart the two sides that lead to the same couple", () => {
+    const eliecer = a.slots.filter((s) => s.personId === "p233");
+    expect(eliecer.map((s) => s.childId).sort()).toEqual(["p224", "p232"]);
+    for (const s of eliecer) expect(slotBelow(a, s)?.personId).toBe(s.childId);
+    const holes = a.slots.filter((s) => s.childId === "p233");
+    expect(
+      holes.map((h) => slotBelow(a, slotBelow(a, h)!)?.personId).sort(),
+    ).toEqual(["p224", "p232"]);
+    expect(repeatedAncestors(a)).toEqual([
+      { parents: ["p233", "p234"], children: ["p224", "p232"] },
+    ]);
   });
 
   it("works for every person in the tree", () => {
@@ -126,7 +140,16 @@ describe("evidence", () => {
     const ids = [...index.persons.keys()].filter((id) =>
       undocumented(index.childIn.get(id), id),
     );
-    expect(ids.sort()).toEqual(["p024", "p206", "p221", "p222", "p223"]);
+    expect(ids.sort()).toEqual([
+      "p024",
+      "p206",
+      "p221",
+      "p222",
+      "p223",
+      "p224",
+      "p241",
+      "p243",
+    ]);
     for (const id of ids)
       expect(linkLevel(index.childIn.get(id), id)).toBe("sin");
     for (const id of ["p225", "p227", "p228", "p232"])

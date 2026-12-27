@@ -160,6 +160,62 @@ describe("computeTreeLayout", () => {
     expect(Math.min(...layout.nodes.map((n) => n.y))).toBe(0);
   });
 
+  it("draws a line once when a wife's parents were cousins", () => {
+    const { layout, row, hasLine } = draw([
+      [
+        ["a1", "a2"],
+        ["husband", "b1"],
+      ],
+      [["b1", "b2"], ["c1"]],
+      [["husband", "wife"], ["me"]],
+      [["father", "mother"], ["wife"]],
+      [
+        ["f1", "sister1"],
+        ["father", "uncle"],
+      ],
+      [["m1", "sister2"], ["mother"]],
+      [
+        ["old1", "old2"],
+        ["sister1", "sister2"],
+      ],
+    ]);
+    const ids = layout.nodes.map((n) => n.personId);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const [from, to] of [
+      ["husband", "me"],
+      ["father", "wife"],
+      ["f1", "father"],
+      ["m1", "mother"],
+      ["old1", "sister1"],
+      ["old1", "sister2"],
+    ])
+      expect(hasLine(from, to)).toBe(true);
+    expect(row("sister1")).toBe(row("sister2"));
+    expect(row("old1")).toBe(row("sister1")! - 1);
+  });
+
+  it("keeps a line in place when an uncle married and had no children", () => {
+    const { row, hasLine } = draw([
+      [
+        ["a1", "a2"],
+        ["husband", "b1"],
+      ],
+      [["b1", "b2"], ["c1"]],
+      [["husband", "wife"], ["me"]],
+      [["father", "mother"], ["wife"]],
+      [
+        ["f1", "f2"],
+        ["father", "uncle"],
+      ],
+      [["uncle", "aunt"], []],
+      [["g1", "g2"], ["aunt"]],
+    ]);
+    expect(hasLine("father", "wife")).toBe(true);
+    expect(hasLine("f1", "uncle")).toBe(true);
+    expect(hasLine("g1", "aunt")).toBe(true);
+    expect(row("aunt")).toBe(row("father"));
+  });
+
   it("never draws two people on top of each other", () => {
     const { layout } = draw([
       [

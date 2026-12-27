@@ -27,6 +27,23 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 61,
+    date: "2026-12-26",
+    title: "Dos hermanas de Une, y una hija más de Faustina Reales",
+    type: "descubrimiento",
+    persons: 588,
+    families: 175,
+    source:
+      "Testimonio de Luis Miguel · El Banco, Santa Ana, Puerto Colombia, Cartagena y Bogotá, en FamilySearch",
+    highlights: [
+      "Ricarcinda y Carlina Romero eran hermanas, según la familia. Por eso Pablo Emilio y Gloria Estela, los abuelos maternos de Luis Miguel, eran primos, y Eliécer y Clara Romero salen dos veces en su línea. Falta el documento.",
+      "Es muy probable que Faustina Reales tuviera otra hija, Cupertina, casada en El Banco en 1863 con Blas Cerpa. Sería media hermana de Benjamín y Felicia, que apadrinaron juntos a una nieta suya.",
+      "Es muy probable que Felicia, la hermana de Benjamín, tuviera una hija: Ángela Sofía, nacida en 1892.",
+      "Mariano Garizábal tuvo un hermano, Serapio, y dos hijos más, que murieron niños en Santa Ana en 1919 y 1920.",
+      "Benjamín Caamaño Castro y María Inés Molano tuvieron una hija, Felicia. La esposa «Felicia» que recuerda la familia puede ser una confusión con ella, y su ficha lo dice.",
+    ],
+  },
+  {
     version: 60,
     date: "2026-12-26",
     title: "La rama de la mamá: los Morales, Romero y Riveros de Une",

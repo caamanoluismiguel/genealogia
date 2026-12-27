@@ -158,6 +158,47 @@ export function buildAncestry(
   return { rootId, slots, counts, depth };
 }
 
+/** The place just below this one, on the same side of the fan. */
+export function slotBelow(
+  ancestry: Ancestry,
+  slot: AncestorSlot,
+): AncestorSlot | undefined {
+  const middle = (slot.start + slot.end) / 2;
+  return ancestry.slots.find(
+    (s) =>
+      s.personId === slot.childId &&
+      s.generation === slot.generation - 1 &&
+      s.start <= middle &&
+      middle <= s.end,
+  );
+}
+
+/** Couples or people who come up twice, with the children that lead to them. */
+export function repeatedAncestors(
+  ancestry: Ancestry,
+): { parents: string[]; children: string[] }[] {
+  const ways = new Map<string, Set<string>>();
+  for (const s of ancestry.slots)
+    if (s.personId && !s.possible)
+      ways.set(
+        s.personId,
+        new Set([...(ways.get(s.personId) ?? []), s.childId]),
+      );
+  const couples = new Map<string, { parents: string[]; children: string[] }>();
+  // Whoever is only above someone repeated has one way in, and adds nothing.
+  for (const [id, children] of ways) {
+    if (children.size < 2) continue;
+    const key = [...children].join();
+    const couple = couples.get(key) ?? {
+      parents: [],
+      children: [...children],
+    };
+    couple.parents.push(id);
+    couples.set(key, couple);
+  }
+  return [...couples.values()];
+}
+
 const NAMES = [
   ["", ""],
   ["Padre", "Madre"],
