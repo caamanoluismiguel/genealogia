@@ -786,3 +786,5 @@ _End of Session 2026-12-26 (p)._
 - 556 persons, 162 families, 160 documents. The workbook has none of v54 to v58 yet.
 
 _End of Session 2026-12-26 (q)._
+
+**Tree drawing (same night):** Mariano's family was drawn far from María Expectación once it had other children. `layout.ts` now follows a line through children without a family of their own, and puts the brothers and sisters in the same row. Checked against the previous drawing with the full tree and seven filters: no line lost, only the one from Mariano to María Expectación gained.

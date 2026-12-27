@@ -81,6 +81,42 @@ describe("computeTreeLayout", () => {
     expect(hasLine("m1", "n")).toBe(true);
   });
 
+  it("hangs both grandparent couples of someone who married in, with their other children", () => {
+    const { layout, row, hasLine } = draw([
+      [
+        ["a1", "a2"],
+        ["b1", "b2"],
+      ],
+      [["b1", "x1"], []],
+      [
+        ["b2", "wife"],
+        ["c1", "c2"],
+      ],
+      [["k1", "k2"], ["x1"]],
+      [["g1", "g2"], ["father"]],
+      [["h1", "h2"], ["mother"]],
+      [
+        ["father", "mother"],
+        ["wife", "s1", "s2"],
+      ],
+      [
+        ["r1", "r2"],
+        ["a1", "a3"],
+      ],
+      [["a3", "a4"], ["b3"]],
+    ]);
+    expect(new Set(layout.nodes.map((n) => n.personId)).size).toBe(
+      layout.nodes.length,
+    );
+    expect(layout.nodes).toHaveLength(23);
+    expect(hasLine("father", "wife")).toBe(true);
+    expect(hasLine("father", "s1")).toBe(true);
+    expect(hasLine("g1", "father")).toBe(true);
+    expect(hasLine("h1", "mother")).toBe(true);
+    expect(row("father")).toBe(row("wife")! - 1);
+    expect(row("s1")).toBe(row("wife"));
+  });
+
   it("never draws two people on top of each other", () => {
     const { layout } = draw([
       [

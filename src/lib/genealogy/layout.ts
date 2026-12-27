@@ -110,6 +110,30 @@ export function computeTreeLayout(
     return undefined;
   }
 
+  /**
+   * Everyone in a root couple's descent who married into another tree, from the
+   * top down. Follows the only child with a family of their own; brothers and
+   * sisters without one do not stop the walk.
+   */
+  function marriedInto(rootId: string): string[] {
+    const found: string[] = [];
+    const seen = new Set<string>();
+    let currentId: string | undefined = rootId;
+    while (currentId && !seen.has(currentId)) {
+      seen.add(currentId);
+      const family = index.families.get(getFamilyAsParent(currentId) ?? "");
+      const next: string[] =
+        family?.children.filter(
+          (id) =>
+            index.childIn.get(id) === family.id &&
+            getFamilyAsParent(id) !== undefined,
+        ) ?? [];
+      currentId = next.length === 1 ? next[0] : undefined;
+      if (currentId && partnerWithParents(currentId)) found.push(currentId);
+    }
+    return found;
+  }
+
   /** The free x in a row closest to the wanted one. */
   function findFreeX(wantedX: number, width: number, y: number): number {
     const row = nodes.filter((node) => node.y === y);
@@ -168,6 +192,25 @@ export function computeTreeLayout(
       }
     });
     edges.push({ fromId: parentIds[0], toId: childId, type: "parent-child" });
+
+    // Brothers and sisters go in the child's row, as close as it allows.
+    for (const siblingId of family.children) {
+      if (placed.has(siblingId) || !index.persons.has(siblingId)) continue;
+      const node: LayoutNode = {
+        personId: siblingId,
+        x: findFreeX(child.x, NODE_WIDTH, child.y),
+        y: child.y,
+        generation: child.generation,
+      };
+      nodes.push(node);
+      nodeMap.set(siblingId, node);
+      placed.add(siblingId);
+      edges.push({
+        fromId: parentIds[0],
+        toId: siblingId,
+        type: "parent-child",
+      });
+    }
     parentIds.forEach(placeParentsAbove);
   }
 
@@ -333,15 +376,25 @@ export function computeTreeLayout(
   // tree and the other side's parents go above their child afterwards. If both
   // sides are single lines, the first one keeps the tree.
   const deferred = new Set<string>();
+  const inLaws = new Set<string>();
   const inLawByRoot = new Map<string, string>();
+  const marriages = new Map(rootIds.map((id) => [id, marriedInto(id)]));
+  const onALine = new Set([...marriages.values()].flat());
   for (const rootId of rootIds) {
     const inLawId = findInLaw(rootId);
+    // Whoever married into a branching tree hangs from it, with all their line.
+    const anchorId = marriages
+      .get(rootId)!
+      .filter((id) => !onALine.has(partnerWithParents(id)!))
+      .at(-1);
     if (partnerWithParents(rootId)) deferred.add(rootId);
-    else if (inLawId) inLawByRoot.set(rootId, inLawId);
+    else if (anchorId) {
+      deferred.add(rootId);
+      inLaws.add(anchorId);
+    } else if (inLawId) inLawByRoot.set(rootId, inLawId);
   }
   const singleLines = new Set(inLawByRoot.values());
   const carriers = new Set<string>();
-  const inLaws = new Set<string>();
   for (const [rootId, inLawId] of inLawByRoot) {
     const partnerId = partnerWithParents(inLawId) ?? "";
     if (singleLines.has(partnerId) && !carriers.has(partnerId)) {
