@@ -188,7 +188,11 @@ export function buildFanCatalogue(index: PersonIndex): FanCatalogue {
           ancestry,
           // Someone who comes up on two sides is still one person.
           known: new Set(known.map((s) => s.personId)).size,
-          gaps: ancestry.slots.length - known.length,
+          gaps: new Set(
+            ancestry.slots.flatMap((s) =>
+              s.kind === "gap" ? [`${s.childId}-${s.missing}`] : [],
+            ),
+          ).size,
           generations: Math.max(...known.map((s) => s.generation)),
         };
       })

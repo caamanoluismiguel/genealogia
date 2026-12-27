@@ -73,7 +73,14 @@ export function LinePage() {
     if (el) el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
   }, [rootId]);
   const selected = ancestry.slots.find((s) => s.key === selectedKey) ?? null;
-  const gaps = ancestry.slots.filter((s) => s.kind === "gap");
+  // The hole above someone who comes up twice is still one hole.
+  const gaps = [
+    ...new Set(
+      ancestry.slots
+        .filter((s) => s.kind === "gap")
+        .map((s) => `${s.childId}-${s.missing}`),
+    ),
+  ];
   /** Steps on the way down to the root that no document shows, nearest first. */
   const weakBelow = (slot: AncestorSlot) => {
     const steps: AncestorSlot[] = [];
