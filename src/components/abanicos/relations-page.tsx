@@ -242,10 +242,13 @@ export function RelationsPage() {
   // Undocumented steps between the couple on the diagram and each fan.
   const branch = (f: FanFamily | undefined, anchor: string) =>
     f?.lines.map((l) => {
-      const loose = relate(index, anchor, l.rootId).levels.sin;
+      const { levels, chain } = relate(index, anchor, l.rootId);
+      const loose = levels.sin;
       const proof =
         loose === 0
-          ? "Todo con documento o índice"
+          ? chain.some((s) => s.machine)
+            ? "Todo con documento, índice o transcripción automática"
+            : "Todo con documento o índice"
           : `${loose} ${loose === 1 ? "unión" : "uniones"} sin documento`;
       return (
         // The wrapper keeps the card from taking the height of the whole column.

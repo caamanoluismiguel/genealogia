@@ -4,7 +4,7 @@
  * reported apart; they never become part of a chain.
  */
 import { AMONG_OTHERS, CONNECTIONS, type Connection } from "./connections";
-import { linkLevel, type LinkLevel } from "./evidence";
+import { linkLevel, machineRead, type LinkLevel } from "./evidence";
 import type { PersonIndex } from "./types";
 
 export type StepKind = "hijo" | "padre" | "pareja";
@@ -15,6 +15,8 @@ export interface ChainStep {
   kind?: StepKind;
   familyId?: string;
   level?: LinkLevel;
+  /** The link rests on a machine reading that nobody has confirmed. */
+  machine?: boolean;
 }
 
 /** A connection between two families, with or without a place in the main line. */
@@ -82,7 +84,11 @@ function chainBetween(
     const parents = f.parents.filter((id) => real(index, id));
     const children = f.children.filter((id) => real(index, id));
     const link = { familyId: f.id, level: linkLevel(f.id) };
-    const via = (c: string) => ({ ...link, level: linkLevel(f.id, c) });
+    const via = (c: string) => ({
+      ...link,
+      level: linkLevel(f.id, c),
+      machine: machineRead(f.id, c),
+    });
     for (const p of parents) {
       for (const c of children) {
         add(c, { id: p, kind: "padre", ...via(c) });

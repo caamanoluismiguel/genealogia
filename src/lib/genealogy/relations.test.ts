@@ -64,6 +64,13 @@ describe("relate", () => {
       }
   }, 60_000);
 
+  it("knows when a path rests on a machine reading", () => {
+    const machine = (a: string, b: string) =>
+      relate(index, a, b).chain.some((s) => s.machine);
+    expect(machine("p013", "p038")).toBe(true); // through Emilio, p160
+    expect(machine("p013", "p023")).toBe(false);
+  });
+
   it("draws a trunk the tree agrees with, on read documents", () => {
     for (const [child, parents] of [
       ["p013", ["col003", "p007"]],
