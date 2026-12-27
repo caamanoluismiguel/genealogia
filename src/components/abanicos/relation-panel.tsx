@@ -30,7 +30,7 @@ const LINE = {
 
 const LEVEL_TEXT = {
   leido: "con documento leído",
-  indirecto: "con índice o libro",
+  indirecto: "con índice, transcripción automática o libro",
   sin: "sin documento",
 } as const;
 

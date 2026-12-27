@@ -66,13 +66,22 @@ export const READ_IN_IMAGE = "Leído en la imagen";
 /** Evidence levels, strongest first. `short` is what chips show. */
 export type LinkLevel = "leido" | "indirecto" | "sin";
 
+function linkValue(familyId: string | undefined, childId?: string) {
+  return familyId
+    ? ((childId && CHILD_LINKS[childId]) ?? LINKS[familyId])
+    : undefined;
+}
+
+/** The link rests on a machine reading of the record that nobody has confirmed. */
+export function machineRead(familyId: string | undefined, childId?: string) {
+  return linkValue(familyId, childId) === "Solo transcripción automática";
+}
+
 export function linkLevel(
   familyId: string | undefined,
   childId?: string,
 ): LinkLevel {
-  const v = familyId
-    ? ((childId && CHILD_LINKS[childId]) ?? LINKS[familyId])
-    : undefined;
+  const v = linkValue(familyId, childId);
   if (v === "Documento leído en la imagen") return "leido";
   if (!v || v === "Sin documento") return "sin";
   return "indirecto";
@@ -80,7 +89,7 @@ export function linkLevel(
 
 export const LINK_LABEL: Record<LinkLevel, string> = {
   leido: "Con documento leído",
-  indirecto: "Con índice, catálogo o libro",
+  indirecto: "Con índice, transcripción automática, catálogo o libro",
   sin: "Sin documento",
 };
 

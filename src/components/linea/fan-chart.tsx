@@ -318,7 +318,7 @@ export function MiniFan({
 export function FanLegend({ possible = false }: { possible?: boolean }) {
   const items: [keyof typeof FILL, string][] = [
     ["leido", "Unión con documento leído"],
-    ["indirecto", "Unión con índice, catálogo o libro"],
+    ["indirecto", "Unión con índice, transcripción automática, catálogo o libro"],
     ["sin", "Unión sin documento"],
     ["gap", "Hueco: no sabemos quién fue"],
   ];

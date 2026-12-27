@@ -751,5 +751,6 @@ _End of Session 2026-12-26 (m)._
 - **Name corrected:** the baptism of p161 (El Banco, entry 54, 1-II-1894, born 6-VII-1893) reads Faustina Lucía. The index says Justina; in the image the first letter matches the F of "Fueron" by the same priest (medium to high reading).
 - **Merged, very likely the same woman:** p017, "Faustina", came from family memory with no dates or spouse. A burial licence (Barranquilla, 27-IV-1972) names "Señorita Faustina Caamaño Castro", single, from El Banco, daughter of Benjamín and Dominga. Its age is blurred, seventy-something; the 1893 birth gives 78. Same name, parents and town, and no other Faustina of theirs is known. No record states it, and an earlier Faustina who died young is not ruled out.
 - **Evidence:** D159 (baptism) and D160 (licence) were added to `evidencia.json` by hand. The expert workbook does not have them yet; rerunning the script before it does would drop them.
+- **Label corrected, at Luis's request:** the links of p019, p046, p160 and fs074 to their parents now read "Solo transcripción automática" instead of "Con índice, catálogo o libro". The fan legend names the machine reading too.
 
 _End of Session 2026-12-26 (n)._

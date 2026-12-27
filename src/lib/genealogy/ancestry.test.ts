@@ -11,6 +11,7 @@ import {
   TREE_VERSION,
   docDate,
   linkLevel,
+  machineRead,
   publicDates,
 } from "./evidence";
 
@@ -102,6 +103,13 @@ describe("evidence", () => {
     for (const id of ["p037", "p010", "p011", "p018", "p045", "pa004"])
       expect(level(id)).toBe("sin");
     for (const id of ["p046", "p163"]) expect(level(id)).toBe("indirecto");
+  });
+
+  it("labels as a machine reading only the links that rest on one", () => {
+    const ids = [...index.persons.keys()].filter((id) =>
+      machineRead(index.childIn.get(id), id),
+    );
+    expect(ids.sort()).toEqual(["fs074", "p019", "p046", "p160"]);
   });
 
   it("shows only a year for someone who may be alive", () => {

@@ -37,6 +37,7 @@ const CHANGELOG: ChangeEntry[] = [
       "La hija de Benjamín y Dominga nacida en 1893 se llamaba Faustina Lucía. El índice decía Justina, pero en la partida de bautismo la primera letra es una F.",
       "Estaba dos veces en el árbol. La otra ficha, Faustina, venía de la memoria de la familia. Es muy probable que sean la misma, por el nombre y los padres, y ahora tiene una sola.",
       "Una licencia de inhumación de Barranquilla, del 27 de abril de 1972, nombra a la señorita Faustina Caamaño Castro, de El Banco, hija de los dos.",
+      "Cuatro uniones entre padres e hijos dicen ahora «Solo transcripción automática»: una máquina leyó el papel y nadie lo ha confirmado.",
     ],
     source: "Bautismos de El Banco (1894) · Licencias de inhumación de Barranquilla (1972)",
   },

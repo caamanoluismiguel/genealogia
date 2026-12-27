@@ -9,6 +9,7 @@ import {
   docDate,
   docsFor,
   linkLevel,
+  machineRead,
   questionsFor,
   type LinkLevel,
 } from "@/lib/genealogy/evidence";
@@ -36,6 +37,10 @@ export function PersonEvidence({
   const person = index.persons.get(personId)!;
   if (!backing && docs.length === 0 && questions.length === 0) return null;
   const female = person.gender === "female";
+  const byMachine = machineRead(familyId, personId);
+  const parentLink = byMachine
+    ? "Una máquina leyó el documento que lo une a sus padres y nadie lo ha confirmado."
+    : PARENT_LINK[linkLevel(familyId, personId)];
 
   return (
     <section className="mt-6">
@@ -59,15 +64,15 @@ export function PersonEvidence({
                 ? "Sin padres en el árbol"
                 : {
                     leido: "Con documento leído",
-                    indirecto: "Con índice, catálogo o libro",
+                    indirecto: byMachine
+                      ? "Solo transcripción automática"
+                      : "Con índice, catálogo o libro",
                     sin: "Sin documento",
                   }[linkLevel(familyId, personId)]}
             </dd>
             {familyId && (
               <dd className="mt-0.5 text-sm leading-relaxed text-slate-700">
-                {female
-                  ? PARENT_LINK[linkLevel(familyId, personId)].replace("lo une", "la une")
-                  : PARENT_LINK[linkLevel(familyId, personId)]}
+                {female ? parentLink.replace("lo une", "la une") : parentLink}
               </dd>
             )}
           </div>
