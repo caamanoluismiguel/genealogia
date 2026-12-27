@@ -18,13 +18,18 @@ import {
   publicDates,
   QUESTIONS,
 } from "@/lib/genealogy/evidence";
+import {
+  candidatesFor,
+  CONNECTIONS,
+  type Connection,
+} from "@/lib/genealogy/connections";
 import { DEFAULT_ROOT } from "@/lib/genealogy/root";
 import { searchPersons } from "@/lib/genealogy/search";
 import { buildPersonIndex } from "@/lib/genealogy/index-builder";
 import { loadFamilyData } from "@/lib/data/loader";
 import type { Person } from "@/lib/genealogy/types";
 
-const fullName = (p: Person) => `${p.firstName} ${p.lastName}`;
+const fullName = (p: Person) => `${p.firstName} ${p.lastName}`.trim();
 
 const buttonClass =
   "inline-flex min-h-[44px] items-center rounded-lg border border-slate-300 bg-white px-4 text-base font-semibold text-slate-800 hover:bg-slate-100";
@@ -34,19 +39,36 @@ export function LinePage() {
   const index = useMemo(() => buildPersonIndex(data), [data]);
   const [rootId, setRootId] = useState(DEFAULT_ROOT);
   const [selectedKey, setSelectedKey] = useState<string | null>(null);
+  const [maybe, setMaybe] = useState<Connection | null>(null);
   const [choosing, setChoosing] = useState(false);
   const [query, setQuery] = useState("");
   const panelRef = useRef<HTMLDivElement>(null);
+  const fanRef = useRef<HTMLDivElement>(null);
 
-  // /linea?de=p013 opens that person's ancestry.
+  // /linea?de=p013 opens that person's ancestry; ?si=mesa tries an unproved link on the main line.
   useEffect(() => {
-    const id = new URLSearchParams(window.location.search).get("de");
-    // eslint-disable-next-line react-hooks/set-state-in-effect
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("de");
+    const si = CONNECTIONS.find((c) => c.une && c.id === params.get("si"));
+    /* eslint-disable react-hooks/set-state-in-effect */
     if (id && index.persons.has(id)) setRootId(id);
+    if (si) setMaybe(si);
+    /* eslint-enable react-hooks/set-state-in-effect */
   }, [index]);
 
   const root = index.persons.get(rootId)!;
-  const ancestry = useMemo(() => buildAncestry(rootId, index), [rootId, index]);
+  const ancestry = useMemo(
+    () => buildAncestry(rootId, index, maybe?.une),
+    [rootId, index, maybe],
+  );
+  // Only when the line really passes through the hole being tried.
+  const trying = ancestry.slots.some((s) => s.possible) ? maybe : null;
+
+  // A deep fan is wider than a phone: start in the middle, not at the edge.
+  useEffect(() => {
+    const el = fanRef.current;
+    if (el) el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+  }, [rootId]);
   const selected = ancestry.slots.find((s) => s.key === selectedKey) ?? null;
   const gaps = ancestry.slots.filter((s) => s.kind === "gap");
 
@@ -79,12 +101,26 @@ export function LinePage() {
   function chooseRoot(id: string) {
     setRootId(id);
     setSelectedKey(null);
+    setMaybe(null);
     setChoosing(false);
     setQuery("");
     const url = new URL(window.location.href);
     if (id === DEFAULT_ROOT) url.searchParams.delete("de");
     else url.searchParams.set("de", id);
+    url.searchParams.delete("si");
     window.history.replaceState({}, "", url.toString());
+  }
+
+  function tryLink(c: Connection | null) {
+    setMaybe(c);
+    setSelectedKey(null);
+    const url = new URL(window.location.href);
+    if (c) url.searchParams.set("si", c.id);
+    else url.searchParams.delete("si");
+    window.history.replaceState({}, "", url.toString());
+    requestAnimationFrame(() =>
+      fanRef.current?.scrollIntoView({ block: "nearest" }),
+    );
   }
 
   function select(key: string) {
@@ -167,6 +203,9 @@ export function LinePage() {
             >
               Ver la de otra persona
             </button>
+            <Link href="/abanicos" className={buttonClass}>
+              Todos los abanicos
+            </Link>
             {rootId !== DEFAULT_ROOT && (
               <button
                 type="button"
@@ -180,7 +219,24 @@ export function LinePage() {
         )}
       </div>
 
-      <div className="mt-6">
+      {trying && (
+        <div className="mt-5 rounded-xl border-2 border-dashed border-violet-400 bg-violet-50 px-4 py-3 text-base leading-relaxed text-slate-900">
+          <p>
+            <strong className="font-semibold">Posible, sin probar.</strong> Así
+            quedaría si los padres de {names[trying.une!.childId]} fueran{" "}
+            {trying.titulo}.
+          </p>
+          <button
+            type="button"
+            onClick={() => tryLink(null)}
+            className="min-h-[44px] font-semibold text-violet-900 underline underline-offset-4"
+          >
+            Volver a lo que está probado
+          </button>
+        </div>
+      )}
+
+      <div ref={fanRef} className="mt-6 overflow-x-auto">
         <FanChart
           key={rootId}
           ancestry={ancestry}
@@ -222,12 +278,14 @@ export function LinePage() {
             persons={index.persons}
             names={names}
             onRoot={chooseRoot}
+            maybe={trying}
+            onTry={tryLink}
           />
         )}
       </div>
 
       <div className="mt-6">
-        <FanLegend />
+        <FanLegend possible={trying !== null} />
       </div>
 
       {mine.length > 0 && (
@@ -279,17 +337,62 @@ export function SlotPanel({
   persons,
   names,
   onRoot,
+  maybe = null,
+  onTry,
 }: {
   slot: AncestorSlot;
   persons: Map<string, Person>;
   names: Record<string, string>;
   onRoot: (id: string) => void;
+  /** Unproved link being tried on this line. */
+  maybe?: Connection | null;
+  onTry?: (c: Connection) => void;
 }) {
   const child = persons.get(slot.childId)!;
   const boxClass =
     "rounded-xl border border-slate-300 bg-white px-4 py-4 md:px-5";
 
+  if (slot.possible && maybe) {
+    return (
+      <div className="rounded-xl border-2 border-dashed border-violet-400 bg-white px-4 py-4 md:px-5">
+        <p className="text-sm font-semibold text-violet-900">
+          Posible, sin probar
+        </p>
+        <h2 className="font-serif text-2xl font-semibold leading-snug text-slate-950">
+          {fullName(persons.get(slot.personId!)!)}
+        </h2>
+        <div className="mt-2 space-y-1.5 text-base leading-relaxed text-slate-800">
+          <p>
+            <strong className="font-semibold">A favor:</strong> {maybe.favor}
+          </p>
+          <p>
+            <strong className="font-semibold">En contra:</strong> {maybe.contra}
+          </p>
+          <p>
+            <strong className="font-semibold">Lo probaría:</strong>{" "}
+            {maybe.papel}
+          </p>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Link href={`/person/${slot.personId}`} className={buttonClass}>
+            Abrir la ficha
+          </Link>
+          {maybe.abre && (
+            <button
+              type="button"
+              onClick={() => onRoot(maybe.abre!)}
+              className={buttonClass}
+            >
+              Ver el abanico de su familia
+            </button>
+          )}
+        </div>
+      </div>
+    );
+  }
+
   if (slot.kind === "gap") {
+    const candidates = candidatesFor(slot.childId);
     const q = QUESTIONS.find(
       (x) => x.falta === "padres" && x.de === slot.childId,
     );
@@ -328,6 +431,32 @@ export function SlotPanel({
             Ningún documento leído lo dice. Lo primero que se busca es su
             bautismo o su matrimonio.
           </p>
+        )}
+        {slot.missing === "padres" && onTry && candidates.length > 0 && (
+          <div className="mt-4 border-t border-slate-200 pt-3">
+            <p className="text-base font-semibold text-slate-950">
+              Prueba cómo quedaría con una de las parejas posibles
+            </p>
+            <div className="mt-2 flex flex-col items-start gap-2">
+              {candidates.slice(0, 3).map((c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  onClick={() => onTry(c)}
+                  className="min-h-[44px] rounded-lg border-2 border-dashed border-violet-400 bg-white px-4 py-2 text-left text-base font-semibold text-violet-900 hover:bg-violet-50"
+                >
+                  {c.titulo}
+                </button>
+              ))}
+            </div>
+            <Link
+              href="/abanicos#conexiones"
+              className="mt-1 inline-flex min-h-[44px] items-center text-base font-semibold text-teal-800 underline underline-offset-4"
+            >
+              Ver las {candidates.length} parejas, con lo que hay a favor y en
+              contra
+            </Link>
+          </div>
         )}
       </div>
     );

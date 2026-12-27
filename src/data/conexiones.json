@@ -1,0 +1,342 @@
+{
+  "fuente": "Hoja «Hipótesis y conflictos» del libro para expertos, versión 52, y las notas de las fichas. Nada de esto está enlazado en el árbol.",
+  "conLaLinea": [
+    {
+      "clase": "padres",
+      "titulo": "Podrían ser los padres de Manuel E.",
+      "lista": [
+        {
+          "id": "encarnacion",
+          "hip": "H01",
+          "fuerza": "indicio",
+          "titulo": "José Encarnación Caamaño y María Pantaleona Rodríguez",
+          "personas": ["col006", "col007", "fs022"],
+          "favor": "Son de Rioviejo por su hijo Trinidad y la edad es posible. Una media hermana de Benjamín se casó con un nieto suyo, y el obispo pidió una información jurídica antes de esa boda. No se sabe por qué.",
+          "contra": "Ningún documento nombra a Manuel como hijo suyo.",
+          "papel": "El expediente de 1873 de la boda de Miguel Caamaño Soto y Rudesinda Rangel, si dice qué eran entre sí las dos familias.",
+          "abre": "fs022",
+          "une": {
+            "childId": "col003",
+            "parents": ["col006", "col007"]
+          }
+        },
+        {
+          "id": "mesa",
+          "hip": "H02",
+          "fuerza": "coincide",
+          "titulo": "Manuel Antonio Caamaño y Raimunda Mesa",
+          "personas": ["col011", "col012", "col013"],
+          "favor": "Eran naturales y vecinos de Rioviejo. Coincide el nombre Manuel.",
+          "contra": "Solo se les conoce una hija, Gregoria. El nombre no prueba nada. Raimunda tenía unos 80 años en 1871.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col082",
+          "une": {
+            "childId": "col003",
+            "parents": ["col011", "col012"]
+          }
+        },
+        {
+          "id": "rosario-soto",
+          "hip": "H03",
+          "fuerza": "coincide",
+          "titulo": "Felipe Camaño y María del Rosario Soto",
+          "personas": ["col106", "col107", "col109"],
+          "favor": "Son de Rioviejo y su hija Asunción ya era abuela en 1875.",
+          "contra": "Ningún documento nombra a Manuel como hijo suyo.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col113",
+          "une": {
+            "childId": "col003",
+            "parents": ["col106", "col107"]
+          }
+        },
+        {
+          "id": "florez",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Estevan Camaño y Bernabela Flórez",
+          "personas": ["col083", "col084"],
+          "favor": "Una nieta suya fue bautizada en Rioviejo en 1873.",
+          "contra": "Ninguna partida lo une a Manuel E.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col127",
+          "une": {
+            "childId": "col003",
+            "parents": ["col083", "col084"]
+          }
+        },
+        {
+          "id": "canas",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Isidro Caamaño y Calista Cañas",
+          "personas": ["col093", "col094"],
+          "favor": "Eran de la generación de los abuelos y ya habían muerto en 1875. Su hija era natural de Rioviejo.",
+          "contra": "Ninguna partida lo une a Manuel E.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col097",
+          "une": {
+            "childId": "col003",
+            "parents": ["col093", "col094"]
+          }
+        },
+        {
+          "id": "tafur",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "José de los Santos Caamaño y Vicenta Tafur",
+          "personas": ["col101", "col102"],
+          "favor": "Su hija era natural de Rioviejo y él ya había muerto en 1874.",
+          "contra": "Ninguna partida lo une a Manuel E.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col105",
+          "une": {
+            "childId": "col003",
+            "parents": ["col101", "col102"]
+          }
+        },
+        {
+          "id": "agueda",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Pedro José Camaño y Águeda López",
+          "personas": ["col114", "col115"],
+          "favor": "Un nieto suyo fue bautizado en Rioviejo en 1872, y su hija Feliciana era natural de allí.",
+          "contra": "Ninguna partida lo une a Manuel E.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col118",
+          "une": {
+            "childId": "col003",
+            "parents": ["col114", "col115"]
+          }
+        },
+        {
+          "id": "lozano",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Toribio Camaño y Luisa del Pilar Lozano",
+          "personas": ["col015", "col016"],
+          "favor": "A él lo enterraron en Rioviejo en 1871. Habría nacido hacia 1801 o hacia 1811.",
+          "contra": "Ninguna partida lo une a Manuel E. No se les conocen hijos.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "une": {
+            "childId": "col003",
+            "parents": ["col015", "col016"]
+          }
+        },
+        {
+          "id": "cana",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Nicolás Caamaño y Agustina Caña",
+          "personas": ["col034", "col035"],
+          "favor": "Su hija se casó en Rioviejo en 1889.",
+          "contra": "Ninguna partida lo une a Manuel E. Su hija nació hacia 1855, así que él puede ser de la edad de Manuel y no de la de su padre.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col036",
+          "une": {
+            "childId": "col003",
+            "parents": ["col034", "col035"]
+          }
+        },
+        {
+          "id": "arenal-facundo",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Facundo Caamaño y María Manuela García, de Arenal",
+          "personas": ["col020", "col021"],
+          "favor": "Arenal dependía de la parroquia de Morales, igual que Rioviejo.",
+          "contra": "Ninguna partida lo une a Manuel E. Su hijo nació hacia 1847: puede ser de la edad de Manuel y no de la de su padre.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col022",
+          "une": {
+            "childId": "col003",
+            "parents": ["col020", "col021"]
+          }
+        },
+        {
+          "id": "arenal-pedro",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Pedro Francisco Caamaño y Águeda López, de Arenal",
+          "personas": ["col024", "col025"],
+          "favor": "Arenal dependía de la parroquia de Morales, igual que Rioviejo.",
+          "contra": "Ninguna partida lo une a Manuel E. Su hija se casó en 1893: puede ser de la edad de Manuel o menor.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col026",
+          "une": {
+            "childId": "col003",
+            "parents": ["col024", "col025"]
+          }
+        },
+        {
+          "id": "regidor",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Policarpo Caamaño y Tomasa Mejía, de Regidor",
+          "personas": ["col028", "col029"],
+          "favor": "Las bodas de sus hijos en Regidor están en los libros de Morales.",
+          "contra": "Ninguna partida lo une a Manuel E. Sus hijos se casaron en 1888 y 1893: puede ser de la edad de Manuel o menor.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col030",
+          "une": {
+            "childId": "col003",
+            "parents": ["col028", "col029"]
+          }
+        },
+        {
+          "id": "norosi",
+          "hip": "H04",
+          "fuerza": "apellido",
+          "titulo": "Pedro Francisco Camaño y Donata Graterón, de Norosí",
+          "personas": ["col041", "col042"],
+          "favor": "Una nieta suya fue bautizada en Norosí en 1870, en los libros de Morales.",
+          "contra": "Ninguna partida lo une a Manuel E.",
+          "papel": "El bautismo de Manuel E., anterior a 1868, o un testamento suyo de 1869.",
+          "abre": "col045",
+          "une": {
+            "childId": "col003",
+            "parents": ["col041", "col042"]
+          }
+        }
+      ]
+    },
+    {
+      "clase": "mismo",
+      "titulo": "Podrían ser el mismo Manuel, con otra familia",
+      "lista": [
+        {
+          "id": "estevan",
+          "hip": "H05",
+          "fuerza": "coincide",
+          "titulo": "Manuel Estevan Caamaño y Antonia Aquilina",
+          "personas": ["col069", "col070", "col071"],
+          "favor": "Coinciden el nombre, la inicial y el pueblo. En 1876 lo llaman difunto.",
+          "contra": "El bautismo de 1873 no dice que hubiera muerto, y Manuel E. murió en 1869. Ninguna partida nombra El Banco, a Faustina ni a Benjamín.",
+          "papel": "La boda o el entierro de su hijo Ramón Aquilino, si dicen dónde o cuándo murió el padre.",
+          "abre": "col073"
+        },
+        {
+          "id": "campo",
+          "hip": "H06",
+          "fuerza": "coincide",
+          "titulo": "Manuel E. Camaño e Inés Faustina Campo",
+          "personas": ["col075", "col076", "col077"],
+          "favor": "Coinciden el nombre y la inicial.",
+          "contra": "La partida de 1873 no lo llama difunto ni dice de dónde era.",
+          "papel": "La boda o el entierro de su hija María Andrea Avelina, si dicen dónde o cuándo murió el padre.",
+          "abre": "col079"
+        },
+        {
+          "id": "vergara",
+          "hip": "H07",
+          "fuerza": "coincide",
+          "titulo": "Manuel Camaño y Martina Vergara, de El Banco",
+          "personas": ["col051", "col052"],
+          "favor": "Coinciden el nombre y el pueblo. Se casaron en enero de 1850.",
+          "contra": "En 1869 la partida casa a Manuel E. con Faustina sin llamarlo viudo. La de 1850 no dice de dónde era.",
+          "papel": "El entierro de Martina Vergara, o una partida que diga de dónde era este Manuel."
+        },
+        {
+          "id": "sierra",
+          "hip": "H07",
+          "fuerza": "coincide",
+          "titulo": "Manuel Camaño y Pabla Sierra [?], de El Banco",
+          "personas": ["col053", "col054"],
+          "favor": "Coinciden el nombre y el pueblo. Enterraron a una hija en mayo de 1850.",
+          "contra": "En 1869 la partida casa a Manuel E. con Faustina sin llamarlo viudo. La de 1850 no dice de dónde era.",
+          "papel": "Su boda, o una partida que diga de dónde era este Manuel.",
+          "abre": "col055"
+        }
+      ]
+    },
+    {
+      "clase": "otros",
+      "titulo": "Podrían ser parientes por otro lado",
+      "lista": [
+        {
+          "id": "nicolasa",
+          "hip": "H08",
+          "fuerza": "coincide",
+          "titulo": "Nicolasa Camaño y Juan Salas, de El Banco",
+          "personas": ["col046", "col047"],
+          "favor": "Podría ser hermana de Manuel E. Los dos eran naturales de Rioviejo y vivían en El Banco en los mismos años.",
+          "contra": "Ninguna partida nombra a los padres de ella.",
+          "papel": "Un documento que nombre a los padres de Nicolasa, como su bautismo.",
+          "abre": "col048"
+        },
+        {
+          "id": "benavides",
+          "fuerza": "coincide",
+          "titulo": "José Tomás Caamaño y Virginia Benavides",
+          "personas": ["fs017", "fs018"],
+          "favor": "Podría ser nieto de Trinidad. Nació en Morales en 1890 y se llama como el hijo de Trinidad que se casó moribundo en 1891.",
+          "contra": "Ningún documento nombra a sus padres. El índice lo mezcló con el otro José Tomás.",
+          "papel": "Su bautismo, hacia 1890, en Morales o Rioviejo.",
+          "abre": "fs019"
+        },
+        {
+          "id": "galicia",
+          "hip": "H09",
+          "fuerza": "tradicion",
+          "titulo": "Los Caamaño de la parroquia de Santa María de Caamaño, en Galicia",
+          "personas": ["pa003", "pa005"],
+          "favor": "Es la tradición oral de la familia. En esa parroquia había personas de apellido Caamaño hacia 1760 y en 1803.",
+          "contra": "Ningún documento une a un Caamaño de esta línea con Galicia. Hay Caamaños en Colombia desde el siglo XVII.",
+          "papel": "Un documento que diga de dónde venía un Caamaño de Rioviejo del siglo XVIII o de principios del XIX.",
+          "abre": "pa005"
+        }
+      ]
+    }
+  ],
+  "entreOtras": [
+    {
+      "id": "dos-aguedas",
+      "titulo": "Pedro Francisco, de Arenal, y Pedro José, de Rioviejo",
+      "personas": ["col024", "col114"],
+      "favor": "Los dos con una Águeda López y en la zona de Morales.",
+      "contra": "El segundo nombre no es el mismo.",
+      "papel": "Otra partida de los hijos."
+    },
+    {
+      "id": "dos-pedros",
+      "titulo": "Pedro Francisco, de Arenal, y Pedro Francisco, de Norosí",
+      "personas": ["col024", "col041"],
+      "favor": "El mismo nombre y la misma zona.",
+      "contra": "Parejas distintas, Águeda López y Donata Graterón, y pueblos distintos.",
+      "papel": "Una boda o un entierro que diga si enviudó."
+    },
+    {
+      "id": "dos-manueles",
+      "titulo": "Manuel Estevan Caamaño y Manuel E. Camaño",
+      "personas": ["col069", "col075"],
+      "favor": "La misma inicial, la misma zona y nietos bautizados en 1873.",
+      "contra": "Parejas distintas: Antonia Aquilina e Inés Faustina Campo.",
+      "papel": "La boda o el entierro de alguno de los hijos."
+    },
+    {
+      "id": "dos-melchores",
+      "titulo": "Melchor Camaño, de Norosí, y Melchor Camaño, de El Banco",
+      "personas": ["col043", "col089"],
+      "favor": "El mismo nombre.",
+      "contra": "Parejas distintas: Jacinta Olave en 1870 y Benedicta Rolles en 1848.",
+      "papel": "Una boda o un entierro que diga si enviudó."
+    },
+    {
+      "id": "dos-eusebias",
+      "titulo": "Eduvigis y Silvana Caamaño, de El Banco",
+      "personas": ["p183", "p184"],
+      "favor": "Las dos son hijas de un Tomás Caamaño y una Eusebia.",
+      "contra": "Una Eusebia es Romero y la otra Contreras. Solo se ha visto el índice.",
+      "papel": "Las imágenes de los bautismos de sus hijos."
+    },
+    {
+      "id": "tres-garcias",
+      "titulo": "Los tres García de Caamaño del siglo XV",
+      "personas": ["h024", "h033", "h035"],
+      "favor": "El mismo nombre y casi las mismas fechas.",
+      "contra": "Esposas distintas: Inés de Mendoza, Marina Pérez y Juana Villamarín.",
+      "papel": "Los testamentos, en el Archivo de Pontevedra."
+    }
+  ]
+}

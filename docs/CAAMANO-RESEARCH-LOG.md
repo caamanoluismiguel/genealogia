@@ -705,3 +705,15 @@ _End of Session 2026-12-26 (i)._
 - **Evidence:** `src/data/evidencia.json` was rebuilt with the script from the v51 expert workbook. Nothing it holds changed between v51 and v52.
 
 _End of Session 2026-12-26 (j)._
+
+---
+
+## Section: Session 2026-12-26 (k): fans of every family, and one living person (v53)
+
+**Applied as v53:** no persons, families or links added or removed (548 and 159).
+
+- **New page:** `/abanicos`, plus `/linea?si=ID` to try an unproved couple. See docs/ABANICOS-FAMILIAS-2026-12.md. The possible connections live in `src/data/conexiones.json`, never in the tree.
+- **Privacy:** fs021 (1954) may be alive. Only the name and the year stay; the parent link (fsf06) is kept. The record's reference and dates were also taken out of fs017, fs018, fs019, fs020 and docs/BRIDGING-ANALYSIS.md. Do not write them back.
+- **Fixed on the way:** the note of fs019 called fs020 his son; the son is fs021.
+
+_End of Session 2026-12-26 (k)._

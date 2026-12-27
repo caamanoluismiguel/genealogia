@@ -5119,7 +5119,7 @@
       "gender": "male",
       "birthDate": "1890",
       "birthPlace": "Morales, Bolívar, Colombia",
-      "notes": "FUENTE: FamilySearch 3QSQ-G9FL-C8C5 img 285/354 — partida N°955 Margarita 06-ene-1955 listado como abuelo paterno de Glicerio Caamaño Fambrant Jr. (fs021) + ark 1:1:XS6D-JNV2 matrimonio Ruth Caamaño 09-may-1954 listado como padre. Cónyuge: Virginia Benavides (fs018). Hijos confirmados: Glicerio Sr. (fs019) y Ruth (fs024). PADRES DESCONOCIDOS: el índice FS ark XS68-BK5D originalmente lo asoció a Trinidad Caamaño + Damiana Soto, pero esa asociación pertenece al otro José Tomás Caamaño (fs026, el viudo que se casó in articulo mortis en 1891). Probable relación: fs017 sería sobrino o hijo póstumo del viudo (fs026), o hijo de un hermano no documentado. v43: el nombre José Tomás no prueba parentesco con p001 ni con Trinidad Caamaño (fs022).",
+      "notes": "FUENTE: partida parroquial de un nieto, en FamilySearch (la referencia no se publica porque él puede estar vivo), que lo nombra como abuelo paterno, + ark 1:1:XS6D-JNV2 matrimonio Ruth Caamaño 09-may-1954 listado como padre. Cónyuge: Virginia Benavides (fs018). Hijos confirmados: Glicerio Sr. (fs019) y Ruth (fs024). PADRES DESCONOCIDOS: el índice FS ark XS68-BK5D originalmente lo asoció a Trinidad Caamaño + Damiana Soto, pero esa asociación pertenece al otro José Tomás Caamaño (fs026, el viudo que se casó in articulo mortis en 1891). Probable relación: fs017 sería sobrino o hijo póstumo del viudo (fs026), o hijo de un hermano no documentado. v43: el nombre José Tomás no prueba parentesco con p001 ni con Trinidad Caamaño (fs022).",
       "events": [],
       "migrations": [],
       "source": "familysearch",
@@ -5133,7 +5133,7 @@
       "gender": "female",
       "birthDate": "~1890",
       "birthPlace": "Bolívar, Colombia",
-      "notes": "FUENTE: FamilySearch 3QSQ-G9FL-C8C5 img 285/354. Esposa de José Tomás Caamaño II (fs017). Abuela paterna de Glicerio Caamaño Fambrant Jr. según partida bautismo N°955 Margarita, Bolívar, 06-ene-1955.",
+      "notes": "FUENTE: partida parroquial de un nieto, en FamilySearch (la referencia no se publica porque él puede estar vivo). Esposa de José Tomás Caamaño II (fs017) y abuela paterna según esa partida.",
       "events": [],
       "migrations": [],
       "source": "familysearch",
@@ -5147,7 +5147,7 @@
       "gender": "male",
       "birthDate": "~1920",
       "birthPlace": "Margarita, Bolívar, Colombia",
-      "notes": "FUENTE: FamilySearch 3QSQ-G9FL-C8C5 img 285/354 — partida N°955. Hijo de José Tomás Caamaño (fs017) + Virginia Benavides (fs018). Padre de Glicerio Caamaño Fambrant Jr. (fs020) con Matilde Fambrant en unión natural (no casados). Generación calculada ~1915-1925. v42: fusionado con el duplicado p168 ('Glicerio Caamaño Benavidez', casado con Matilde Fambrano).",
+      "notes": "FUENTE: partida parroquial de su hijo, en FamilySearch (la referencia no se publica porque él puede estar vivo). Hijo de José Tomás Caamaño (fs017) + Virginia Benavides (fs018). Padre de Glicerio Caamaño Fambrant (fs021) con Matilde Fambrant (fs020). Generación calculada ~1915-1925. v42: fusionado con el duplicado p168 ('Glicerio Caamaño Benavidez', casado con Matilde Fambrano).",
       "events": [],
       "migrations": [],
       "source": "familysearch",
@@ -5161,7 +5161,7 @@
       "gender": "female",
       "birthDate": "~1925",
       "birthPlace": "Margarita, Bolívar, Colombia",
-      "notes": "FUENTE: FamilySearch 3QSQ-G9FL-C8C5 img 285/354. Madre de Glicerio Caamaño Fambrant Jr. con Glicerio Caamaño Benavides (fs019) en unión natural. Padres: Emiliano Fambrant y Paulina Fambrant.",
+      "notes": "FUENTE: partida parroquial de su hijo, en FamilySearch (la referencia no se publica porque él puede estar vivo). Madre de Glicerio Caamaño Fambrant (fs021) con Glicerio Caamaño Benavides (fs019). Padres: Emiliano Fambrant y Paulina Fambrant.",
       "events": [],
       "migrations": [],
       "source": "familysearch",
@@ -5173,16 +5173,9 @@
       "firstName": "Glicerio",
       "lastName": "Caamaño Fambrant",
       "gender": "male",
-      "birthDate": "1954-05-06",
-      "birthPlace": "Margarita, Bolívar, Colombia",
-      "notes": "FUENTE: FamilySearch 3QSQ-G9FL-C8C5 img 285/354 — partida bautismo N°955 folio 326. Nacido 06-mayo-1954, bautizado 06-enero-1955 en Parroquia San Francisco Javier de Margarita por el Cura Administrador Antonio Rivera. Hijo natural de Glicerio Caamaño Benavides (fs019) + Matilde Fambrant (fs020). Abuelos paternos: José Tomás Caamaño y Virginia Benavides; maternos: Emiliano Fambrant y Paulina Fambrant. Padrinos: Ramón Blanco Avendaño y Vicenta Villanueva.",
-      "events": [
-        {
-          "type": "baptism",
-          "date": "1955-01-06",
-          "place": "San Francisco Javier de Margarita, Bolívar, Colombia"
-        }
-      ],
+      "birthDate": "1954",
+      "notes": "Puede estar vivo: aquí solo van su nombre y el año. La fuente es una partida parroquial en FamilySearch; la referencia no se publica por lo mismo.",
+      "events": [],
       "migrations": [],
       "source": "familysearch",
       "certainty": "proven",
@@ -9133,8 +9126,7 @@
     {
       "id": "fsf06",
       "parents": ["fs019", "fs020"],
-      "children": ["fs021"],
-      "marriagePlace": "Margarita, Bolívar, Colombia (unión natural)"
+      "children": ["fs021"]
     },
     {
       "id": "fsf07",
@@ -9577,7 +9569,7 @@
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 52,
+    "version": 53,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
@@ -9585,7 +9577,7 @@
         "circumstantial": 302,
         "hypothetical": 62
       },
-      "version": 52
+      "version": 53
     }
   }
 }

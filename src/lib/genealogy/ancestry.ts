@@ -18,6 +18,8 @@ export interface AncestorSlot {
   familyId?: string;
   /** Gaps only: both parents missing, or just one. */
   missing?: "padres" | "padre" | "madre";
+  /** Hangs from a link nobody has proved: drawn apart, never as known. */
+  possible?: boolean;
   /** Angular span, 0 (left) to 1 (right). */
   start: number;
   end: number;
@@ -36,6 +38,12 @@ export interface Ancestry {
   depth: number;
 }
 
+/** An unproved link to try on a line. It never touches the family data. */
+export interface PossibleLink {
+  childId: string;
+  parents: string[];
+}
+
 interface Node {
   slot: Omit<AncestorSlot, "start" | "end">;
   parents: Node[];
@@ -45,22 +53,29 @@ interface Node {
 export function buildAncestry(
   rootId: string,
   index: PersonIndex,
-  maxGenerations = 5,
+  maybe?: PossibleLink,
 ): Ancestry {
-  const parentsOf = (
-    childId: string,
-    generation: number,
-    path: Set<string>,
-  ): Node[] => {
-    if (generation > maxGenerations) return [];
-    const familyId = index.childIn.get(childId);
-    const family = familyId ? index.families.get(familyId) : undefined;
-    const ids = (family?.parents ?? []).filter(
+  const usable = (ids: string[], path: Set<string>) =>
+    ids.filter(
       (id) =>
         index.persons.has(id) &&
         index.persons.get(id)!.source !== "gap" &&
         !path.has(id),
     );
+
+  const parentsOf = (
+    childId: string,
+    generation: number,
+    path: Set<string>,
+    possible = false,
+  ): Node[] => {
+    const familyId = index.childIn.get(childId);
+    const family = familyId ? index.families.get(familyId) : undefined;
+    let ids = usable(family?.parents ?? [], path);
+    if (ids.length === 0 && maybe?.childId === childId) {
+      ids = usable(maybe.parents, path);
+      possible = ids.length > 0;
+    }
     const gap = (missing: AncestorSlot["missing"]): Node => ({
       slot: {
         kind: "gap",
@@ -73,7 +88,8 @@ export function buildAncestry(
       parents: [],
       weight: 1,
     });
-    if (ids.length === 0) return [gap("padres")];
+    // Above an unproved link, one more hole would say nothing.
+    if (ids.length === 0) return possible ? [] : [gap("padres")];
 
     const isMother = (id: string) =>
       index.persons.get(id)!.gender === "female" ? 1 : 0;
@@ -81,7 +97,12 @@ export function buildAncestry(
       .sort((a, b) => isMother(a) - isMother(b))
       .slice(0, 2)
       .map((id): Node => {
-        const parents = parentsOf(id, generation + 1, new Set([...path, id]));
+        const parents = parentsOf(
+          id,
+          generation + 1,
+          new Set([...path, id]),
+          possible,
+        );
         const sum = parents.reduce((n, p) => n + p.weight, 0);
         return {
           slot: {
@@ -91,6 +112,7 @@ export function buildAncestry(
             personId: id,
             childId,
             familyId,
+            ...(possible && { possible }),
           },
           parents,
           // A floor keeps a branch nobody has researched wide enough to read and tap.
@@ -98,6 +120,7 @@ export function buildAncestry(
         };
       });
     if (nodes.length === 1) {
+      if (possible) return nodes;
       return isMother(ids[0])
         ? [gap("padre"), nodes[0]]
         : [nodes[0], gap("madre")];
@@ -106,32 +129,33 @@ export function buildAncestry(
   };
 
   const slots: AncestorSlot[] = [];
+  const used = new Map<string, number>();
   const place = (nodes: Node[], start: number, end: number) => {
     const total = nodes.reduce((n, x) => n + x.weight, 0);
     let at = start;
     for (const node of nodes) {
       const next = at + ((end - start) * node.weight) / total;
-      slots.push({ ...node.slot, start: at, end: next });
+      // The same ancestor can come through two sides: each place needs its own key.
+      const n = (used.get(node.slot.key) ?? 0) + 1;
+      used.set(node.slot.key, n);
+      const key = n === 1 ? node.slot.key : `${node.slot.key}-${n}`;
+      slots.push({ ...node.slot, key, start: at, end: next });
       place(node.parents, at, next);
       at = next;
     }
   };
   place(parentsOf(rootId, 1, new Set([rootId])), 0, 1);
 
+  const depth = slots.reduce((n, s) => Math.max(n, s.generation), 1);
   const counts: GenerationCount[] = [];
-  for (let g = 1; g <= maxGenerations; g++) {
+  for (let g = 1; g <= depth; g++) {
     const known = slots.filter(
-      (s) => s.kind === "person" && s.generation === g,
+      (s) => s.kind === "person" && s.generation === g && !s.possible,
     ).length;
     if (g > 1 && known === 0) break;
     counts.push({ generation: g, known, total: 2 ** g });
   }
-  return {
-    rootId,
-    slots,
-    counts,
-    depth: slots.reduce((n, s) => Math.max(n, s.generation), 1),
-  };
+  return { rootId, slots, counts, depth };
 }
 
 const NAMES = [
@@ -144,9 +168,15 @@ const NAMES = [
 ];
 
 export function ancestorLabel(generation: number, female: boolean): string {
-  return NAMES[generation]?.[female ? 1 : 0] ?? `Generación ${generation}`;
+  return (
+    NAMES[generation]?.[female ? 1 : 0] ??
+    `${female ? "Antepasada" : "Antepasado"}, ${generation}.ª generación`
+  );
 }
 
 export function generationLabel(generation: number): string {
-  return generation === 1 ? "Padres" : `${ancestorLabel(generation, false)}s`;
+  if (generation === 1) return "Padres";
+  return generation < NAMES.length
+    ? `${NAMES[generation][0]}s`
+    : `${generation}.ª generación`;
 }

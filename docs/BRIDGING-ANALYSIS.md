@@ -96,11 +96,11 @@ Confidence scale: **strong** (evidence already sufficient to merge), **moderate-
 
 **Action:** Do not collapse `fs017` onto an existing person. Instead introduce a placeholder intermediate sibling ("NN Caamaño Reales") as a new child of (`p006`, `p007`), and make `fs017` their son. This preserves the Morales/Margarita/Barranca branch as a distinct cousin line of `p013` Benjamín.
 
-**Evidence:** Geographic cluster (Morales, Margarita, Barranca — all Bolívar, ~40 km south of El Banco, Magdalena) sits inside the main branch's footprint. FamilySearch ark 3:1:3QSQ-G9GZ-C9Y5 (partida N°955, image 285/354) + ark 1:1:XS6D-JNV2 (Ruth Caamaño Benavides marriage 09-may-1954) already name José Tomás Caamaño as paternal grandfather of `fs021`. Generation math (b.1890 for `fs017` vs ~1870 for `p013`) places `fs017` as a cousin, not a son, of `p013`.
+**Evidence:** Geographic cluster (Morales, Margarita, Barranca — all Bolívar, ~40 km south of El Banco, Magdalena) sits inside the main branch's footprint. A parish record of a grandson who may be alive (reference withheld) + ark 1:1:XS6D-JNV2 (Ruth Caamaño Benavides marriage 09-may-1954) already name José Tomás Caamaño as paternal grandfather of `fs021`. Generation math (b.1890 for `fs017` vs ~1870 for `p013`) places `fs017` as a cousin, not a son, of `p013`.
 
 **Net effect:** +7 persons into main (plus 1 placeholder).
 
-**Confirmation needed:** The Magangué partida N°955 and matrimonio N°128 should explicitly name the paternal grandparents of `fs017`. Without that, this is moderate, not strong.
+**Confirmation needed:** The Magangué parish record and matrimonio N°128 should explicitly name the paternal grandparents of `fs017`. Without that, this is moderate, not strong.
 
 ---
 

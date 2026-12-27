@@ -3,6 +3,8 @@ import familyData from "../../data/caamano-family.json";
 import type { GenealogyData } from "./types";
 import { buildPersonIndex } from "./index-builder";
 import { buildAncestry } from "./ancestry";
+import { AMONG_OTHERS, CONNECTIONS } from "./connections";
+import { buildFanCatalogue } from "./families";
 import {
   DOCS,
   QUESTIONS,
@@ -102,5 +104,80 @@ describe("evidence", () => {
     expect(docDate(d!)).toMatch(/hacia/);
     expect(docDate(DOCS.find((x) => x.id === "D088")!)).toBe("8 oct 1869 [?]");
     expect(docDate(DOCS.find((x) => x.id === "D127")!)).toBe("4 oct 1889");
+  });
+});
+
+describe("a possible link", () => {
+  const maybe = { childId: "ff", parents: ["x", "y"] };
+  const withPair = buildPersonIndex({
+    persons: [
+      ...small.persons.values(),
+      person("x", "male"),
+      person("y", "female"),
+    ],
+    families: [...small.families.values()],
+    meta: { lastUpdated: "", version: 0 },
+  });
+
+  it("fills the hole as possible and never counts as known", () => {
+    const r = buildAncestry("c", withPair, maybe);
+    expect(r.slots.filter((s) => s.possible).map((s) => s.personId)).toEqual([
+      "x",
+      "y",
+    ]);
+    expect(r.counts.map((c) => c.known)).toEqual([2, 1]);
+  });
+
+  it("gives way to recorded parents", () => {
+    const r = buildAncestry("c", withPair, { childId: "f", parents: ["x"] });
+    expect(r.slots.some((s) => s.possible)).toBe(false);
+  });
+
+  it("only names people in the tree, and never a pair the tree already joins", () => {
+    for (const c of [...CONNECTIONS, ...AMONG_OTHERS])
+      for (const id of c.personas) expect(index.persons.has(id)).toBe(true);
+    for (const c of CONNECTIONS) {
+      if (c.abre) expect(index.childIn.has(c.abre)).toBe(true);
+      if (!c.une) continue;
+      expect(index.childIn.has(c.une.childId)).toBe(false);
+      const r = buildAncestry("p151", index, c.une);
+      expect(r.slots.filter((s) => s.possible).map((s) => s.personId)).toEqual(
+        c.une.parents,
+      );
+    }
+  });
+});
+
+describe("fan catalogue", () => {
+  const all = buildFanCatalogue(index);
+
+  it("reaches everyone with a known parent, once", () => {
+    const listed = all.families.flatMap((f) => f.withFan);
+    expect(new Set(listed).size).toBe(listed.length);
+    expect(listed.length).toBe(all.fanCount);
+    const people = data.persons.filter((p) => p.source !== "gap").length;
+    const joined = all.families.filter((f) => f.zone !== "linea");
+    expect(
+      all.without.flat().length +
+        joined.reduce((n, f) => n + f.people, 0) +
+        all.families.find((f) => f.zone === "linea")!.people,
+    ).toBe(people);
+  });
+
+  it("draws no fan already inside another, and none for a withheld name", () => {
+    const roots = all.families.flatMap((f) => f.lines.map((l) => l.rootId));
+    const inside = new Set(
+      all.families.flatMap((f) =>
+        f.lines.flatMap((l) => l.ancestry.slots.map((s) => s.personId)),
+      ),
+    );
+    for (const id of roots) {
+      expect(inside.has(id)).toBe(false);
+      expect(index.persons.get(id)!.lastName.trim()).not.toBe("");
+    }
+  });
+
+  it("puts every family where a reader would look for it", () => {
+    expect(all.families.filter((f) => f.zone === "otras")).toEqual([]);
   });
 });

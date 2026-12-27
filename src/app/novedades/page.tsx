@@ -27,6 +27,20 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 53,
+    date: "2026-12-26",
+    title: "Los abanicos de todas las familias",
+    type: "ui",
+    persons: 548,
+    families: 159,
+    highlights: [
+      "Abanicos es una página nueva: 60 abanicos de 41 familias, por zona y con buscador. Cada uno llega hasta donde llegan los papeles.",
+      "Veinte familias podrían conectarse con la línea de Manuel E. Caamaño. Ninguna está probada: cada una dice qué hay a favor, qué hay en contra y qué papel la probaría.",
+      "En la línea directa se puede ver cómo quedaría con cada pareja posible. Va rayada y con el aviso «Posible, sin probar», y el árbol no la une.",
+      "La ficha de una persona que puede estar viva quedó solo con su nombre y el año.",
+    ],
+  },
+  {
     version: 52,
     date: "2026-12-26",
     title: "La línea directa y los documentos, a la vista",
