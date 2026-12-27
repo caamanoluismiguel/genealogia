@@ -13,6 +13,6 @@
 
 `src/data/evidencia.json` se arma con `scripts/evidencia_desde_libro.py` a partir del libro para expertos. **Cuando el árbol cambie de versión hay que rehacer el libro y volver a correr el script**; una prueba falla si las versiones no coinciden.
 
-Quedaron fuera a propósito: dos actos de 1954 y 1955 de gente que puede vivir (D155 y D156), la pregunta 14, el respaldo de quien puede vivir, y una frase de la partida de 1889 sobre la salud de Dominga Castro, marcada con […].
+Quedaron fuera a propósito: dos actos recientes de gente que puede vivir (D155 y D156), la pregunta 14, el respaldo de quien puede vivir, y una frase de la partida de 1889 sobre la salud de Dominga Castro, marcada con […].
 
 La unión de Luis Alberto (1949) con Néstor sale como «sin documento», aunque la pareja de sus padres sí tenga uno: ningún papel leído lo une a ellos.

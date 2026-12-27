@@ -88,11 +88,11 @@ Transcripción automática; cada cita se leyó en el panel de transcripción, no
 
 ## Faustina Reales en el texto completo (2026-10-14)
 - **Donación de 1869** (índice de la notaría de El Banco, ark `3:1:3Q9M-CSW9-MSLC-N`): "30 de agosto de 1869, fol. 14 v. Manuel Camaño hace donación de una casa a sus hijos naturales menores Benjamín i Felicia habidos en Faustina Reales". Solo nombra a esos dos hijos.
-- **Primer matrimonio de Faustina**: tuvo a Rudesinda Rangel con Pedro Pablo Rangel (difunto hacia 1874).
+- **Muy probable primer matrimonio de Faustina**: una Faustina Reales tuvo a Rudesinda Rangel, natural de El Banco, con Pedro Pablo Rangel (difunto hacia 1874). Que sea la misma se deduce del nombre y del pueblo; ninguna partida lo dice.
 - **Miguel Caamaño Soto × Rudesinda Rangel**, Morales hacia 1873-1874 (libro de matrimonios 1868-1894, img 29-30, ark `3:1:3QSQ-G9GZ-C95F`, transcripción + imagen): Miguel "hijo legítimo de los señores Trinidad Caamaño i Damiana Soto"; Rudesinda "natural de la parroquia del Banco… hija legítima de los señores Pedro Pablo Ranjel, difunto, i Faustina Reales". La partida siguiente es de febrero de 1874. Confirma el índice que antes no habíamos visto.
 - Hijos: José Licerio (n. 27-VIII-1877, bautizado en Morales el 20-X-1877, ark `3:1:3QS7-89GZ-CHM8`) y "[…]sa Victoria" (n. un 22 de diciembre, libro 1879-1883, ark `3:1:3QSQ-G9GZ-CRS`).
 - Faustina fue madrina en Morales en 1874 y 1877 (`3:1:3QS7-89GZ-C4X2`, `3:1:3QS7-89GZ-C4KN`).
-- **Consecuencia:** la familia de Trinidad y la de Faustina estaban unidas por matrimonio: Rudesinda, media hermana de Benjamín, era nuera de Trinidad. Sigue sin probarse que Manuel fuera hijo de Trinidad.
+- **Consecuencia:** la familia de Trinidad y la de Faustina estaban muy probablemente unidas por matrimonio: Rudesinda, muy probable media hermana de Benjamín, era nuera de Trinidad. Sigue sin probarse que Manuel fuera hijo de Trinidad.
 
 ## Revisión de tres expertos (2026-10-14) y cambios aplicados
 - Fusionados: fs072→p008 (Miguel), col004→p009 (Rudesinda), fs073→p046 (José Licerio), p167→p012, p168→fs019; familias fsf21 y f172→f006, f173→f014. Miguel ahora cuelga de Trinidad y Damiana (fsf07), no de p001.

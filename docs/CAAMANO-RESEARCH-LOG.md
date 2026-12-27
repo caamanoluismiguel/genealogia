@@ -726,6 +726,18 @@ No persons, families, dates or links changed.
 
 - **New page:** `/abanicos/relaciones`. See docs/ABANICOS-FAMILIAS-2026-12.md.
 - **Corrected:** 18 parent-child links were shown as "Con documento leído" only because the parents' marriage was read. `evidencia.json` now has `lazosHijo`, written by `scripts/evidencia_desde_libro.py`, and `linkLevel` looks there first. No document (11): p010, p011, p017, p018, p045, p031, p032, p033, p034, pa004, pa005. Index only (3): p161, p163, fs024. Automatic transcription only (4): p019, p046, p160, fs074.
-- **Left as deduced:** that Faustina Reales, wife of Pedro Pablo Rangel, is the wife of Manuel E. Older notes still call Rudesinda his half sister without that caution.
+- **Left as deduced:** that Faustina Reales, wife of Pedro Pablo Rangel, is the wife of Manuel E. The older notes that stated it as a fact were corrected in v54.
 
 _End of Session 2026-12-26 (l)._
+
+---
+
+## Section: Session 2026-12-26 (m): a "very likely" half sister, and three living people (v54)
+
+**Applied as v54:** no persons, families or links added or removed (548 and 159).
+
+- **Rudesinda Rangel (p009)** is a very likely half sister of Benjamín (p013), no longer stated as a fact. It rests on Faustina Reales (p007), wife of Pedro Pablo Rangel, being the later wife of Manuel E.; the name matches, Rudesinda was a native of El Banco, and no entry says so.
+- **Privacy:** fs024, fs025 and p170 may be alive. Only name and year stay; the family links are kept. Their places, dates and record references were also taken out of fs017, p164, fsf08 and docs/BRIDGING-ANALYSIS.md. Do not write them back.
+- **Pending in the expert workbook:** sheets Documentos (D104), Hipótesis y conflictos (H01, H30) and Línea directa still state the kinship as a fact. Until they change, rerunning `scripts/evidencia_desde_libro.py` brings back the old wording of D104 and H01.
+
+_End of Session 2026-12-26 (m)._

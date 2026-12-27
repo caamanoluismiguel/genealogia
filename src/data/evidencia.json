@@ -1,6 +1,6 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 53,
+ "arbol": 54,
  "documentos": [
   {
    "id": "D001",
@@ -2387,8 +2387,8 @@
    "leido": "2026-10-14 con apoyo de la transcripción; releída 2026-12-26",
    "confianza": "Alta; folio citado dudoso",
    "texto": "Miguel, \"hijo legítimo de los señores Trinidad Caamaño i Damiana Soto\"; Rudesinda, \"natural de la parroquia del Banco… hija legítima de los señores Pedro Pablo Ranjel, difunto, i Faustina Reales\". Sobre el expediente: \"previa la información jurídica que por orden del Ilmo. señor Obispo… produje, cuyo expediente original remití a la Curia; consta del auto de once de diciembre último, que original se halla intercalado en el libro de informaciones matrimoniales a fojas diecinueve [?]\".",
-   "prueba": "Los padres de los dos. Rudesinda era hija de Faustina Reales, así que era media hermana de Benjamín y nuera de Trinidad.",
-   "cuidado": "No dice por qué el obispo pidió una información jurídica. El expediente fue a la Curia de Santa Marta y no está en FamilySearch.",
+   "prueba": "Los padres de los dos. Rudesinda era hija de Faustina Reales y nuera de Trinidad. Es muy probable que fuera media hermana de Benjamín.",
+   "cuidado": "No dice que esa Faustina Reales sea la que se casó con Manuel E. Caamaño: se deduce del nombre y del pueblo. No dice por qué el obispo pidió una información jurídica. El expediente fue a la Curia de Santa Marta y no está en FamilySearch.",
    "enlaces": [
     "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GZ-C95F"
    ],
@@ -3769,7 +3769,7 @@
    "pistas": [
     {
      "titulo": "José Encarnación Caamaño y María Pantaleona Rodríguez",
-     "favor": "Son de Rioviejo por su hijo Trinidad. La edad es posible. Una media hermana de Benjamín casó con un nieto suyo.",
+     "favor": "Son de Rioviejo por su hijo Trinidad. La edad es posible. Una muy probable media hermana de Benjamín casó con un nieto suyo.",
      "contra": "Ningún documento nombra a Manuel como hijo suyo.",
      "personas": [
       "col006",
@@ -3873,7 +3873,7 @@
    "personas": [
     "p007"
    ],
-   "sabe": "Era natural y vecina de El Banco. Antes de Manuel tuvo a Rudesinda con Pedro Pablo Rangel.",
+   "sabe": "Era natural y vecina de El Banco. Es muy probable que antes de Manuel tuviera a Rudesinda con Pedro Pablo Rangel.",
    "docs": [
     "D087",
     "D104"

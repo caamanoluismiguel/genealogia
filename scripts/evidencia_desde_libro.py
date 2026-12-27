@@ -11,7 +11,7 @@ from pathlib import Path
 import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
-FUERA_DOCS = {"D155", "D156"}  # boda y bautismo de 1954-1955, de gente que puede vivir
+FUERA_DOCS = {"D155", "D156"}  # dos actos recientes, de gente que puede vivir
 FUERA_PREGUNTAS = {"14"}  # solo la familia puede responderla
 SALUD = [(", hallándose esta última con su salud delicada a consecuencias de un aborto", " […]")]
 
@@ -83,7 +83,7 @@ SABE = {
     "2": ("Es el único papel conocido que junta a la familia de Trinidad Caamaño con la de Faustina Reales. La partida de 1874 dice que el expediente se mandó a la Curia.", ["D104"]),
     "3": ("Coinciden el nombre, la inicial y el pueblo. Ninguna partida de Manuel Estevan nombra El Banco, a Faustina ni a Benjamín.", ["D111"]),
     "4": ("Ya vivía el 30 de agosto de 1869, cuando su padre le donó una casa. Ningún documento dice dónde nació.", ["D086", "D127"]),
-    "5": ("Era natural y vecina de El Banco. Antes de Manuel tuvo a Rudesinda con Pedro Pablo Rangel.", ["D087", "D104"]),
+    "5": ("Era natural y vecina de El Banco. Es muy probable que antes de Manuel tuviera a Rudesinda con Pedro Pablo Rangel.", ["D087", "D104"]),
     "6": ("Su nombre solo sale en una nota al margen del bautismo de Néstor, que anota su boda en Guamal en 1952.", ["D144"]),
     "7": ("El lazo se apoya en el segundo apellido y en la boda de Néstor con Expectación Garizábal. Es el eslabón más débil de la línea.", ["D144"]),
     "8": ("Toda esta rama está vacía en el árbol.", []),

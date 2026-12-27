@@ -27,6 +27,18 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 54,
+    date: "2026-12-26",
+    title: "Una media hermana «muy probable», y tres fichas reservadas",
+    type: "corrección",
+    persons: 548,
+    families: 159,
+    highlights: [
+      "Rudesinda Rangel queda como «muy probable» media hermana de Benjamín. Las partidas nombran como madre de cada uno a una Faustina Reales, pero ninguna dice que sea la misma.",
+      "Las fichas de otras tres personas que pueden estar vivas quedaron solo con su nombre y el año.",
+    ],
+  },
+  {
     version: 53,
     date: "2026-12-26",
     title: "Los abanicos de todas las familias",
@@ -139,7 +151,7 @@ const CHANGELOG: ChangeEntry[] = [
     persons: 525,
     families: 147,
     highlights: [
-      "Un 'Benjamin A. Caamaño' fue padrino en Rioviejo el 9 de febrero de 1877. Es casi seguro el Benjamín de la familia, porque su media hermana Rudesinda vivía allí, aunque la partida no nombra a sus padres. Si es él, nació bastante antes de 1869.",
+      "Un 'Benjamin A. Caamaño' fue padrino en Rioviejo el 9 de febrero de 1877. Es casi seguro el Benjamín de la familia, porque Rudesinda, muy probable media hermana suya, vivía allí, aunque la partida no nombra a sus padres. Si es él, nació bastante antes de 1869.",
       "Jacob Caamaño Rangel ya tiene fecha de nacimiento: 28 de noviembre de 1874. Su bautismo nombra a los cuatro abuelos. Que sea el Jacob que se casó en 1909 se deduce del nombre y de los padres.",
       "Nueva pareja de la generación de los abuelos: Isidro Caamaño y Calista Cañas, muertos antes de octubre de 1875, con su hija Telésfora y una nieta.",
       "Martina, la hija de Estevan Caamaño, aparece con dos apellidos: Flórez en 1873 y Caamaño en 1874. Otros Caamaño pueden estar anotados con el apellido de la madre.",
@@ -211,7 +223,7 @@ const CHANGELOG: ChangeEntry[] = [
     persons: 430,
     families: 110,
     highlights: [
-      "Faustina Reales estuvo casada antes con Pedro Pablo Rangel. Su hija Rudesinda Rangel, media hermana de Benjamín, se casó hacia 1874 con Miguel Caamaño Soto, hijo de Trinidad. Las dos familias estaban unidas.",
+      "Es muy probable que Faustina Reales estuviera casada antes con Pedro Pablo Rangel. Rudesinda Rangel, la hija de ese matrimonio y muy probable media hermana de Benjamín, se casó hacia 1874 con Miguel Caamaño Soto, hijo de Trinidad. De ser así, las dos familias estaban unidas.",
       "En agosto de 1869 Manuel le donó una casa en El Banco a sus hijos Benjamín y Felicia, un mes antes de casarse en su lecho de muerte.",
       "Cuatro hijos de Benjamín (Manuel Felipe, Emilio, Benjamín y Camilo) se matricularon en el Colegio Mayor del Rosario, en Bogotá. Benjamín hijo murió en Bogotá en 1972 y Camilo en 1980.",
       "Hacia 1895 Benjamín compró una plantación de cacao y plátano en el sitio de Las Bonitas, sobre el río Lebrija, por 540 pesos.",

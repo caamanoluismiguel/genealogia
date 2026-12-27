@@ -25,7 +25,7 @@ Personal genealogy web app for the Caamaño family. **423 persons, 115 families,
 - **423 persons**, **115 families** — version 38
 - **Modern persons:** IDs `p001`-`p179` (modern family, Colombian branch)
 - **Historical persons:** IDs `h001`-`h050` (medieval lineage, García Carraffa Tomo XX + Casa de Romelle)
-- **FamilySearch persons:** IDs `fs001`-`fs070` (Ribeira/Palmeira + Muros + Noble Ferrol Gayoso-Pardo + Bolívar 1954 + Colombian candidates)
+- **FamilySearch persons:** IDs `fs001`-`fs070` (Ribeira/Palmeira + Muros + Noble Ferrol Gayoso-Pardo + Bolívar s. XX + Colombian candidates)
 - **PARES persons:** IDs `pa001`-`pa030` (Catastro Ensenada 13 Caamaños + AGI Contratación Muros Luaces chain + AHN OM Caballeros San Juan + Chancillería Valladolid + Inquisición + JARE + AGS)
 - **Geneanet persons:** IDs `gn001`-`gn061` (Bazarra-Caamaño Porto do Son, Jacobo Malvarez, Pedro 1712-1767, Tomás Raimundo Agapito PR, Mexican branch Domingo Antonio → José Luis)
 - **Galiciana persons:** `fs058` (Joseph Caamaño 1803) + `fs059` (Francisco García presbítero) — via testament 1803 Santa María de Caamaño

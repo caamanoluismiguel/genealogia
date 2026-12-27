@@ -319,7 +319,7 @@ Todas del vol. 2 (grupo 100743814).
 > "En la Capilla de san Pedro Apóstol, vulgo, de Rioviejo, agregacion dela parroquia de san Sebastian Mártir, vulgo, de Moráles, á los nueve dias del mes de Febrero del año de mil ochocientos setenta y siete: Yo el Presbítero Justo Pastor Sálas, Cura Rector interino dela dicha parroquia y sus agregaciones, bautizé solemnemente á María Sebastiana, que nació el dia veinte de Enero último, es hija natural de Natividad Barbosa, padre no conocido, Abuelos Alejo Barbosa y Juana Zoila Payares, difunta. Son sus padrinos **Benjamin A. Caamaño** y Melchora Cárdenas, á quienes advertí el parentesco espiritual y demas obligaciones de su cargo.– Doi fe. Justo P. Sálas"
 
 - **Prueba** que un Benjamín A. Caamaño estaba en Rioviejo el 9-II-1877, en edad de ser aceptado como padrino.
-- **Se deduce:** es casi seguro Benjamín (p013), por el nombre completo con la inicial y porque su media hermana Rudesinda ya vivía allí, casada con Miguel Caamaño Soto. La partida no nombra a sus padres ni dice de dónde era. Si es él, nació bastante antes de 1869; la partida no da su edad.
+- **Se deduce:** es casi seguro Benjamín (p013), por el nombre completo con la inicial y porque Rudesinda, muy probable media hermana suya, ya vivía allí, casada con Miguel Caamaño Soto. La partida no nombra a sus padres ni dice de dónde era. Si es él, nació bastante antes de 1869; la partida no da su edad.
 - **No prueba** parentesco con los Caamaño de Rioviejo.
 
 #### 3b. Jacob Andrés, Rioviejo, 29-XII-1874 (ALTA)
