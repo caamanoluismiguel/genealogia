@@ -27,6 +27,20 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 58,
+    date: "2026-12-26",
+    title: "Los padres de Mariano Garizábal y de Mercedes Gutiérrez",
+    type: "descubrimiento",
+    persons: 556,
+    families: 162,
+    source: "Parroquia de Santa Ana, Magdalena, en FamilySearch",
+    highlights: [
+      "Un expediente matrimonial de Santa Ana, de 1912, nombra a los padres de Mariano, Serapio Garizábal y Carmen Guzmán, y a los de Mercedes, Nicomedes Gutiérrez y Expectación Mejía.",
+      "Entran también tres hijos de la pareja: Luis Alberto, Otoniel y Candelaria.",
+      "Que Mariano y Mercedes sean los padres de María Expectación sigue siendo lo que cuenta la familia. Ningún documento leído la nombra a ella, y la línea directa lo dice.",
+    ],
+  },
+  {
     version: 57,
     date: "2026-12-26",
     title: "Los padres de María Expectación, dichos por la familia",

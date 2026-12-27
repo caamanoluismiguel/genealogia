@@ -73,6 +73,25 @@ export function LinePage() {
   }, [rootId]);
   const selected = ancestry.slots.find((s) => s.key === selectedKey) ?? null;
   const gaps = ancestry.slots.filter((s) => s.kind === "gap");
+  const slotOf = (id: string) => ancestry.slots.find((s) => s.personId === id);
+  /** The step on the way down to the root that only the family tells, if there is one. */
+  const toldBelow = (slot: AncestorSlot) => {
+    for (let s = slotOf(slot.childId); s; s = slotOf(s.childId))
+      if (familyTold(s.familyId, s.childId)) return s;
+    return undefined;
+  };
+  // Couples only the family tells, with documented people above them.
+  const hinges = new Map<string, AncestorSlot[]>();
+  for (const s of ancestry.slots) {
+    const t = s.kind === "person" && !s.possible && toldBelow(s);
+    if (!t) continue;
+    hinges.set(
+      t.childId,
+      ancestry.slots.filter(
+        (x) => x.childId === t.childId && x.kind === "person",
+      ),
+    );
+  }
 
   const names = useMemo(
     () => Object.fromEntries(data.persons.map((p) => [p.id, fullName(p)])),
@@ -255,6 +274,17 @@ export function LinePage() {
         />
       </div>
 
+      {[...hinges].map(([childId, couple]) => (
+        <p
+          key={childId}
+          className="mt-3 max-w-prose text-base leading-relaxed text-slate-800"
+        >
+          Que {couple.map((s) => names[s.personId!]).join(" y ")} fueran los
+          padres de {names[childId]} lo cuenta la familia y falta el documento.
+          Lo que va por encima de ellos depende de eso.
+        </p>
+      ))}
+
       <dl className="mt-3 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-4">
         {ancestry.counts.map((c) => (
           <div key={c.generation}>
@@ -283,6 +313,7 @@ export function LinePage() {
         {selected && (
           <SlotPanel
             slot={selected}
+            hinge={toldBelow(selected)}
             persons={index.persons}
             names={names}
             onRoot={chooseRoot}
@@ -347,6 +378,7 @@ export function SlotPanel({
   onRoot,
   maybe = null,
   onTry,
+  hinge,
 }: {
   slot: AncestorSlot;
   persons: Map<string, Person>;
@@ -355,6 +387,8 @@ export function SlotPanel({
   /** Unproved link being tried on this line. */
   maybe?: Connection | null;
   onTry?: (c: Connection) => void;
+  /** Step below this one that only the family tells. */
+  hinge?: AncestorSlot;
 }) {
   const child = persons.get(slot.childId)!;
   const boxClass =
@@ -516,6 +550,15 @@ export function SlotPanel({
           <p>
             La unión con {names[child.id]} se apoya en un índice, un catálogo o
             un libro. El original no se ha leído.
+          </p>
+        )}
+        {hinge && (
+          <p className="mt-3">
+            Que {names[hinge.personId!]} fuera{" "}
+            {persons.get(hinge.personId!)!.gender === "female"
+              ? "la madre"
+              : "el padre"}{" "}
+            de {names[hinge.childId]} lo cuenta la familia y falta el documento.
           </p>
         )}
       </div>

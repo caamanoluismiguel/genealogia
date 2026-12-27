@@ -351,7 +351,7 @@
       "lastName": "Garizábal Gutiérrez",
       "gender": "female",
       "birthPlace": "Colombia",
-      "notes": "Esposa de Néstor Caamaño Castro (p023). Boda en Guamal (Magdalena) el 16-VI-1952, según la nota marginal de la partida de bautismo 1.055 de Néstor (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F99B-D). Antes registrada como 'Exceptación Garizabal'. v56: se llamaba María Expectación, según el testimonio de Luis Miguel, su nieto (26-XII-2026). La nota marginal, que es el único documento leído que la nombra, dice solo 'Expectación Garizábal'. v57: su segundo apellido, Gutiérrez, y los nombres de sus padres, Mariano Garizábal (p210) y Mercedes Gutiérrez (p211), son testimonio de Luis Miguel, su nieto (26-XII-2026). Ningún documento leído los muestra todavía.",
+      "notes": "Esposa de Néstor Caamaño Castro (p023). Boda en Guamal (Magdalena) el 16-VI-1952, según la nota marginal de la partida de bautismo 1.055 de Néstor (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F99B-D). Antes registrada como 'Exceptación Garizabal'. v56: se llamaba María Expectación, según el testimonio de Luis Miguel, su nieto (26-XII-2026). La nota marginal, que es el único documento leído que la nombra, dice solo 'Expectación Garizábal'. v57: su segundo apellido, Gutiérrez, y los nombres de sus padres, Mariano Garizábal (p210) y Mercedes Gutiérrez (p211), son testimonio de Luis Miguel, su nieto (26-XII-2026). Ningún documento leído la une a ellos todavía. v58: ya se leyó el expediente matrimonial de los dos (Santa Ana, 1912), que nombra a los padres de cada uno, pero no a ella.",
       "events": [],
       "migrations": [],
       "source": "modern",
@@ -8469,26 +8469,118 @@
     {
       "id": "p210",
       "firstName": "Mariano",
+      "lastName": "Garizábal Guzmán",
+      "gender": "male",
+      "birthPlace": "Mompós, Bolívar, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Hijo legítimo de Serapio Garizábal (p212) y Carmen Guzmán (p213). Natural de Mompós y vecino de Santa Ana en 1912, mayor de edad y soltero. Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026. El documento lo escribe 'Mariano Garizábal' con una inicial detrás que no se lee bien. Que sea el padre de María Expectación Garizábal Gutiérrez (p024) es testimonio de Luis Miguel, bisnieto, 26-XII-2026: ningún documento leído la nombra a ella."
+    },
+    {
+      "id": "p211",
+      "firstName": "Mercedes Lina",
+      "lastName": "Gutiérrez Mejía",
+      "gender": "female",
+      "birthPlace": "Santa Ana, Magdalena, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Hija legítima de Nicomedes Gutiérrez (p214) y Expectación Mejía (p215). Natural y vecina de Santa Ana en 1912, mayor de edad y soltera. Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026. El documento la escribe 'Mercedes Lina Gutiérrez M.'. Que sea la madre de María Expectación Garizábal Gutiérrez (p024) es testimonio de Luis Miguel, bisnieto, 26-XII-2026: ningún documento leído la nombra a ella."
+    },
+    {
+      "id": "p212",
+      "firstName": "Serapio",
       "lastName": "Garizábal",
       "gender": "male",
       "events": [],
       "migrations": [],
       "source": "modern",
-      "certainty": "circumstantial",
-      "certaintyReason": "Family testimony, stated by Luis Miguel; no document",
-      "notes": "Padre de María Expectación Garizábal Gutiérrez (p024). Fuente: testimonio de Luis Miguel, bisnieto, 26-XII-2026. Falta el documento que lo muestre."
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Padre de Mariano Garizábal Guzmán (p210). Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026. El índice pone 'Serafín'; en la imagen se lee Serapio."
     },
     {
-      "id": "p211",
-      "firstName": "Mercedes",
-      "lastName": "Gutiérrez",
+      "id": "p213",
+      "firstName": "Carmen",
+      "lastName": "Guzmán",
       "gender": "female",
       "events": [],
       "migrations": [],
       "source": "modern",
-      "certainty": "circumstantial",
-      "certaintyReason": "Family testimony, stated by Luis Miguel; no document",
-      "notes": "Madre de María Expectación Garizábal Gutiérrez (p024). Fuente: testimonio de Luis Miguel, bisnieto, 26-XII-2026. Falta el documento que lo muestre."
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Madre de Mariano Garizábal Guzmán (p210). Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "p214",
+      "firstName": "Nicomedes",
+      "lastName": "Gutiérrez",
+      "gender": "male",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Padre de Mercedes Lina Gutiérrez Mejía (p211). Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "p215",
+      "firstName": "Expectación",
+      "lastName": "Mejía",
+      "gender": "female",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Madre de Mercedes Lina Gutiérrez Mejía (p211). Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026. Lleva el nombre poco común de María Expectación (p024): es un indicio, no una prueba."
+    },
+    {
+      "id": "p216",
+      "firstName": "Luis Alberto",
+      "lastName": "Garizábal Gutiérrez",
+      "gender": "male",
+      "birthDate": "1914",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "No consta su muerte: aquí solo van su nombre y el año. La fuente es una partida parroquial leída en imagen; la referencia no se publica por lo mismo."
+    },
+    {
+      "id": "p217",
+      "firstName": "Otoniel",
+      "lastName": "Garizábal Gutiérrez",
+      "gender": "male",
+      "birthDate": "1915",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "No consta su muerte: aquí solo van su nombre y el año. La fuente es una partida parroquial leída en imagen; la referencia no se publica por lo mismo."
+    },
+    {
+      "id": "p218",
+      "firstName": "Candelaria",
+      "lastName": "Garizábal Gutiérrez",
+      "gender": "female",
+      "birthDate": "1929",
+      "birthPlace": "Santa Ana, Magdalena, Colombia",
+      "deathDate": "1929",
+      "deathPlace": "Santa Ana, Magdalena, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Hija legítima de Mariano Garizábal y Mercedes Gutiérrez. Enterrada en Santa Ana el 18-VI-1929, a los pocos días de nacida. Fuente: entierros de Santa Ana, rollo 4001321, elemento 17, img. 62 (https://www.familysearch.org/ark:/61903/3:1:3QS7-L98Q-HNMK). Imagen leída el 26-XII-2026."
     }
   ],
   "families": [
@@ -9566,21 +9658,33 @@
     {
       "id": "f204",
       "parents": ["p210", "p211"],
-      "children": ["p024"],
-      "notes": "Mariano Garizábal + Mercedes Gutiérrez. Fuente: testimonio de Luis Miguel, bisnieto, 26-XII-2026. Falta el documento que lo muestre."
+      "children": ["p024", "p216", "p217", "p218"],
+      "notes": "Mariano Garizábal Guzmán + Mercedes Lina Gutiérrez Mejía. Los une la información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026. Es el trámite previo: la partida de la boda no se ha visto. Luis Alberto, Otoniel y Candelaria salen como hijos legítimos en partidas leídas. María Expectación (p024) es hija de ellos según el testimonio de Luis Miguel, bisnieto, 26-XII-2026; falta el documento."
+    },
+    {
+      "id": "f205",
+      "parents": ["p212", "p213"],
+      "children": ["p210"],
+      "notes": "Serapio Garizábal + Carmen Guzmán. Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "f206",
+      "parents": ["p214", "p215"],
+      "children": ["p211"],
+      "notes": "Nicomedes Gutiérrez + Expectación Mejía. Fuente: información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez, Santa Ana (Magdalena), 25-VIII-1912, rollo 4001321, elemento 12, img. 168-169 de 170 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V y https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH). Imagen leída el 26-XII-2026."
     }
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 57,
+    "version": 58,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
-        "proven": 185,
-        "circumstantial": 302,
+        "proven": 194,
+        "circumstantial": 300,
         "hypothetical": 62
       },
-      "version": 57
+      "version": 58
     }
   }
 }

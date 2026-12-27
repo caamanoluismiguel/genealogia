@@ -84,7 +84,7 @@ SABE = {
     "3": ("Coinciden el nombre, la inicial y el pueblo. Ninguna partida de Manuel Estevan nombra El Banco, a Faustina ni a Benjamín.", ["D111"]),
     "4": ("Ya vivía el 30 de agosto de 1869, cuando su padre le donó una casa. Ningún documento dice dónde nació.", ["D086", "D127"]),
     "5": ("Era natural y vecina de El Banco. Es muy probable que antes de Manuel tuviera a Rudesinda con Pedro Pablo Rangel.", ["D087", "D104"]),
-    "6": ("Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. Ningún documento leído lo muestra todavía.", ["D144"]),
+    "6": ("Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. El expediente matrimonial de los dos, de 1912, no la nombra. Ningún documento leído la une a ellos todavía.", ["D144", "D161"]),
     "7": ("El lazo se apoya en el segundo apellido y en la boda de Néstor con Expectación Garizábal. Es el eslabón más débil de la línea.", ["D144"]),
     "8": ("Toda esta rama está vacía en el árbol.", []),
     "9": ("Sus padres fueron Antonino Castro y Emilia Erazo, ya difuntos en 1889.", ["D127"]),
@@ -118,8 +118,6 @@ for f in hoja("Familias"):
     lazos[f["Id"]] = "Sin documento" if m.startswith("Ninguno") else m
 # La pareja sí tiene documento (D144), pero ninguno la une a sus hijos: para el abanico cuenta el lazo con el hijo.
 lazos["f011"] = "Sin documento"
-# Los padres de María Expectación: testimonio de Luis Miguel, sin documento.
-lazos["f204"] = "Dicho por la familia"
 
 # Una boda leída prueba a la pareja, no a cada hijo. Donde la familia tiene documento leído,
 # se baja la marca de los hijos a quienes ningún documento leído nombra junto a un progenitor.
@@ -140,6 +138,8 @@ for f in arbol["families"]:
         indirecto = [d["Cómo se leyó"] for d in hoja("Documentos") if h in ids(d["A quién nombra (ids del árbol)"]) and set(f["parents"]) & set(ids(d["A quién nombra (ids del árbol)"]))]
         propio = personas[h]["Qué respalda a esta persona"]
         lazos_hijo[h] = "Sin documento" if h in SUPUESTOS else indirecto[0] if indirecto else "Solo índice" if propio == "Solo índice" else "Sin documento"
+# Los padres de María Expectación: testimonio de Luis Miguel, sin documento que la nombre.
+lazos_hijo["p024"] = "Dicho por la familia"
 
 salida = {"fuente": Path(sys.argv[1]).stem, "arbol": arbol["meta"]["version"], "documentos": documentos,
           "preguntas": preguntas, "respaldo": respaldo, "lazos": lazos, "lazosHijo": lazos_hijo}

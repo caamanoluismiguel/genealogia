@@ -773,3 +773,16 @@ _End of Session 2026-12-26 (o)._
 - `evidencia.json` has a new link value, "Dicho por la familia", for f204: it counts as undocumented and is labelled "Dicho por la familia, falta el documento". P06 now asks for the document, not for the names. Edited by hand; the workbook has none of this yet.
 
 _End of Session 2026-12-26 (p)._
+
+---
+
+## Section: Session 2026-12-26 (q): the Garizábal and Gutiérrez families of Santa Ana (v58)
+
+- **D161**, marriage file of Mariano Garizábal and Mercedes Lina Gutiérrez M., Santa Ana (Magdalena), 25-VIII-1912, film 4001321, item 12, img 168-169 of 170, read in image. It names his parents, Serapio Garizábal (**p212**) and Carmen Guzmán (**p213**, family **f205**), and hers, Nicomedes Gutiérrez (**p214**) and Expectación Mejía (**p215**, family **f206**). He was a native of Mompós, she of Santa Ana. The marriage entry itself has not been seen, so f204 has no marriage date.
+- Children of the couple read in image and added to f204: Luis Alberto (**p216**, 1914) and Otoniel (**p217**, 1915), name and year only because no death record is known; Candelaria (**p218**), buried 18-VI-1929 (**D162**).
+- **No document read names María Expectación (p024) as their daughter.** That link stays "Dicho por la familia" (now in `lazosHijo`, since the couple itself is documented). The direct line says so under the fan and in the panel of each person above that step.
+- Hint, not proof: Mercedes's mother was called Expectación.
+- Not linked, index only: Serapio (son) and Antonio Garizábal, who would be Mariano's brothers; Agustina Mercedes and Mariano, children of the couple.
+- 556 persons, 162 families, 160 documents. The workbook has none of v54 to v58 yet.
+
+_End of Session 2026-12-26 (q)._

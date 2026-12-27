@@ -119,6 +119,8 @@ describe("evidence", () => {
     );
     expect(ids).toEqual(["p024"]);
     expect(linkLevel(index.childIn.get("p024"), "p024")).toBe("sin");
+    expect(linkLevel(index.childIn.get("p210"), "p210")).toBe("leido");
+    expect(linkLevel(index.childIn.get("p211"), "p211")).toBe("leido");
   });
 
   it("shows only a year for someone who may be alive", () => {

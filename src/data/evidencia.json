@@ -1,7 +1,63 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 57,
+ "arbol": 58,
  "documentos": [
+  {
+   "id": "D161",
+   "titulo": "Información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez",
+   "tipo": "Información matrimonial",
+   "grupo": "boda",
+   "orden": "1912-08-25",
+   "escrita": "25-VIII-1912",
+   "anio": 1912,
+   "lugar": "Santa Ana, Magdalena",
+   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
+   "ref": "Santa Ana, rollo 4001321, elemento 12, img. 168-169 de 170",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; la inicial que sigue al apellido de Mariano no es clara",
+   "texto": "Resumen: Mariano Garizábal, natural de Mompós y vecino de Santa Ana, hijo legítimo de Serapio Garizábal y Carmen Guzmán de Garizábal. Mercedes Lina Gutiérrez M., natural y vecina de Santa Ana, hija legítima de Nicomedes Gutiérrez y Expectación Mejía. Mayores de edad y solteros. Testigos: Juan N. Grau A. (apellido por confirmar) y Pedro Barrios C. Cura: Carlos Molina C. Firman los dos novios.",
+   "prueba": "Quiénes fueron los padres de Mariano y los de Mercedes.",
+   "cuidado": "Es el trámite previo; la partida de la boda no se ha visto. No nombra a María Expectación: que sea hija de esta pareja lo cuenta la familia. El índice dice Serafín donde la imagen dice Serapio.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH"
+   ],
+   "personas": [
+    "p210",
+    "p211",
+    "p212",
+    "p213",
+    "p214",
+    "p215"
+   ]
+  },
+  {
+   "id": "D162",
+   "titulo": "Entierro de Candelaria, hija de Mariano Garizábal y Mercedes Gutiérrez",
+   "tipo": "Entierro",
+   "grupo": "morir",
+   "orden": "1929-06-18",
+   "escrita": "18-VI-1929",
+   "anio": 1929,
+   "lugar": "Santa Ana, Magdalena",
+   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
+   "ref": "Santa Ana, rollo 4001321, elemento 17, img. 62",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Candelaria, hija legítima de Mariano Garizábal y Mercedes Gutiérrez, enterrada a los pocos días de nacida.",
+   "prueba": "Que la pareja seguía teniendo hijos en Santa Ana en 1929.",
+   "cuidado": "No nombra abuelos ni a María Expectación.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L98Q-HNMK"
+   ],
+   "personas": [
+    "p218",
+    "p210",
+    "p211"
+   ]
+  },
   {
    "id": "D001",
    "titulo": "Carta que menciona a Gabriel Romero de Caamaño",
@@ -3944,13 +4000,14 @@
     "p210",
     "p211"
    ],
-   "sabe": "Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. Ningún documento leído lo muestra todavía.",
+   "sabe": "Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. El expediente matrimonial de los dos, de 1912, no la nombra. Ningún documento leído la une a ellos todavía.",
    "docs": [
-    "D144"
+    "D144",
+    "D161"
    ],
    "papel": "Su boda en Guamal (1952) y su bautismo.",
-   "donde": "Parroquia de Guamal.",
-   "estado": "Carta del 26-XII-2026.",
+   "donde": "Parroquias de Guamal y de Santa Ana.",
+   "estado": "Cartas del 26-XII-2026.",
    "falta": "lazo",
    "de": "p210"
   },
@@ -4456,8 +4513,13 @@
   "col127": "Documento leído en la imagen",
   "p207": "Documento leído en la imagen",
   "p208": "Documento leído en la imagen",
-  "p210": "Dato de familia, sin documento",
-  "p211": "Dato de familia, sin documento"
+  "p210": "Documento leído en la imagen",
+  "p211": "Documento leído en la imagen",
+  "p212": "Documento leído en la imagen",
+  "p213": "Documento leído en la imagen",
+  "p214": "Documento leído en la imagen",
+  "p215": "Documento leído en la imagen",
+  "p218": "Documento leído en la imagen"
  },
  "lazos": {
   "f001": "Sin documento",
@@ -4619,7 +4681,9 @@
   "fsf69": "Documento leído en la imagen",
   "f202": "Documento leído en la imagen",
   "f203": "Documento leído en la imagen",
-  "f204": "Dicho por la familia"
+  "f204": "Documento leído en la imagen",
+  "f205": "Documento leído en la imagen",
+  "f206": "Documento leído en la imagen"
  },
  "lazosHijo": {
   "p010": "Sin documento",
@@ -4637,6 +4701,7 @@
   "p034": "Sin documento",
   "pa004": "Sin documento",
   "pa005": "Sin documento",
-  "fs024": "Solo índice"
+  "fs024": "Solo índice",
+  "p024": "Dicho por la familia"
  }
 }
