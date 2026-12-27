@@ -27,6 +27,18 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 56,
+    date: "2026-12-26",
+    title: "María Expectación Garizábal, con su nombre completo",
+    type: "corrección",
+    persons: 547,
+    families: 159,
+    highlights: [
+      "La esposa de Néstor Daniel Caamaño Castro se llamaba María Expectación. Lo cuenta su nieto Luis Miguel.",
+      "La nota al margen del bautismo de Néstor, el único documento leído que la nombra, dice solo Expectación. Los dos datos quedan en su ficha.",
+    ],
+  },
+  {
     version: 55,
     date: "2026-12-26",
     title: "Faustina Lucía, no Justina Lucía",

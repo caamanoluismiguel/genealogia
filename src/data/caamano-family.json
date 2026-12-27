@@ -347,11 +347,11 @@
     },
     {
       "id": "p024",
-      "firstName": "Expectación",
+      "firstName": "María Expectación",
       "lastName": "Garizábal",
       "gender": "female",
       "birthPlace": "Colombia",
-      "notes": "Esposa de Néstor Caamaño Castro (p023). Boda en Guamal (Magdalena) el 16-VI-1952, según la nota marginal de la partida de bautismo 1.055 de Néstor (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F99B-D). Antes registrada como 'Exceptación Garizabal'.",
+      "notes": "Esposa de Néstor Caamaño Castro (p023). Boda en Guamal (Magdalena) el 16-VI-1952, según la nota marginal de la partida de bautismo 1.055 de Néstor (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F99B-D). Antes registrada como 'Exceptación Garizabal'. v56: se llamaba María Expectación, según el testimonio de Luis Miguel, su nieto (26-XII-2026). La nota marginal, que es el único documento leído que la nombra, dice solo 'Expectación Garizábal'.",
       "events": [],
       "migrations": [],
       "source": "modern",
@@ -8545,7 +8545,7 @@
       "parents": ["p023", "p024"],
       "children": ["p035", "p036", "p037"],
       "marriagePlace": "Guamal, Magdalena, Colombia",
-      "notes": "Néstor Caamaño Castro + Expectación Garizábal. Boda en Guamal el 16-VI-1952 (nota marginal, partida 1.055 de El Banco). v50: no es un error que haya un hijo de 1949: la boda fue posterior al nacimiento.",
+      "notes": "Néstor Caamaño Castro + María Expectación Garizábal. Boda en Guamal el 16-VI-1952 (nota marginal, partida 1.055 de El Banco). v50: no es un error que haya un hijo de 1949: la boda fue posterior al nacimiento.",
       "marriageDate": "1952-06-16"
     },
     {
@@ -9542,7 +9542,7 @@
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 55,
+    "version": 56,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
@@ -9550,7 +9550,7 @@
         "circumstantial": 300,
         "hypothetical": 62
       },
-      "version": 55
+      "version": 56
     }
   }
 }

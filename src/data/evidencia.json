@@ -1,6 +1,6 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 55,
+ "arbol": 56,
  "documentos": [
   {
    "id": "D001",
@@ -3938,11 +3938,11 @@
   },
   {
    "id": "P06",
-   "pregunta": "¿Quiénes fueron los padres de Expectación Garizábal?",
+   "pregunta": "¿Quiénes fueron los padres de María Expectación Garizábal?",
    "personas": [
     "p024"
    ],
-   "sabe": "Su nombre solo sale en una nota al margen del bautismo de Néstor, que anota su boda en Guamal en 1952.",
+   "sabe": "Una nota al margen del bautismo de Néstor anota su boda en Guamal en 1952 y la llama solo Expectación. Su nieto Luis Miguel cuenta que era María Expectación.",
    "docs": [
     "D144"
    ],

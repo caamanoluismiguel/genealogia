@@ -754,3 +754,12 @@ _End of Session 2026-12-26 (m)._
 - **Label corrected, at Luis's request:** the links of p019, p046, p160 and fs074 to their parents now read "Solo transcripción automática" instead of "Con índice, catálogo o libro". The fan legend names the machine reading too.
 
 _End of Session 2026-12-26 (n)._
+
+---
+
+## Section: Session 2026-12-26 (o): María Expectación Garizábal (v56)
+
+- **p024** is now María Expectación, on the testimony of her grandson Luis Miguel (26-XII-2026). The marginal note of Néstor's baptism, the only read document that names her, says only "Expectación Garizábal". Transcriptions unchanged. 547 persons, 159 families.
+- The question P06 in `evidencia.json` was edited by hand; the workbook sheets Personas and Preguntas abiertas still have the short name.
+
+_End of Session 2026-12-26 (o)._
