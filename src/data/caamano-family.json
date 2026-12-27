@@ -6483,7 +6483,7 @@
       "source": "modern",
       "certainty": "circumstantial",
       "certaintyReason": "Modern family, stated by Luis Miguel",
-      "notes": "Madre de Luis Miguel Caamaño Morales (dato de Luis Miguel, 2026-10-14)."
+      "notes": "Madre de Luis Miguel Caamaño Morales (dato de Luis Miguel, 2026-10-14). Sus padres, Pablo Emilio Morales Romero (p221) y Gloria Estela Riveros (p222), los nombra Luis Miguel, su hijo (26-XII-2026). Falta el documento."
     },
     {
       "id": "col006",
@@ -8625,6 +8625,196 @@
       "certainty": "proven",
       "certaintyReason": "Primary record image read (FamilySearch)",
       "notes": "Madre de Emma Elena Laino Navarro (p164). Lo dicen tres papeles leídos en imagen el 26-XII-2026: el bautismo de Emma (Convención, 4-I-1904, https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7), su boda (El Banco, 4-VIII-1928, https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R) y su licencia de inhumación (Barranquilla, 15-XII-1976, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-C5QD)."
+    },
+    {
+      "id": "p221",
+      "firstName": "Pablo Emilio",
+      "lastName": "Morales Romero",
+      "gender": "male",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "circumstantial",
+      "certaintyReason": "Family testimony (Luis Miguel, 26-XII-2026)",
+      "notes": "Padre de María Cristina Morales Riveros (p206), según testimonio de Luis Miguel, su nieto, 26-XII-2026. Falta el documento. Su familia era de Une. El segundo apellido, Romero, lo dicen Luis Miguel y un índice de FamilySearch, cuya referencia no se publica porque nombra a una persona que puede vivir. Que fuera hijo de Heliodoro Morales Ardila (p223) y Ricarcinda Romero (p224) es MUY PROBABLE, SIN DOCUMENTO: coinciden Une y el apellido, y Luis Miguel nombró a un hermano Edgar y a una Ricarcinda antes de ver los papeles. Según la familia, él y su esposa eran primos."
+    },
+    {
+      "id": "p222",
+      "firstName": "Gloria Estela",
+      "lastName": "Riveros",
+      "gender": "female",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "circumstantial",
+      "certaintyReason": "Family testimony (Luis Miguel, 26-XII-2026)",
+      "notes": "Madre de María Cristina Morales Riveros (p206), según testimonio de Luis Miguel, su nieto, 26-XII-2026. Falta el documento. También la llaman Estela o Stella. Hija de Pedro Armenjo Riveros (p231) según el mismo testimonio, y de Carlina Romero (p232), la esposa de él; falta el documento. Según la familia, ella y su esposo eran primos."
+    },
+    {
+      "id": "p223",
+      "firstName": "Heliodoro",
+      "lastName": "Morales Ardila",
+      "gender": "male",
+      "birthDate": "1905-06-04",
+      "birthPlace": "Une, Cundinamarca, Colombia",
+      "deathDate": "1970-07",
+      "deathPlace": "Bogotá, Cundinamarca, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Esposo de Ricarcinda Romero y padre de Edgar Eliécer (p225): licencia de inhumación, Bogotá, 30-III-1992 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34B-ZQTW-K), que lo escribe 'Eliodoro Morales'. Imagen leída el 26-XII-2026. Una ficha del DAS de 1968 (solo índice, https://www.familysearch.org/ark:/61903/1:1:65WL-FCCB) dice que nació en Une el 4-VI-1905, que estaba casado con Ricarcinda Romero y que era agricultor y ganadero; nombra a la madre, Rosa María Ardila, y del padre solo da el apellido, Morales. Que sea el mismo de la licencia es muy probable: misma esposa y mismo pueblo. Está en el índice del cementerio Jardines del Recuerdo, Bogotá, con fecha 23-VII-1970 (https://www.familysearch.org/ark:/61903/3:1:3QHV-J3D4-121X, imagen leída). Que su padre fuera Isaías Morales (p226) es DEDUCIDO: dos papeles leídos dan a Isaías como esposo de una Rosa María Ardila de Une."
+    },
+    {
+      "id": "p224",
+      "firstName": "Ricarcinda",
+      "lastName": "Romero",
+      "gender": "female",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Esposa de Heliodoro Morales y madre de Edgar Eliécer (p225): licencia de inhumación, Bogotá, 30-III-1992 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34B-ZQTW-K). Imagen leída el 26-XII-2026. Luis Miguel recuerda su nombre de las historias de la familia de su mamá. No se sabe quiénes fueron sus padres."
+    },
+    {
+      "id": "p225",
+      "firstName": "Edgar Eliécer",
+      "lastName": "Morales Romero",
+      "gender": "male",
+      "birthDate": "~1951",
+      "birthPlace": "Une, Cundinamarca, Colombia",
+      "deathDate": "1992-03-30",
+      "deathPlace": "Bogotá, Cundinamarca, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Hijo de Eliodoro Morales y Ricarcinda Romero, natural de Une. Murió en Bogotá el 30-III-1992, a los 41 años. Fuente: licencia de inhumación (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34B-ZQTW-K). Imagen leída el 26-XII-2026. El índice pone Bogotá como lugar de nacimiento; la imagen dice Une. Luis Miguel cuenta que su abuelo Pablo Emilio (p221) tenía un hermano Edgar."
+    },
+    {
+      "id": "p226",
+      "firstName": "Isaías",
+      "lastName": "Morales",
+      "gender": "male",
+      "deathDate": "<1960-10-19",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Esposo de Rosa María Ardila (p227) y padre de José Joaquín (p228): licencias de inhumación, Bogotá, 23-VII-1976 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-FT7N) y 19-X-1960 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C331-THR3). Imágenes leídas el 26-XII-2026. Ya había muerto en octubre de 1960. Que fuera también padre de Heliodoro (p223) es deducido."
+    },
+    {
+      "id": "p227",
+      "firstName": "Rosa María",
+      "lastName": "Ardila",
+      "gender": "female",
+      "birthDate": "~1883",
+      "birthPlace": "Une, Cundinamarca, Colombia",
+      "deathDate": "1960-10-19",
+      "deathPlace": "Bogotá, Cundinamarca, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Hija de Juan Ardila e Isabel Sanabria, natural de Une, viuda de Isaías Morales. Murió en Bogotá el 19-X-1960, a los 77 años. Fuente: licencia de inhumación (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C331-THR3). Imagen leída el 26-XII-2026. Es la madre de José Joaquín (p228). Una ficha del DAS, vista solo en el índice, la nombra como madre de Heliodoro (p223)."
+    },
+    {
+      "id": "p228",
+      "firstName": "José Joaquín",
+      "lastName": "Morales Ardila",
+      "gender": "male",
+      "birthDate": "~1921",
+      "birthPlace": "Une, Cundinamarca, Colombia",
+      "deathDate": "1976-07-23",
+      "deathPlace": "Bogotá, Cundinamarca, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Hijo de Isaías Morales y Rosa María Ardila, natural de Une. Murió en Bogotá el 23-VII-1976, a los 55 años. Fuente: licencia de inhumación (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-FT7N). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "p229",
+      "firstName": "Juan",
+      "lastName": "Ardila",
+      "gender": "male",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Padre de Rosa María Ardila (p227): licencia de inhumación, Bogotá, 19-X-1960 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C331-THR3). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "p230",
+      "firstName": "Isabel",
+      "lastName": "Sanabria",
+      "gender": "female",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Madre de Rosa María Ardila (p227): licencia de inhumación, Bogotá, 19-X-1960 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C331-THR3). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "p231",
+      "firstName": "Pedro Armenjo",
+      "lastName": "Riveros",
+      "gender": "male",
+      "deathDate": "<1980-06-12",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Esposo de Carlina Romero (p232): licencia de inhumación, Bogotá, 12-VI-1980 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-F91L-B). Imagen leída el 26-XII-2026. El papel lo escribe 'Pedro Armenjo Rivero', y a ella 'de Riveros'. Ya había muerto en junio de 1980. Padre de Gloria Estela Riveros (p222) según el testimonio de Luis Miguel, su bisnieto, 26-XII-2026; falta el documento."
+    },
+    {
+      "id": "p232",
+      "firstName": "Carlina",
+      "lastName": "Romero",
+      "gender": "female",
+      "birthDate": "~1898",
+      "birthPlace": "Une, Cundinamarca, Colombia",
+      "deathDate": "1980-06-12",
+      "deathPlace": "Bogotá, Cundinamarca, Colombia",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Hija de Eliécer Romero y Clara Romero, natural de Une, viuda de Pedro Armenjo Riveros. Murió en Bogotá el 12-VI-1980, a los 82 años. Fuente: licencia de inhumación (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-F91L-B). Imagen leída el 26-XII-2026. Que fuera la madre de Gloria Estela (p222) se apoya en el testimonio de Luis Miguel, su bisnieto, 26-XII-2026; falta el documento."
+    },
+    {
+      "id": "p233",
+      "firstName": "Eliécer",
+      "lastName": "Romero",
+      "gender": "male",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Padre de Carlina Romero (p232): licencia de inhumación, Bogotá, 12-VI-1980 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-F91L-B). Imagen leída el 26-XII-2026."
+    },
+    {
+      "id": "p234",
+      "firstName": "Clara",
+      "lastName": "Romero",
+      "gender": "female",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "proven",
+      "certaintyReason": "Primary record image read (FamilySearch)",
+      "notes": "Madre de Carlina Romero (p232): licencia de inhumación, Bogotá, 12-VI-1980 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-F91L-B). Imagen leída el 26-XII-2026. Luis Miguel recuerda a una 'mamá Clara' en las historias de la familia; podría ser ella."
     }
   ],
   "families": [
@@ -9722,19 +9912,55 @@
       "parents": ["p219", "p220"],
       "children": ["p164"],
       "notes": "Domingo Laino + Emigdia Navarro. Emma sale como hija legítima en su bautismo (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7) y en su boda (https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-F97M-R). La boda de ellos no se ha encontrado."
+    },
+    {
+      "id": "f208",
+      "parents": ["p221", "p222"],
+      "children": ["p206"],
+      "notes": "Pablo Emilio Morales Romero + Gloria Estela Riveros. Lo cuenta Luis Miguel, su nieto, 26-XII-2026; falta el documento. Según la familia, eran primos."
+    },
+    {
+      "id": "f209",
+      "parents": ["p223", "p224"],
+      "children": ["p221", "p225"],
+      "notes": "Heliodoro Morales Ardila + Ricarcinda Romero. La licencia de inhumación de Edgar Eliécer (Bogotá, 30-III-1992, https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34B-ZQTW-K) los nombra como sus padres. Pablo Emilio (p221) es muy probable hijo de ellos, sin documento que lo diga."
+    },
+    {
+      "id": "f210",
+      "parents": ["p226", "p227"],
+      "children": ["p223", "p228"],
+      "notes": "Isaías Morales + Rosa María Ardila. La licencia de inhumación de José Joaquín (Bogotá, 23-VII-1976, https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-FT7N) los nombra como sus padres. Heliodoro (p223) se une por deducción: su ficha del DAS nombra a la madre, Rosa María Ardila, y del padre solo da el apellido."
+    },
+    {
+      "id": "f211",
+      "parents": ["p229", "p230"],
+      "children": ["p227"],
+      "notes": "Juan Ardila + Isabel Sanabria. Fuente: licencia de inhumación de Rosa María Ardila, Bogotá, 19-X-1960 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C331-THR3)."
+    },
+    {
+      "id": "f212",
+      "parents": ["p231", "p232"],
+      "children": ["p222"],
+      "notes": "Pedro Armenjo Riveros + Carlina Romero. Que eran esposos lo dice la licencia de inhumación de ella (Bogotá, 12-VI-1980, https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-F91L-B). Gloria Estela (p222) es hija de ellos según el testimonio de Luis Miguel, 26-XII-2026; falta el documento."
+    },
+    {
+      "id": "f213",
+      "parents": ["p233", "p234"],
+      "children": ["p232"],
+      "notes": "Eliécer Romero + Clara Romero. Fuente: licencia de inhumación de Carlina Romero, Bogotá, 12-VI-1980 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-F91L-B)."
     }
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 59,
+    "version": 60,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
-        "proven": 199,
-        "circumstantial": 297,
+        "proven": 211,
+        "circumstantial": 299,
         "hypothetical": 62
       },
-      "version": 59
+      "version": 60
     }
   }
 }

@@ -27,6 +27,23 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 60,
+    date: "2026-12-26",
+    title: "La rama de la mamá: los Morales, Romero y Riveros de Une",
+    type: "descubrimiento",
+    persons: 572,
+    families: 169,
+    source:
+      "Testimonio de Luis Miguel · Licencias de inhumación de Bogotá (1960 a 1992), en FamilySearch",
+    highlights: [
+      "Entran los abuelos maternos de Luis Miguel, Pablo Emilio Morales Romero y Gloria Estela Riveros. Los nombra él, y falta el documento.",
+      "Pablo Emilio era, muy probablemente, hijo de Heliodoro Morales Ardila y Ricarcinda Romero, de Une, Cundinamarca. Ningún documento leído lo dice.",
+      "Gloria Estela era hija de Pedro Armenjo Riveros y Carlina Romero, según la familia. Que ellos dos eran esposos sí está en un documento leído.",
+      "Más arriba hay documentos leídos para los padres de Carlina, Eliécer y Clara Romero, y para los de Rosa María Ardila, Juan Ardila e Isabel Sanabria.",
+      "Cada unión sin documento dice ahora por qué está: la cuenta la familia, es muy probable o se deduce de otros papeles.",
+    ],
+  },
+  {
     version: 59,
     date: "2026-12-26",
     title: "Emilio Caamaño Castro y Emma Laino, con documentos leídos",

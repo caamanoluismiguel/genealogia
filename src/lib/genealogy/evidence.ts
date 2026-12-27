@@ -77,12 +77,29 @@ export function machineRead(familyId: string | undefined, childId?: string) {
   return linkValue(familyId, childId) === "Solo transcripción automática";
 }
 
-/** The family tells it and no document read so far shows it. */
-export function familyTold(familyId: string | undefined, childId?: string) {
-  return linkValue(familyId, childId) === "Dicho por la familia";
-}
+/** Links with no document that still have a stated reason: what the site says of each. */
+const UNDOCUMENTED = {
+  "Dicho por la familia": {
+    label: "Dicho por la familia, falta el documento",
+    reason: "lo cuenta la familia",
+  },
+  "Muy probable": {
+    label: "Muy probable, falta el documento",
+    reason: "es muy probable",
+  },
+  Deducido: {
+    label: "Deducido de otros papeles, falta el documento",
+    reason: "se deduce de otros papeles",
+  },
+} as const;
 
-export const TOLD_LABEL = "Dicho por la familia, falta el documento";
+/** Why the link is there when no document read so far shows it. */
+export function undocumented(familyId: string | undefined, childId?: string) {
+  const v = linkValue(familyId, childId);
+  return v && v in UNDOCUMENTED
+    ? UNDOCUMENTED[v as keyof typeof UNDOCUMENTED]
+    : undefined;
+}
 
 export function linkLevel(
   familyId: string | undefined,
@@ -90,7 +107,7 @@ export function linkLevel(
 ): LinkLevel {
   const v = linkValue(familyId, childId);
   if (v === "Documento leído en la imagen") return "leido";
-  if (!v || v === "Sin documento" || v === "Dicho por la familia") return "sin";
+  if (!v || v === "Sin documento" || v in UNDOCUMENTED) return "sin";
   return "indirecto";
 }
 

@@ -1,6 +1,6 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 59,
+ "arbol": 60,
  "documentos": [
   {
    "id": "D001",
@@ -3843,6 +3843,83 @@
    ]
   },
   {
+   "id": "D167",
+   "titulo": "Licencia de inhumación de Rosa María Ardila",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1960-10-19",
+   "escrita": "19-X-1960",
+   "anio": 1960,
+   "lugar": "Bogotá",
+   "archivo": "Bogotá, en FamilySearch",
+   "ref": "Licencias de inhumación de Bogotá",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Rosa María Ardila, de Une, viuda de Isaías Morales, muerta en Bogotá a los 77 años, hija de Juan Ardila e Isabel Sanabria.",
+   "prueba": "Quiénes fueron los padres de Rosa María y con quién se casó.",
+   "cuidado": "No nombra a sus hijos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C331-THR3"
+   ],
+   "personas": [
+    "p227",
+    "p226",
+    "p229",
+    "p230"
+   ]
+  },
+  {
+   "id": "D168",
+   "titulo": "Ficha de Heliodoro Morales Ardila en el DAS",
+   "tipo": "Ficha del DAS",
+   "grupo": "otros",
+   "orden": "1968",
+   "escrita": "1968",
+   "anio": 1968,
+   "lugar": "Colombia",
+   "archivo": "Departamento Administrativo de Seguridad (DAS), en FamilySearch, índice",
+   "ref": "Fichas del DAS",
+   "lectura": "Solo índice",
+   "leido": "2026-12-26",
+   "confianza": "Media: solo se vio la ficha del índice",
+   "texto": "Resumen: nacido en Une el 4-VI-1905, casado con Ricarcinda Romero, agricultor y ganadero. Madre: Rosa María Ardila. Del padre solo sale el apellido, Morales.",
+   "prueba": "Cuándo y dónde nació Heliodoro, y cómo se llamaba su madre.",
+   "cuidado": "La imagen no está disponible. No dice el nombre del padre.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/1:1:65WL-FCCB"
+   ],
+   "personas": [
+    "p223",
+    "p224",
+    "p227"
+   ]
+  },
+  {
+   "id": "D169",
+   "titulo": "Heliodoro Morales Ardila en el índice de Jardines del Recuerdo",
+   "tipo": "Índice de cementerio",
+   "grupo": "morir",
+   "orden": "1970-07-23",
+   "escrita": "23-VII-1970",
+   "anio": 1970,
+   "lugar": "Bogotá",
+   "archivo": "Cementerio Jardines del Recuerdo, Bogotá, en FamilySearch",
+   "ref": "Índice del cementerio, manuscrito",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Heliodoro Morales Ardila, 23-VII-1970.",
+   "prueba": "Que un Heliodoro Morales Ardila fue enterrado en Bogotá en julio de 1970.",
+   "cuidado": "No dice de dónde era ni quiénes eran sus padres. No aclara si la fecha es la de la muerte o la del entierro.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QHV-J3D4-121X"
+   ],
+   "personas": [
+    "p223"
+   ]
+  },
+  {
    "id": "D157",
    "titulo": "Permiso de inhumación de Benjamín Caamaño Castro",
    "tipo": "Permiso de inhumación",
@@ -3892,6 +3969,32 @@
    ]
   },
   {
+   "id": "D170",
+   "titulo": "Licencia de inhumación de José Joaquín Morales Ardila",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1976-07-23",
+   "escrita": "23-VII-1976",
+   "anio": 1976,
+   "lugar": "Bogotá",
+   "archivo": "Bogotá, en FamilySearch",
+   "ref": "Licencias de inhumación de Bogotá",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: José Joaquín Morales Ardila, de Une, muerto en Bogotá a los 55 años, hijo de Isaías Morales y Rosa María Ardila.",
+   "prueba": "Que Isaías Morales y Rosa María Ardila tuvieron hijos de apellido Morales Ardila.",
+   "cuidado": "No nombra a Heliodoro.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-FT7N"
+   ],
+   "personas": [
+    "p228",
+    "p226",
+    "p227"
+   ]
+  },
+  {
    "id": "D165",
    "titulo": "Licencia de inhumación de Emma Laino, viuda de Caamaño",
    "tipo": "Licencia de inhumación",
@@ -3919,6 +4022,33 @@
    ]
   },
   {
+   "id": "D171",
+   "titulo": "Licencia de inhumación de Carlina Romero, viuda de Riveros",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1980-06-12",
+   "escrita": "12-VI-1980",
+   "anio": 1980,
+   "lugar": "Bogotá",
+   "archivo": "Bogotá, en FamilySearch",
+   "ref": "Licencias de inhumación de Bogotá",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Carlina Romero de Riveros, de Une, viuda de Pedro Armenjo Rivero, muerta en Bogotá a los 82 años, hija de Eliécer Romero y Clara Romero.",
+   "prueba": "Quiénes fueron los padres de Carlina y con quién se casó.",
+   "cuidado": "No nombra a sus hijos: que Gloria Estela fuera hija suya lo cuenta la familia. El apellido del esposo sale Rivero, y el de ella, de Riveros.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37R-F91L-B"
+   ],
+   "personas": [
+    "p232",
+    "p231",
+    "p233",
+    "p234"
+   ]
+  },
+  {
    "id": "D158",
    "titulo": "Permiso de inhumación de Camilo Caamaño Castro",
    "tipo": "Permiso de inhumación",
@@ -3939,6 +4069,32 @@
    ],
    "personas": [
     "p162"
+   ]
+  },
+  {
+   "id": "D172",
+   "titulo": "Licencia de inhumación de Edgar Eliécer Morales Romero",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1992-03-30",
+   "escrita": "30-III-1992",
+   "anio": 1992,
+   "lugar": "Bogotá",
+   "archivo": "Bogotá, en FamilySearch",
+   "ref": "Licencias de inhumación de Bogotá",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Edgar Eliécer Morales Romero, natural de Une, muerto en Bogotá a los 41 años, hijo de Eliodoro Morales y Ricarcinda Romero.",
+   "prueba": "Que Heliodoro y Ricarcinda eran de una familia de Une y tuvieron un hijo Edgar.",
+   "cuidado": "No nombra a Pablo Emilio. El índice pone Bogotá como lugar de nacimiento; la imagen dice Une.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C34B-ZQTW-K"
+   ],
+   "personas": [
+    "p225",
+    "p223",
+    "p224"
    ]
   },
   {
@@ -4141,16 +4297,18 @@
   },
   {
    "id": "P08",
-   "pregunta": "¿Quiénes son los padres y abuelos de la rama Morales Riveros?",
+   "pregunta": "¿Qué documento une a María Cristina con Pablo Emilio Morales y Gloria Estela Riveros?",
    "personas": [
-    "p206"
+    "p206",
+    "p221",
+    "p222"
    ],
-   "sabe": "Toda esta rama está vacía en el árbol.",
-   "papel": "Registro civil.",
+   "sabe": "Luis Miguel cuenta que los padres de su mamá fueron Pablo Emilio Morales Romero y Gloria Estela Riveros. Ningún documento leído lo dice todavía.",
+   "papel": "El registro civil de nacimiento de María Cristina, que lo pide ella, o la partida de matrimonio de sus padres.",
    "donde": "La familia.",
    "estado": "Preguntado a la familia.",
-   "falta": "padres",
-   "de": "p206"
+   "falta": "lazo",
+   "de": "p221"
   },
   {
    "id": "P09",
@@ -4212,6 +4370,63 @@
    "papel": "La partida de entierro o el testamento.",
    "donde": "Ferrol, y el fondo Familia Caamaño.",
    "estado": "Sin empezar. No toca la línea de Rioviejo."
+  },
+  {
+   "id": "P14",
+   "pregunta": "¿Fue Pablo Emilio hijo de Heliodoro Morales y Ricarcinda Romero?",
+   "personas": [
+    "p221",
+    "p223",
+    "p224"
+   ],
+   "sabe": "Es muy probable. Coinciden Une, el apellido Romero, un hermano Edgar y el nombre de Ricarcinda, que la familia recordaba antes de ver los papeles. Ningún documento lo dice.",
+   "docs": [
+    "D172",
+    "D168"
+   ],
+   "papel": "Su bautismo o su partida de matrimonio, que suele nombrar a los padres de los dos.",
+   "donde": "La parroquia de Une y la familia.",
+   "estado": "Sin empezar.",
+   "falta": "lazo",
+   "de": "p223"
+  },
+  {
+   "id": "P15",
+   "pregunta": "¿Qué documento une a Gloria Estela con Pedro Armenjo Riveros y Carlina Romero?",
+   "personas": [
+    "p222",
+    "p231",
+    "p232"
+   ],
+   "sabe": "Luis Miguel cuenta que Pedro Armenjo Riveros era el padre de su abuela. Que él y Carlina eran esposos sí está en un documento leído, que no nombra a sus hijos.",
+   "docs": [
+    "D171"
+   ],
+   "papel": "Su bautismo o su partida de matrimonio con Pablo Emilio.",
+   "donde": "La parroquia de Une y la familia.",
+   "estado": "Preguntado a la familia.",
+   "falta": "lazo",
+   "de": "p231"
+  },
+  {
+   "id": "P16",
+   "pregunta": "¿Fue Heliodoro hijo de Isaías Morales y Rosa María Ardila?",
+   "personas": [
+    "p223",
+    "p226",
+    "p227"
+   ],
+   "sabe": "Se deduce de otros papeles. Una ficha de Heliodoro nombra a su madre, Rosa María Ardila, y del padre solo da el apellido. Otros dos papeles dan a Isaías Morales como esposo de una Rosa María Ardila de Une.",
+   "docs": [
+    "D168",
+    "D167",
+    "D170"
+   ],
+   "papel": "Su bautismo, hacia 1905.",
+   "donde": "La parroquia de Une.",
+   "estado": "Sin empezar.",
+   "falta": "lazo",
+   "de": "p226"
   }
  ],
  "respaldo": {
@@ -4633,7 +4848,21 @@
   "p218": "Documento leído en la imagen",
   "p039": "Documento leído en la imagen",
   "p219": "Documento leído en la imagen",
-  "p220": "Documento leído en la imagen"
+  "p220": "Documento leído en la imagen",
+  "p223": "Documento leído en la imagen",
+  "p224": "Documento leído en la imagen",
+  "p225": "Documento leído en la imagen",
+  "p226": "Documento leído en la imagen",
+  "p227": "Documento leído en la imagen",
+  "p228": "Documento leído en la imagen",
+  "p229": "Documento leído en la imagen",
+  "p230": "Documento leído en la imagen",
+  "p231": "Documento leído en la imagen",
+  "p232": "Documento leído en la imagen",
+  "p233": "Documento leído en la imagen",
+  "p234": "Documento leído en la imagen",
+  "p221": "Dato de familia, sin documento",
+  "p222": "Dato de familia, sin documento"
  },
  "lazos": {
   "f001": "Sin documento",
@@ -4798,7 +5027,13 @@
   "f204": "Documento leído en la imagen",
   "f205": "Documento leído en la imagen",
   "f206": "Documento leído en la imagen",
-  "f207": "Documento leído en la imagen"
+  "f207": "Documento leído en la imagen",
+  "f208": "Solo índice",
+  "f209": "Documento leído en la imagen",
+  "f210": "Documento leído en la imagen",
+  "f211": "Documento leído en la imagen",
+  "f212": "Documento leído en la imagen",
+  "f213": "Documento leído en la imagen"
  },
  "lazosHijo": {
   "p010": "Sin documento",
@@ -4822,6 +5057,10 @@
   "p042": "Sin documento",
   "p038": "Solo índice",
   "p043": "Solo índice",
-  "p170": "Solo índice"
+  "p170": "Solo índice",
+  "p206": "Dicho por la familia",
+  "p222": "Dicho por la familia",
+  "p221": "Muy probable",
+  "p223": "Deducido"
  }
 }

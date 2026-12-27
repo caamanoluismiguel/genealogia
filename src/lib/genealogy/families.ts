@@ -73,6 +73,9 @@ const BRANCHES: [anchor: string, title: string][] = [
   ["p045", "Brígida Caamaño Rangel"],
 ];
 const MAIN_REST = "Manuel E., Trinidad y sus hijos";
+/** Joined by marriage: nobody up their line is Manuel E. or Trinidad. */
+const MAIN_WIVES = "Las familias de las esposas";
+const MAIN_HEADS = [MAIN_ANCHOR, "fs022"];
 
 export interface FanLine {
   /** Person the fan opens from. */
@@ -197,9 +200,12 @@ export function buildFanCatalogue(index: PersonIndex): FanCatalogue {
           id,
           ...buildAncestry(id, index).slots.map((s) => s.personId),
         ]);
-        return BRANCHES.find(([anchor]) => up.has(anchor))?.[1] ?? MAIN_REST;
+        return (
+          BRANCHES.find(([anchor]) => up.has(anchor))?.[1] ??
+          (MAIN_HEADS.some((head) => up.has(head)) ? MAIN_REST : MAIN_WIVES)
+        );
       };
-      for (const title of [...BRANCHES.map((b) => b[1]), MAIN_REST])
+      for (const title of [...BRANCHES.map((b) => b[1]), MAIN_REST, MAIN_WIVES])
         families.push({
           key: `${MAIN_ANCHOR}-${families.length + 1}`,
           zone: "linea",

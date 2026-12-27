@@ -10,9 +10,9 @@ import {
   QUESTIONS,
   TREE_VERSION,
   docDate,
-  familyTold,
   linkLevel,
   machineRead,
+  undocumented,
   publicDates,
 } from "./evidence";
 
@@ -122,11 +122,15 @@ describe("evidence", () => {
     expect(ids.sort()).toEqual(["fs074", "p019", "p046"]);
   });
 
-  it("never counts what the family tells as a document read", () => {
+  it("never counts what the family tells, or what is worked out, as a document read", () => {
     const ids = [...index.persons.keys()].filter((id) =>
-      familyTold(index.childIn.get(id), id),
+      undocumented(index.childIn.get(id), id),
     );
-    expect(ids).toEqual(["p024"]);
+    expect(ids.sort()).toEqual(["p024", "p206", "p221", "p222", "p223"]);
+    for (const id of ids)
+      expect(linkLevel(index.childIn.get(id), id)).toBe("sin");
+    for (const id of ["p225", "p227", "p228", "p232"])
+      expect(linkLevel(index.childIn.get(id), id)).toBe("leido");
     expect(linkLevel(index.childIn.get("p024"), "p024")).toBe("sin");
     expect(linkLevel(index.childIn.get("p210"), "p210")).toBe("leido");
     expect(linkLevel(index.childIn.get("p211"), "p211")).toBe("leido");

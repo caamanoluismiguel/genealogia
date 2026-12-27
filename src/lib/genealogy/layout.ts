@@ -113,9 +113,10 @@ export function computeTreeLayout(
   /**
    * Everyone in a root couple's descent who married into another tree, from the
    * top down. Follows the only child with a family of their own; brothers and
-   * sisters without one do not stop the walk.
+   * sisters without one do not stop the walk. `fork` is where it stopped
+   * because several children have families: that tree draws all of them.
    */
-  function marriedInto(rootId: string): string[] {
+  function marriedInto(rootId: string): { found: string[]; fork?: string } {
     const found: string[] = [];
     const seen = new Set<string>();
     let currentId: string | undefined = rootId;
@@ -128,10 +129,21 @@ export function computeTreeLayout(
             index.childIn.get(id) === family.id &&
             getFamilyAsParent(id) !== undefined,
         ) ?? [];
-      currentId = next.length === 1 ? next[0] : undefined;
+      if (next.length > 1) return { found, fork: currentId };
+      currentId = next[0];
       if (currentId && partnerWithParents(currentId)) found.push(currentId);
     }
-    return found;
+    return { found };
+  }
+
+  /** Everyone below a person, through every family on record. */
+  function descendantsOf(personId: string, into: Set<string>): void {
+    for (const familyId of index.parentOf.get(personId) ?? [])
+      for (const childId of index.families.get(familyId)?.children ?? [])
+        if (!into.has(childId)) {
+          into.add(childId);
+          descendantsOf(childId, into);
+        }
   }
 
   /** The free x in a row closest to the wanted one. */
@@ -161,7 +173,7 @@ export function computeTreeLayout(
   function placeParentsAbove(childId: string): void {
     const child = nodeMap.get(childId);
     const family = index.families.get(index.childIn.get(childId) ?? "");
-    if (!child || !family || child.generation === 0) return;
+    if (!child || !family) return;
     const parentIds = family.parents.filter(
       (id) => index.persons.has(id) && !placed.has(id),
     );
@@ -379,13 +391,19 @@ export function computeTreeLayout(
   const inLaws = new Set<string>();
   const inLawByRoot = new Map<string, string>();
   const marriages = new Map(rootIds.map((id) => [id, marriedInto(id)]));
-  const onALine = new Set([...marriages.values()].flat());
+  const onALine = new Set([...marriages.values()].flatMap((m) => m.found));
+  const inATree = new Set<string>();
+  for (const { fork } of marriages.values())
+    if (fork) descendantsOf(fork, inATree);
   for (const rootId of rootIds) {
     const inLawId = findInLaw(rootId);
     // Whoever married into a branching tree hangs from it, with all their line.
     const anchorId = marriages
       .get(rootId)!
-      .filter((id) => !onALine.has(partnerWithParents(id)!))
+      .found.filter((id) => {
+        const partnerId = partnerWithParents(id)!;
+        return !onALine.has(partnerId) || inATree.has(partnerId);
+      })
       .at(-1);
     if (partnerWithParents(rootId)) deferred.add(rootId);
     else if (anchorId) {
@@ -421,6 +439,14 @@ export function computeTreeLayout(
     layoutPerson(rootId, 0);
     cursorX += FAMILY_GAP;
   }
+
+  // A line that goes further back than its tree starts above the first row.
+  const top = Math.min(0, ...nodes.map((node) => node.generation));
+  if (top < 0)
+    for (const node of nodes) {
+      node.generation -= top;
+      node.y -= top * GENERATION_GAP;
+    }
 
   // Compute overall dimensions
   let maxX = 0;

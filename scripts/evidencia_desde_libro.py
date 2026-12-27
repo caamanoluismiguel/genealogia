@@ -86,11 +86,11 @@ SABE = {
     "5": ("Era natural y vecina de El Banco. Es muy probable que antes de Manuel tuviera a Rudesinda con Pedro Pablo Rangel.", ["D087", "D104"]),
     "6": ("Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. El expediente matrimonial de los dos, de 1912, no la nombra. Ningún documento leído la une a ellos todavía.", ["D144", "D161"]),
     "7": ("El lazo se apoya en el segundo apellido y en la boda de Néstor con Expectación Garizábal. Es el eslabón más débil de la línea.", ["D144"]),
-    "8": ("Toda esta rama está vacía en el árbol.", []),
+    "8": ("Luis Miguel cuenta que los padres de su mamá fueron Pablo Emilio Morales Romero y Gloria Estela Riveros. Ningún documento leído lo dice todavía.", []),
     "9": ("Sus padres fueron Antonino Castro y Emilia Erazo, ya difuntos en 1889.", ["D127"]),
 }
 # A qué persona le falta qué: «padres» marca un hueco en el abanico; «lazo», una unión sin documento.
-HUECO = {"1": ("padres", "col003"), "5": ("padres", "p007"), "6": ("lazo", "p210"), "8": ("padres", "p206"), "7": ("lazo", "p023")}
+HUECO = {"1": ("padres", "col003"), "5": ("padres", "p007"), "6": ("lazo", "p210"), "8": ("lazo", "p221"), "7": ("lazo", "p023")}
 hip = {h["Id"]: h for h in hoja("Hipótesis y conflictos")}
 PISTAS = {"1": ["H01", "H02", "H03", "H04"], "3": ["H05"]}
 
@@ -140,6 +140,8 @@ for f in arbol["families"]:
         lazos_hijo[h] = "Sin documento" if h in SUPUESTOS else indirecto[0] if indirecto else "Solo índice" if propio == "Solo índice" else "Sin documento"
 # Los padres de María Expectación: testimonio de Luis Miguel, sin documento que la nombre.
 lazos_hijo["p024"] = "Dicho por la familia"
+# La rama de María Cristina, de Une: testimonio de Luis Miguel, y dos uniones que ningún documento dice.
+lazos_hijo.update({"p206": "Dicho por la familia", "p222": "Dicho por la familia", "p221": "Muy probable", "p223": "Deducido"})
 
 salida = {"fuente": Path(sys.argv[1]).stem, "arbol": arbol["meta"]["version"], "documentos": documentos,
           "preguntas": preguntas, "respaldo": respaldo, "lazos": lazos, "lazosHijo": lazos_hijo}

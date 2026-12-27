@@ -117,6 +117,49 @@ describe("computeTreeLayout", () => {
     expect(row("s1")).toBe(row("wife"));
   });
 
+  it("draws a wife's line that goes back further than her husband's tree", () => {
+    const { layout, row, hasLine } = draw([
+      [
+        ["a1", "a2"],
+        ["b1", "b2"],
+      ],
+      [["b1", "x1"], ["c1"]],
+      [
+        ["b2", "x2"],
+        ["husband", "c2"],
+      ],
+      [["m1", "m2"], ["x2"]],
+      [["husband", "wife"], ["me"]],
+      [["father", "mother"], ["wife"]],
+      [
+        ["k1", "k2"],
+        ["father", "s1"],
+      ],
+      [["n1", "n2"], ["mother"]],
+      [
+        ["g1", "g2"],
+        ["k2", "s2"],
+      ],
+      [["h1", "h2"], ["g2"]],
+      [["i1", "i2"], ["h2"]],
+    ]);
+    for (const [from, to] of [
+      ["husband", "me"],
+      ["m1", "x2"],
+      ["father", "wife"],
+      ["k1", "father"],
+      ["n1", "mother"],
+      ["g1", "k2"],
+      ["h1", "g2"],
+      ["i1", "h2"],
+    ])
+      expect(hasLine(from, to)).toBe(true);
+    expect(row("wife")).toBe(row("husband"));
+    expect(row("father")).toBe(row("wife")! - 1);
+    expect(Math.min(...layout.nodes.map((n) => n.generation))).toBe(0);
+    expect(Math.min(...layout.nodes.map((n) => n.y))).toBe(0);
+  });
+
   it("never draws two people on top of each other", () => {
     const { layout } = draw([
       [

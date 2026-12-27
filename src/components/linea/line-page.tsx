@@ -13,12 +13,11 @@ import {
 } from "@/lib/genealogy/ancestry";
 import {
   docsForPair,
-  familyTold,
   linkLevel,
   mayBeAlive,
   publicDates,
   QUESTIONS,
-  TOLD_LABEL,
+  undocumented,
 } from "@/lib/genealogy/evidence";
 import {
   candidatesFor,
@@ -74,23 +73,24 @@ export function LinePage() {
   const selected = ancestry.slots.find((s) => s.key === selectedKey) ?? null;
   const gaps = ancestry.slots.filter((s) => s.kind === "gap");
   const slotOf = (id: string) => ancestry.slots.find((s) => s.personId === id);
-  /** The step on the way down to the root that only the family tells, if there is one. */
-  const toldBelow = (slot: AncestorSlot) => {
+  /** Steps on the way down to the root that no document shows, nearest first. */
+  const weakBelow = (slot: AncestorSlot) => {
+    const steps: AncestorSlot[] = [];
     for (let s = slotOf(slot.childId); s; s = slotOf(s.childId))
-      if (familyTold(s.familyId, s.childId)) return s;
-    return undefined;
+      if (undocumented(s.familyId, s.childId)) steps.push(s);
+    return steps;
   };
-  // Couples only the family tells, with documented people above them.
+  // Couples joined without a document, when there are people above them.
   const hinges = new Map<string, AncestorSlot[]>();
   for (const s of ancestry.slots) {
-    const t = s.kind === "person" && !s.possible && toldBelow(s);
-    if (!t) continue;
-    hinges.set(
-      t.childId,
-      ancestry.slots.filter(
-        (x) => x.childId === t.childId && x.kind === "person",
-      ),
-    );
+    if (s.kind !== "person" || s.possible) continue;
+    for (const t of weakBelow(s).reverse())
+      hinges.set(
+        t.childId,
+        ancestry.slots.filter(
+          (x) => x.childId === t.childId && x.kind === "person",
+        ),
+      );
   }
 
   const names = useMemo(
@@ -274,16 +274,24 @@ export function LinePage() {
         />
       </div>
 
-      {[...hinges].map(([childId, couple]) => (
-        <p
-          key={childId}
-          className="mt-3 max-w-prose text-base leading-relaxed text-slate-800"
-        >
-          Que {couple.map((s) => names[s.personId!]).join(" y ")} fueran los
-          padres de {names[childId]} lo cuenta la familia y falta el documento.
-          Lo que va por encima de ellos depende de eso.
-        </p>
-      ))}
+      {hinges.size > 0 && (
+        <div className="mt-3 max-w-prose text-base leading-relaxed text-slate-800">
+          <p>
+            {hinges.size === 1
+              ? "A esta unión le falta el documento, y lo que va por encima depende de ella:"
+              : "A estas uniones les falta el documento, y lo que va por encima depende de ellas:"}
+          </p>
+          <ul className="mt-1 list-disc space-y-1 pl-5">
+            {[...hinges].map(([childId, couple]) => (
+              <li key={childId}>
+                Que {couple.map((s) => names[s.personId!]).join(" y ")} fueran
+                los padres de {names[childId]}{" "}
+                {undocumented(couple[0].familyId, childId)!.reason}.
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       <dl className="mt-3 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-4">
         {ancestry.counts.map((c) => (
@@ -313,7 +321,7 @@ export function LinePage() {
         {selected && (
           <SlotPanel
             slot={selected}
-            hinge={toldBelow(selected)}
+            hinges={weakBelow(selected)}
             persons={index.persons}
             names={names}
             onRoot={chooseRoot}
@@ -378,7 +386,7 @@ export function SlotPanel({
   onRoot,
   maybe = null,
   onTry,
-  hinge,
+  hinges = [],
 }: {
   slot: AncestorSlot;
   persons: Map<string, Person>;
@@ -387,8 +395,8 @@ export function SlotPanel({
   /** Unproved link being tried on this line. */
   maybe?: Connection | null;
   onTry?: (c: Connection) => void;
-  /** Step below this one that only the family tells. */
-  hinge?: AncestorSlot;
+  /** Steps below this one that no document shows. */
+  hinges?: AncestorSlot[];
 }) {
   const child = persons.get(slot.childId)!;
   const boxClass =
@@ -507,12 +515,12 @@ export function SlotPanel({
   const person = persons.get(slot.personId!)!;
   const level = linkLevel(slot.familyId, slot.childId);
   const docs = docsForPair(person.id, child.id);
-  const told = familyTold(slot.familyId, slot.childId);
+  const noDoc = undocumented(slot.familyId, slot.childId);
   const weak = QUESTIONS.find(
     (x) =>
       x.falta === "lazo" &&
       (x.de === person.id ||
-        (told &&
+        (noDoc &&
           x.personas?.includes(person.id) &&
           x.personas.includes(child.id))),
   );
@@ -528,7 +536,7 @@ export function SlotPanel({
         {fullName(person)}
       </h2>
       <div className="mt-2 text-base leading-relaxed text-slate-800">
-        {told && <p className="font-semibold text-slate-950">{TOLD_LABEL}</p>}
+        {noDoc && <p className="font-semibold text-slate-950">{noDoc.label}</p>}
         {docs.length > 0 && level !== "sin" ? (
           <>
             <p>
@@ -552,15 +560,16 @@ export function SlotPanel({
             un libro. El original no se ha leído.
           </p>
         )}
-        {hinge && (
-          <p className="mt-3">
-            Que {names[hinge.personId!]} fuera{" "}
-            {persons.get(hinge.personId!)!.gender === "female"
+        {hinges.map((h) => (
+          <p key={h.key} className="mt-3">
+            Que {names[h.personId!]} fuera{" "}
+            {persons.get(h.personId!)!.gender === "female"
               ? "la madre"
               : "el padre"}{" "}
-            de {names[hinge.childId]} lo cuenta la familia y falta el documento.
+            de {names[h.childId]} {undocumented(h.familyId, h.childId)!.reason},
+            y falta el documento.
           </p>
-        )}
+        ))}
       </div>
       <div className="mt-4 flex flex-wrap gap-2">
         <Link href={`/person/${person.id}`} className={buttonClass}>

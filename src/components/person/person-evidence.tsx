@@ -8,11 +8,10 @@ import {
   backingFor,
   docDate,
   docsFor,
-  familyTold,
   linkLevel,
   machineRead,
   questionsFor,
-  TOLD_LABEL,
+  undocumented,
   type LinkLevel,
 } from "@/lib/genealogy/evidence";
 import type { PersonIndex } from "@/lib/genealogy/types";
@@ -40,14 +39,14 @@ export function PersonEvidence({
   if (!backing && docs.length === 0 && questions.length === 0) return null;
   const female = person.gender === "female";
   const byMachine = machineRead(familyId, personId);
-  const told = familyTold(familyId, personId);
+  const noDoc = undocumented(familyId, personId);
   const parentLink = byMachine
     ? "Una máquina leyó el documento que lo une a sus padres y nadie lo ha confirmado."
     : PARENT_LINK[linkLevel(familyId, personId)];
 
   return (
     <section className="mt-6">
-      {(backing || told) && (
+      {(backing || noDoc) && (
         <dl className="grid gap-4 rounded-xl border border-slate-300 bg-white px-5 py-4 text-base text-slate-800 sm:grid-cols-2">
           {backing && (
             <div>
@@ -72,7 +71,7 @@ export function PersonEvidence({
                     indirecto: byMachine
                       ? "Solo transcripción automática"
                       : "Con índice, catálogo o libro",
-                    sin: told ? TOLD_LABEL : "Sin documento",
+                    sin: noDoc?.label ?? "Sin documento",
                   }[linkLevel(familyId, personId)]}
             </dd>
             {familyId && (

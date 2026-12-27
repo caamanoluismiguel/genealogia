@@ -802,3 +802,18 @@ _End of Session 2026-12-26 (q)._
 - 558 persons, 163 families, 164 documents. The workbook has none of v54 to v59 yet.
 
 _End of Session 2026-12-26 (r)._
+
+---
+
+## Section: Session 2026-12-26 (s): the mother's branch, Morales, Romero and Riveros of Une (v60)
+
+- **Family testimony** (Luis Miguel, 26-XII-2026): his mother's parents were Pablo Emilio Morales Romero (**p221**) and Gloria Estela Riveros (**p222**), who were cousins; her father was Pedro Armenjo Riveros (**p231**). No document read shows any of the three links.
+- **Read in image** (burial licences, Bogotá): Edgar Eliécer Morales Romero, 1992 (**D172**), son of Eliodoro Morales (**p223**) and Ricarcinda Romero (**p224**); José Joaquín Morales Ardila, 1976 (**D170**), son of Isaías Morales (**p226**) and Rosa María Ardila (**p227**); Rosa María Ardila, 1960 (**D167**), daughter of Juan Ardila (**p229**) and Isabel Sanabria (**p230**); Carlina Romero, 1980 (**D171**), widow of Pedro Armenjo Riveros, daughter of Eliécer Romero (**p233**) and Clara Romero (**p234**). Cemetery index of Heliodoro, 1970 (**D169**). Index only: Heliodoro's 1968 card (**D168**).
+- **Very likely, no document:** Pablo Emilio as son of Heliodoro and Ricarcinda. **Deduced:** Heliodoro as son of Isaías. Both are marked so on the site.
+- **Not linked:** Ricarcinda and Carlina as sisters (it would explain the cousins, but it is only an idea); Carmen Lucía Romero de Ardila (1992, read), whose parents have the same names as Carlina's. The other brothers named by the family have no document and may be alive.
+- `evidencia.json` has two new link values, "Muy probable" and "Deducido". Like "Dicho por la familia", they count as undocumented; `undocumented()` in `evidence.ts` gives the label and the reason.
+- 572 persons, 169 families, 170 documents, 16 questions. The workbook has none of v54 to v60 yet.
+
+_End of Session 2026-12-26 (s)._
+
+**Tree drawing (same night):** the line of a wife that goes back further than her husband's tree now hangs above her (`layout.ts`), and the first row moves up when needed. Compared with the previous code on the full tree and 15 filters: no couple lost its line, and without the new branch the drawing is the same.
