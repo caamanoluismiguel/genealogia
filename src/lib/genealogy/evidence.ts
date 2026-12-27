@@ -77,13 +77,20 @@ export function machineRead(familyId: string | undefined, childId?: string) {
   return linkValue(familyId, childId) === "Solo transcripción automática";
 }
 
+/** The family tells it and no document read so far shows it. */
+export function familyTold(familyId: string | undefined, childId?: string) {
+  return linkValue(familyId, childId) === "Dicho por la familia";
+}
+
+export const TOLD_LABEL = "Dicho por la familia, falta el documento";
+
 export function linkLevel(
   familyId: string | undefined,
   childId?: string,
 ): LinkLevel {
   const v = linkValue(familyId, childId);
   if (v === "Documento leído en la imagen") return "leido";
-  if (!v || v === "Sin documento") return "sin";
+  if (!v || v === "Sin documento" || v === "Dicho por la familia") return "sin";
   return "indirecto";
 }
 

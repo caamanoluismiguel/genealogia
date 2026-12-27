@@ -1,6 +1,6 @@
 {
  "fuente": "Familia Caamaño, libro para expertos, árbol v52, 2026-12-26",
- "arbol": 56,
+ "arbol": 57,
  "documentos": [
   {
    "id": "D001",
@@ -3938,19 +3938,21 @@
   },
   {
    "id": "P06",
-   "pregunta": "¿Quiénes fueron los padres de María Expectación Garizábal?",
+   "pregunta": "¿Qué documento muestra que Mariano Garizábal y Mercedes Gutiérrez fueron los padres de María Expectación?",
    "personas": [
-    "p024"
+    "p024",
+    "p210",
+    "p211"
    ],
-   "sabe": "Una nota al margen del bautismo de Néstor anota su boda en Guamal en 1952 y la llama solo Expectación. Su nieto Luis Miguel cuenta que era María Expectación.",
+   "sabe": "Luis Miguel, nieto de María Expectación, cuenta que los padres de ella fueron Mariano Garizábal y Mercedes Gutiérrez. Ningún documento leído lo muestra todavía.",
    "docs": [
     "D144"
    ],
    "papel": "Su boda en Guamal (1952) y su bautismo.",
    "donde": "Parroquia de Guamal.",
    "estado": "Carta del 26-XII-2026.",
-   "falta": "padres",
-   "de": "p024"
+   "falta": "lazo",
+   "de": "p210"
   },
   {
    "id": "P07",
@@ -4453,7 +4455,9 @@
   "col126": "Documento leído en la imagen",
   "col127": "Documento leído en la imagen",
   "p207": "Documento leído en la imagen",
-  "p208": "Documento leído en la imagen"
+  "p208": "Documento leído en la imagen",
+  "p210": "Dato de familia, sin documento",
+  "p211": "Dato de familia, sin documento"
  },
  "lazos": {
   "f001": "Sin documento",
@@ -4614,7 +4618,8 @@
   "fsf68": "Documento leído en la imagen",
   "fsf69": "Documento leído en la imagen",
   "f202": "Documento leído en la imagen",
-  "f203": "Documento leído en la imagen"
+  "f203": "Documento leído en la imagen",
+  "f204": "Dicho por la familia"
  },
  "lazosHijo": {
   "p010": "Sin documento",

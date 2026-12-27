@@ -763,3 +763,13 @@ _End of Session 2026-12-26 (n)._
 - The question P06 in `evidencia.json` was edited by hand; the workbook sheets Personas and Preguntas abiertas still have the short name.
 
 _End of Session 2026-12-26 (o)._
+
+---
+
+## Section: Session 2026-12-26 (p): parents of María Expectación, family testimony (v57)
+
+- New **p210** Mariano Garizábal and **p211** Mercedes Gutiérrez, parents of p024 (family **f204**), on the testimony of Luis Miguel, their great-grandson (26-XII-2026). No document read shows it. No places, dates or other children are recorded. 549 persons, 160 families.
+- p024 is now María Expectación Garizábal Gutiérrez, same source.
+- `evidencia.json` has a new link value, "Dicho por la familia", for f204: it counts as undocumented and is labelled "Dicho por la familia, falta el documento". P06 now asks for the document, not for the names. Edited by hand; the workbook has none of this yet.
+
+_End of Session 2026-12-26 (p)._

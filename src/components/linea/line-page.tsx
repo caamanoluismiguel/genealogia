@@ -13,10 +13,12 @@ import {
 } from "@/lib/genealogy/ancestry";
 import {
   docsForPair,
+  familyTold,
   linkLevel,
   mayBeAlive,
   publicDates,
   QUESTIONS,
+  TOLD_LABEL,
 } from "@/lib/genealogy/evidence";
 import {
   candidatesFor,
@@ -471,7 +473,15 @@ export function SlotPanel({
   const person = persons.get(slot.personId!)!;
   const level = linkLevel(slot.familyId, slot.childId);
   const docs = docsForPair(person.id, child.id);
-  const weak = QUESTIONS.find((x) => x.falta === "lazo" && x.de === person.id);
+  const told = familyTold(slot.familyId, slot.childId);
+  const weak = QUESTIONS.find(
+    (x) =>
+      x.falta === "lazo" &&
+      (x.de === person.id ||
+        (told &&
+          x.personas?.includes(person.id) &&
+          x.personas.includes(child.id))),
+  );
   const female = person.gender === "female";
 
   return (
@@ -484,6 +494,7 @@ export function SlotPanel({
         {fullName(person)}
       </h2>
       <div className="mt-2 text-base leading-relaxed text-slate-800">
+        {told && <p className="font-semibold text-slate-950">{TOLD_LABEL}</p>}
         {docs.length > 0 && level !== "sin" ? (
           <>
             <p>

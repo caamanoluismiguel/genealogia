@@ -27,6 +27,19 @@ interface ChangeEntry {
 // Each entry is a research milestone, not a software release.
 const CHANGELOG: ChangeEntry[] = [
   {
+    version: 57,
+    date: "2026-12-26",
+    title: "Los padres de María Expectación, dichos por la familia",
+    type: "datos",
+    persons: 549,
+    families: 160,
+    highlights: [
+      "Mariano Garizábal y Mercedes Gutiérrez entran al árbol como padres de María Expectación. Lo cuenta su bisnieto Luis Miguel.",
+      "Su unión con ella dice «Dicho por la familia, falta el documento», en la línea directa y en su ficha.",
+      "El nombre completo de ella queda como María Expectación Garizábal Gutiérrez.",
+    ],
+  },
+  {
     version: 56,
     date: "2026-12-26",
     title: "María Expectación Garizábal, con su nombre completo",

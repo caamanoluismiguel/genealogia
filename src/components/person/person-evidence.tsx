@@ -8,9 +8,11 @@ import {
   backingFor,
   docDate,
   docsFor,
+  familyTold,
   linkLevel,
   machineRead,
   questionsFor,
+  TOLD_LABEL,
   type LinkLevel,
 } from "@/lib/genealogy/evidence";
 import type { PersonIndex } from "@/lib/genealogy/types";
@@ -38,25 +40,28 @@ export function PersonEvidence({
   if (!backing && docs.length === 0 && questions.length === 0) return null;
   const female = person.gender === "female";
   const byMachine = machineRead(familyId, personId);
+  const told = familyTold(familyId, personId);
   const parentLink = byMachine
     ? "Una máquina leyó el documento que lo une a sus padres y nadie lo ha confirmado."
     : PARENT_LINK[linkLevel(familyId, personId)];
 
   return (
     <section className="mt-6">
-      {backing && (
+      {(backing || told) && (
         <dl className="grid gap-4 rounded-xl border border-slate-300 bg-white px-5 py-4 text-base text-slate-800 sm:grid-cols-2">
-          <div>
-            <dt className="text-sm text-slate-600">
-              Qué respalda a esta persona
-            </dt>
-            <dd className="font-semibold text-slate-950">{backing}</dd>
-            {BACKING_HELP[backing] && (
-              <dd className="mt-0.5 text-sm leading-relaxed text-slate-700">
-                {BACKING_HELP[backing]}
-              </dd>
-            )}
-          </div>
+          {backing && (
+            <div>
+              <dt className="text-sm text-slate-600">
+                Qué respalda a esta persona
+              </dt>
+              <dd className="font-semibold text-slate-950">{backing}</dd>
+              {BACKING_HELP[backing] && (
+                <dd className="mt-0.5 text-sm leading-relaxed text-slate-700">
+                  {BACKING_HELP[backing]}
+                </dd>
+              )}
+            </div>
+          )}
           <div>
             <dt className="text-sm text-slate-600">La unión con sus padres</dt>
             <dd className="font-semibold text-slate-950">
@@ -67,7 +72,7 @@ export function PersonEvidence({
                     indirecto: byMachine
                       ? "Solo transcripción automática"
                       : "Con índice, catálogo o libro",
-                    sin: "Sin documento",
+                    sin: told ? TOLD_LABEL : "Sin documento",
                   }[linkLevel(familyId, personId)]}
             </dd>
             {familyId && (

@@ -6,7 +6,12 @@
  */
 import type { Ancestry, AncestorSlot } from "@/lib/genealogy/ancestry";
 import { ancestorLabel } from "@/lib/genealogy/ancestry";
-import { linkLevel, LINK_LABEL } from "@/lib/genealogy/evidence";
+import {
+  familyTold,
+  linkLevel,
+  LINK_LABEL,
+  TOLD_LABEL,
+} from "@/lib/genealogy/evidence";
 import type { Person } from "@/lib/genealogy/types";
 
 const HUB = 46;
@@ -149,7 +154,7 @@ export function FanChart({
     }
     const p = persons.get(s.personId!)!;
     if (s.possible) return `Posible, sin probar: ${p.firstName} ${p.lastName}`;
-    return `${p.firstName} ${p.lastName}, ${ancestorLabel(s.generation, p.gender === "female").toLowerCase()}. ${LINK_LABEL[linkLevel(s.familyId, s.childId)]}`;
+    return `${p.firstName} ${p.lastName}, ${ancestorLabel(s.generation, p.gender === "female").toLowerCase()}. ${familyTold(s.familyId, s.childId) ? TOLD_LABEL : LINK_LABEL[linkLevel(s.familyId, s.childId)]}`;
   };
 
   return (
@@ -319,7 +324,7 @@ export function FanLegend({ possible = false }: { possible?: boolean }) {
   const items: [keyof typeof FILL, string][] = [
     ["leido", "Unión con documento leído"],
     ["indirecto", "Unión con índice, transcripción automática, catálogo o libro"],
-    ["sin", "Unión sin documento"],
+    ["sin", "Unión sin documento, o solo dicha por la familia"],
     ["gap", "Hueco: no sabemos quién fue"],
   ];
   if (possible) items.push(["posible", "Posible, sin probar"]);

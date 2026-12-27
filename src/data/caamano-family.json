@@ -348,10 +348,10 @@
     {
       "id": "p024",
       "firstName": "María Expectación",
-      "lastName": "Garizábal",
+      "lastName": "Garizábal Gutiérrez",
       "gender": "female",
       "birthPlace": "Colombia",
-      "notes": "Esposa de Néstor Caamaño Castro (p023). Boda en Guamal (Magdalena) el 16-VI-1952, según la nota marginal de la partida de bautismo 1.055 de Néstor (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F99B-D). Antes registrada como 'Exceptación Garizabal'. v56: se llamaba María Expectación, según el testimonio de Luis Miguel, su nieto (26-XII-2026). La nota marginal, que es el único documento leído que la nombra, dice solo 'Expectación Garizábal'.",
+      "notes": "Esposa de Néstor Caamaño Castro (p023). Boda en Guamal (Magdalena) el 16-VI-1952, según la nota marginal de la partida de bautismo 1.055 de Néstor (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F99B-D). Antes registrada como 'Exceptación Garizabal'. v56: se llamaba María Expectación, según el testimonio de Luis Miguel, su nieto (26-XII-2026). La nota marginal, que es el único documento leído que la nombra, dice solo 'Expectación Garizábal'. v57: su segundo apellido, Gutiérrez, y los nombres de sus padres, Mariano Garizábal (p210) y Mercedes Gutiérrez (p211), son testimonio de Luis Miguel, su nieto (26-XII-2026). Ningún documento leído los muestra todavía.",
       "events": [],
       "migrations": [],
       "source": "modern",
@@ -8465,6 +8465,30 @@
       "events": [],
       "migrations": [],
       "notes": "Esposa de Benjamín Caamaño Castro (p015): casaron en San Martín (Meta) el 5-I-1958. Fuente: nota al margen de la partida de bautismo de él, El Banco, 6-V-1896, número 424 (https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-F9S6-S). Imagen leída el 2026-10-14; el nombre se lee con dificultad. No se sabe si tiene que ver con Felicia (p016), la otra esposa que recuerda la familia."
+    },
+    {
+      "id": "p210",
+      "firstName": "Mariano",
+      "lastName": "Garizábal",
+      "gender": "male",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "circumstantial",
+      "certaintyReason": "Family testimony, stated by Luis Miguel; no document",
+      "notes": "Padre de María Expectación Garizábal Gutiérrez (p024). Fuente: testimonio de Luis Miguel, bisnieto, 26-XII-2026. Falta el documento que lo muestre."
+    },
+    {
+      "id": "p211",
+      "firstName": "Mercedes",
+      "lastName": "Gutiérrez",
+      "gender": "female",
+      "events": [],
+      "migrations": [],
+      "source": "modern",
+      "certainty": "circumstantial",
+      "certaintyReason": "Family testimony, stated by Luis Miguel; no document",
+      "notes": "Madre de María Expectación Garizábal Gutiérrez (p024). Fuente: testimonio de Luis Miguel, bisnieto, 26-XII-2026. Falta el documento que lo muestre."
     }
   ],
   "families": [
@@ -9538,19 +9562,25 @@
       "marriageDate": "1958-01-05",
       "marriagePlace": "San Martín, Meta, Colombia",
       "notes": "Benjamín Caamaño Castro + María Inés [?] Molano, según la nota al margen del bautismo de él. Sin hijos conocidos."
+    },
+    {
+      "id": "f204",
+      "parents": ["p210", "p211"],
+      "children": ["p024"],
+      "notes": "Mariano Garizábal + Mercedes Gutiérrez. Fuente: testimonio de Luis Miguel, bisnieto, 26-XII-2026. Falta el documento que lo muestre."
     }
   ],
   "meta": {
     "lastUpdated": "2026-12-26",
-    "version": 56,
+    "version": 57,
     "certaintyAudit": {
       "date": "2026-12-26",
       "stats": {
         "proven": 185,
-        "circumstantial": 300,
+        "circumstantial": 302,
         "hypothetical": 62
       },
-      "version": 56
+      "version": 57
     }
   }
 }
