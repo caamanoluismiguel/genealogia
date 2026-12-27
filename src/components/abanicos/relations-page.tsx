@@ -248,19 +248,21 @@ export function RelationsPage() {
           ? "Todo con documento o índice"
           : `${loose} ${loose === 1 ? "unión" : "uniones"} sin documento`;
       return (
-        <Node
-          key={l.rootId}
-          id={l.rootId}
-          label={
-            name(l.rootId) +
-            (l.siblings.length > 1 ? ` y ${l.siblings.length - 1} más` : "")
-          }
-          note={proof}
-          index={index}
-          picked={l.rootId === a || l.rootId === b}
-          onPick={pick}
-          tone={loose === 0 ? "teal" : "weak"}
-        />
+        // The wrapper keeps the card from taking the height of the whole column.
+        <div key={l.rootId}>
+          <Node
+            id={l.rootId}
+            label={
+              name(l.rootId) +
+              (l.siblings.length > 1 ? ` y ${l.siblings.length - 1} más` : "")
+            }
+            note={proof}
+            index={index}
+            picked={l.rootId === a || l.rootId === b}
+            onPick={pick}
+            tone={loose === 0 ? "teal" : "weak"}
+          />
+        </div>
       );
     });
 
