@@ -206,6 +206,12 @@ export function LinePage() {
             <Link href="/abanicos" className={buttonClass}>
               Todos los abanicos
             </Link>
+            <Link
+              href={`/abanicos/relaciones?a=${rootId}`}
+              className={buttonClass}
+            >
+              Con quién se relaciona
+            </Link>
             {rootId !== DEFAULT_ROOT && (
               <button
                 type="button"
@@ -463,7 +469,7 @@ export function SlotPanel({
   }
 
   const person = persons.get(slot.personId!)!;
-  const level = linkLevel(slot.familyId);
+  const level = linkLevel(slot.familyId, slot.childId);
   const docs = docsForPair(person.id, child.id);
   const weak = QUESTIONS.find((x) => x.falta === "lazo" && x.de === person.id);
   const female = person.gender === "female";

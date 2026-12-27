@@ -16,7 +16,7 @@ import type { PersonIndex } from "@/lib/genealogy/types";
 import { ReadingChip } from "@/components/documentos/doc-card";
 
 const PARENT_LINK: Record<LinkLevel, string> = {
-  leido: "Hay un documento leído que une a esta familia.",
+  leido: "Hay un documento leído que lo une a sus padres.",
   indirecto:
     "La unión se apoya en un índice, un catálogo o un libro. El original no se ha leído.",
   sin: "Ningún documento leído lo une a los padres que tiene en el árbol.",
@@ -61,13 +61,13 @@ export function PersonEvidence({
                     leido: "Con documento leído",
                     indirecto: "Con índice, catálogo o libro",
                     sin: "Sin documento",
-                  }[linkLevel(familyId)]}
+                  }[linkLevel(familyId, personId)]}
             </dd>
             {familyId && (
               <dd className="mt-0.5 text-sm leading-relaxed text-slate-700">
                 {female
-                  ? PARENT_LINK[linkLevel(familyId)].replace("lo une", "la une")
-                  : PARENT_LINK[linkLevel(familyId)]}
+                  ? PARENT_LINK[linkLevel(familyId, personId)].replace("lo une", "la une")
+                  : PARENT_LINK[linkLevel(familyId, personId)]}
               </dd>
             )}
           </div>

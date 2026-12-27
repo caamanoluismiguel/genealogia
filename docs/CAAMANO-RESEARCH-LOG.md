@@ -717,3 +717,15 @@ _End of Session 2026-12-26 (j)._
 - **Fixed on the way:** the note of fs019 called fs020 his son; the son is fs021.
 
 _End of Session 2026-12-26 (k)._
+
+---
+
+## Section: Session 2026-12-26 (l): how the fans relate, and the grade of each child's link (still v53)
+
+No persons, families, dates or links changed.
+
+- **New page:** `/abanicos/relaciones`. See docs/ABANICOS-FAMILIAS-2026-12.md.
+- **Corrected:** 18 parent-child links were shown as "Con documento leído" only because the parents' marriage was read. `evidencia.json` now has `lazosHijo`, written by `scripts/evidencia_desde_libro.py`, and `linkLevel` looks there first. No document (11): p010, p011, p017, p018, p045, p031, p032, p033, p034, pa004, pa005. Index only (3): p161, p163, fs024. Automatic transcription only (4): p019, p046, p160, fs074.
+- **Left as deduced:** that Faustina Reales, wife of Pedro Pablo Rangel, is the wife of Manuel E. Older notes still call Rudesinda his half sister without that caution.
+
+_End of Session 2026-12-26 (l)._

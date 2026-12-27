@@ -4564,5 +4564,25 @@
   "fsf69": "Documento leído en la imagen",
   "f202": "Documento leído en la imagen",
   "f203": "Documento leído en la imagen"
+ },
+ "lazosHijo": {
+  "p010": "Sin documento",
+  "p011": "Sin documento",
+  "p045": "Sin documento",
+  "p046": "Solo transcripción automática",
+  "fs074": "Solo transcripción automática",
+  "p017": "Sin documento",
+  "p018": "Sin documento",
+  "p019": "Solo transcripción automática",
+  "p160": "Solo transcripción automática",
+  "p161": "Solo índice",
+  "p163": "Solo índice",
+  "p031": "Sin documento",
+  "p032": "Sin documento",
+  "p033": "Sin documento",
+  "p034": "Sin documento",
+  "pa004": "Sin documento",
+  "pa005": "Sin documento",
+  "fs024": "Solo índice"
  }
 }

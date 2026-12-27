@@ -149,7 +149,7 @@ export function FanChart({
     }
     const p = persons.get(s.personId!)!;
     if (s.possible) return `Posible, sin probar: ${p.firstName} ${p.lastName}`;
-    return `${p.firstName} ${p.lastName}, ${ancestorLabel(s.generation, p.gender === "female").toLowerCase()}. ${LINK_LABEL[linkLevel(s.familyId)]}`;
+    return `${p.firstName} ${p.lastName}, ${ancestorLabel(s.generation, p.gender === "female").toLowerCase()}. ${LINK_LABEL[linkLevel(s.familyId, s.childId)]}`;
   };
 
   return (
@@ -175,7 +175,7 @@ export function FanChart({
         const look =
           s.kind === "gap"
             ? FILL.gap
-            : FILL[s.possible ? "posible" : linkLevel(s.familyId)];
+            : FILL[s.possible ? "posible" : linkLevel(s.familyId, s.childId)];
         const selected = selectedKey === s.key;
         const label = person
           ? fit(person, length, s.possible)
@@ -263,7 +263,14 @@ export function FanChart({
 }
 
 /** The same fan with no names, to tell one line from another in a list. */
-export function MiniFan({ ancestry }: { ancestry: Ancestry }) {
+export function MiniFan({
+  ancestry,
+  shared,
+}: {
+  ancestry: Ancestry;
+  /** People to pick out; the rest fades. */
+  shared?: Set<string>;
+}) {
   const hub = 9;
   const ring = 41 / ancestry.depth;
   return (
@@ -274,7 +281,7 @@ export function MiniFan({ ancestry }: { ancestry: Ancestry }) {
       focusable="false"
     >
       {ancestry.slots.map((s) => {
-        const look = s.kind === "gap" ? FILL.gap : FILL[linkLevel(s.familyId)];
+        const look = s.kind === "gap" ? FILL.gap : FILL[linkLevel(s.familyId, s.childId)];
         const r0 = hub + ring * (s.generation - 1);
         return (
           <path
@@ -283,9 +290,26 @@ export function MiniFan({ ancestry }: { ancestry: Ancestry }) {
             fill={look.fill}
             stroke={look.dash ? look.stroke : "#ffffff"}
             strokeWidth={look.dash ? 0.5 : 0.8}
+            opacity={shared && !shared.has(s.personId ?? "") ? 0.3 : 1}
           />
         );
       })}
+      {shared &&
+        ancestry.slots
+          .filter((s) => s.personId && shared.has(s.personId))
+          .map((s) => {
+            const r0 = hub + ring * (s.generation - 1);
+            return (
+              <path
+                key={`c-${s.key}`}
+                d={slice(r0, r0 + ring, s.start, s.end)}
+                fill="none"
+                stroke="#0f172a"
+                strokeWidth={1.6}
+                strokeLinejoin="round"
+              />
+            );
+          })}
       <path d={`M${-hub} 0A${hub} ${hub} 0 0 1 ${hub} 0Z`} fill="#0f172a" />
     </svg>
   );

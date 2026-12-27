@@ -183,6 +183,12 @@ export function FansPage() {
           Las que no tienen abanico
         </a>
         <Link
+          href="/abanicos/relaciones"
+          className="inline-flex min-h-[44px] items-center text-base font-semibold text-teal-800 underline underline-offset-4"
+        >
+          Ver cómo se relacionan
+        </Link>
+        <Link
           href="/linea"
           className="inline-flex min-h-[44px] items-center text-base font-semibold text-teal-800 underline underline-offset-4"
         >

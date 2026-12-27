@@ -38,6 +38,8 @@ const CHANGELOG: ChangeEntry[] = [
       "Veinte familias podrían conectarse con la línea de Manuel E. Caamaño. Ninguna está probada: cada una dice qué hay a favor, qué hay en contra y qué papel la probaría.",
       "En la línea directa se puede ver cómo quedaría con cada pareja posible. Va rayada y con el aviso «Posible, sin probar», y el árbol no la une.",
       "La ficha de una persona que puede estar viva quedó solo con su nombre y el año.",
+      "Cómo se relacionan los abanicos es otra página nueva: se escogen dos y dice qué antepasados comparten, qué matrimonio junta a sus familias o si nada las une.",
+      "Dieciocho uniones entre padres e hijos decían «Con documento leído» por la boda de los padres, sin un papel leído que nombrara al hijo. Ahora cada una muestra lo que de verdad la respalda.",
     ],
   },
   {

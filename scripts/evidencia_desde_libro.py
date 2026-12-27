@@ -119,8 +119,28 @@ for f in hoja("Familias"):
 # La pareja sí tiene documento (D144), pero ninguno la une a sus hijos: para el abanico cuenta el lazo con el hijo.
 lazos["f011"] = "Sin documento"
 
+# Una boda leída prueba a la pareja, no a cada hijo. Donde la familia tiene documento leído,
+# se baja la marca de los hijos a quienes ningún documento leído nombra junto a un progenitor.
+# A pa004 y pa005 el documento los nombra cerca de Santos, pero el parentesco es una suposición (D043).
+SUPUESTOS = {"pa004", "pa005"}
+# Su unión sale de una partida reciente que nombra a quien puede vivir (ver D156): queda como está.
+RESERVADOS = {"fs019"}
+leidos = [set(ids(d["A quién nombra (ids del árbol)"])) for d in hoja("Documentos") if d["Cómo se leyó"] == "Leído en la imagen"]
+lazos_hijo = {}
+for f in arbol["families"]:
+    if lazos.get(f["id"]) != "Documento leído en la imagen":
+        continue
+    for h in f["children"]:
+        if h in RESERVADOS:
+            continue
+        if h not in SUPUESTOS and any(h in n and n & set(f["parents"]) for n in leidos):
+            continue
+        indirecto = [d["Cómo se leyó"] for d in hoja("Documentos") if h in ids(d["A quién nombra (ids del árbol)"]) and set(f["parents"]) & set(ids(d["A quién nombra (ids del árbol)"]))]
+        propio = personas[h]["Qué respalda a esta persona"]
+        lazos_hijo[h] = "Sin documento" if h in SUPUESTOS else indirecto[0] if indirecto else "Solo índice" if propio == "Solo índice" else "Sin documento"
+
 salida = {"fuente": Path(sys.argv[1]).stem, "arbol": arbol["meta"]["version"], "documentos": documentos,
-          "preguntas": preguntas, "respaldo": respaldo, "lazos": lazos}
+          "preguntas": preguntas, "respaldo": respaldo, "lazos": lazos, "lazosHijo": lazos_hijo}
 (ROOT / "src/data/evidencia.json").write_text(json.dumps(salida, ensure_ascii=False, indent=1) + "\n", "utf8")
 cuenta = {}
 for d in documentos:

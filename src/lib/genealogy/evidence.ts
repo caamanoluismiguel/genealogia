@@ -56,6 +56,8 @@ export const QUESTIONS = data.preguntas as OpenQuestion[];
 export const TREE_VERSION: number = data.arbol;
 
 const LINKS = data.lazos as Record<string, string>;
+/** Children whose own link is weaker than the best document of their family. */
+const CHILD_LINKS = data.lazosHijo as Record<string, string>;
 const BACKING = data.respaldo as Record<string, string>;
 const DOC_BY_ID = new Map(DOCS.map((d) => [d.id, d]));
 
@@ -64,8 +66,13 @@ export const READ_IN_IMAGE = "Leído en la imagen";
 /** Evidence levels, strongest first. `short` is what chips show. */
 export type LinkLevel = "leido" | "indirecto" | "sin";
 
-export function linkLevel(familyId: string | undefined): LinkLevel {
-  const v = familyId ? LINKS[familyId] : undefined;
+export function linkLevel(
+  familyId: string | undefined,
+  childId?: string,
+): LinkLevel {
+  const v = familyId
+    ? ((childId && CHILD_LINKS[childId]) ?? LINKS[familyId])
+    : undefined;
   if (v === "Documento leído en la imagen") return "leido";
   if (!v || v === "Sin documento") return "sin";
   return "indirecto";
