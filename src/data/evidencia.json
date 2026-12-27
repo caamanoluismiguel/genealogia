@@ -3,169 +3,6 @@
  "arbol": 59,
  "documentos": [
   {
-   "id": "D163",
-   "titulo": "Bautismo de Emilio, hijo de Benjamín Caamaño y Dominga Castro",
-   "tipo": "Bautismo",
-   "grupo": "nacer",
-   "orden": "1892-05-06",
-   "escrita": "6-V-1892",
-   "anio": 1892,
-   "lugar": "El Banco, Magdalena",
-   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
-   "ref": "Bautismos de El Banco, film 004001320, img. 197 de 1.412",
-   "lectura": "Leído en la imagen",
-   "leido": "2026-12-26",
-   "confianza": "Alta; media en un apellido de la madrina",
-   "texto": "Resumen: nació \"en el Chocó\" el 14 de febrero del año anterior, hijo legítimo de Benjamín N. Caamaño y Dominga Castro. Ya lo había bautizado en privado, por necesidad, el presbítero Bernabé Trespalacios, cura de Morales; en El Banco le pusieron óleo y crisma. Padrinos: Manuel J. Navarro y Socorro M.ª Martínez, en representación de Antonia López de Navarro. Cura: Noé Cañizares. Nota al margen: \"Contrajo matrimonio en esta parroquia el 4 de agosto de 1928 con Emma Laino. Duque, Pbro.\"",
-   "prueba": "Que Emilio nació el 14-II-1891 y era hijo de Benjamín y Dominga.",
-   "cuidado": "No dice que naciera en El Banco. \"El Chocó\" puede ser un sitio cercano a Morales, porque lo bautizó ese cura; no está comprobado. No nombra abuelos.",
-   "enlaces": [
-    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F1ZB"
-   ],
-   "personas": [
-    "p160",
-    "p013",
-    "p014",
-    "p164"
-   ]
-  },
-  {
-   "id": "D164",
-   "titulo": "Bautismo de Emma Elena, hija de Domingo Laino y Emigdia Navarro",
-   "tipo": "Bautismo",
-   "grupo": "nacer",
-   "orden": "1904-01-04",
-   "escrita": "4-I-1904",
-   "anio": 1904,
-   "lugar": "Convención, Norte de Santander",
-   "archivo": "Parroquia de San José de Convención, en FamilySearch",
-   "ref": "Bautismos de Convención, rollo 7501396, elemento 8, img. 104 de 163, p. 188",
-   "lectura": "Leído en la imagen",
-   "leido": "2026-12-26",
-   "confianza": "Alta; media en el nombre del cura",
-   "texto": "Resumen: Emma Elena, nacida el 13 de junio del año anterior, hija legítima de Domingo Laino y Emigdia Navarro. Padrinos: Antonio Rugiero y Rosina M. de Rugiero. Cura: Benito Ovalle. Nota al margen: contrajo matrimonio en El Banco con Emilio Caamaño en agosto de 1928.",
-   "prueba": "Que Emma nació el 13-VI-1903, quiénes fueron sus padres y que es la esposa de Emilio.",
-   "cuidado": "El día de la boda en la nota parece un 8; la partida de la boda dice 4.",
-   "enlaces": [
-    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7"
-   ],
-   "personas": [
-    "p164",
-    "p219",
-    "p220",
-    "p160"
-   ]
-  },
-  {
-   "id": "D161",
-   "titulo": "Información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez",
-   "tipo": "Información matrimonial",
-   "grupo": "boda",
-   "orden": "1912-08-25",
-   "escrita": "25-VIII-1912",
-   "anio": 1912,
-   "lugar": "Santa Ana, Magdalena",
-   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
-   "ref": "Santa Ana, rollo 4001321, elemento 12, img. 168-169 de 170",
-   "lectura": "Leído en la imagen",
-   "leido": "2026-12-26",
-   "confianza": "Alta; la inicial que sigue al apellido de Mariano no es clara",
-   "texto": "Resumen: Mariano Garizábal, natural de Mompós y vecino de Santa Ana, hijo legítimo de Serapio Garizábal y Carmen Guzmán de Garizábal. Mercedes Lina Gutiérrez M., natural y vecina de Santa Ana, hija legítima de Nicomedes Gutiérrez y Expectación Mejía. Mayores de edad y solteros. Testigos: Juan N. Grau A. (apellido por confirmar) y Pedro Barrios C. Cura: Carlos Molina C. Firman los dos novios.",
-   "prueba": "Quiénes fueron los padres de Mariano y los de Mercedes.",
-   "cuidado": "Es el trámite previo; la partida de la boda no se ha visto. No nombra a María Expectación: que sea hija de esta pareja lo cuenta la familia. El índice dice Serafín donde la imagen dice Serapio.",
-   "enlaces": [
-    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V",
-    "https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH"
-   ],
-   "personas": [
-    "p210",
-    "p211",
-    "p212",
-    "p213",
-    "p214",
-    "p215"
-   ]
-  },
-  {
-   "id": "D162",
-   "titulo": "Entierro de Candelaria, hija de Mariano Garizábal y Mercedes Gutiérrez",
-   "tipo": "Entierro",
-   "grupo": "morir",
-   "orden": "1929-06-18",
-   "escrita": "18-VI-1929",
-   "anio": 1929,
-   "lugar": "Santa Ana, Magdalena",
-   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
-   "ref": "Santa Ana, rollo 4001321, elemento 17, img. 62",
-   "lectura": "Leído en la imagen",
-   "leido": "2026-12-26",
-   "confianza": "Alta",
-   "texto": "Resumen: Candelaria, hija legítima de Mariano Garizábal y Mercedes Gutiérrez, enterrada a los pocos días de nacida.",
-   "prueba": "Que la pareja seguía teniendo hijos en Santa Ana en 1929.",
-   "cuidado": "No nombra abuelos ni a María Expectación.",
-   "enlaces": [
-    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L98Q-HNMK"
-   ],
-   "personas": [
-    "p218",
-    "p210",
-    "p211"
-   ]
-  },
-  {
-   "id": "D165",
-   "titulo": "Licencia de inhumación de Emma Laino, viuda de Caamaño",
-   "tipo": "Licencia de inhumación",
-   "grupo": "morir",
-   "orden": "1976-12-15",
-   "escrita": "15-XII-1976",
-   "anio": 1976,
-   "lugar": "Barranquilla, Atlántico",
-   "archivo": "Barranquilla, en FamilySearch",
-   "ref": "Licencias de inhumación, rollo 7976346, elemento 2, img. 166 de 373",
-   "lectura": "Leído en la imagen",
-   "leido": "2026-12-26",
-   "confianza": "Alta: está escrita a máquina",
-   "texto": "Resumen: Emma Laino viuda de Caamaño murió ese día, a los 71 años, viuda de Emilio Caamaño, hija de Domingo Laino y Emigdia Navarro, nacida en Carmen, Norte de Santander.",
-   "prueba": "Cuándo murió Emma y que Emilio ya había muerto.",
-   "cuidado": "La edad y el lugar no cuadran del todo con su bautismo: por él tenía 73 años y la bautizaron en Convención. El índice pone julio; la imagen dice diciembre.",
-   "enlaces": [
-    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-C5QD"
-   ],
-   "personas": [
-    "p164",
-    "p160",
-    "p219",
-    "p220"
-   ]
-  },
-  {
-   "id": "D166",
-   "titulo": "Licencia de inhumación de Benjamín Caamaño Laino",
-   "tipo": "Licencia de inhumación",
-   "grupo": "morir",
-   "orden": "1993-09-10",
-   "escrita": "10-IX-1993",
-   "anio": 1993,
-   "lugar": "Bogotá",
-   "archivo": "Bogotá, en FamilySearch",
-   "ref": "Licencias de inhumación de Bogotá",
-   "lectura": "Leído en la imagen",
-   "leido": "2026-12-26",
-   "confianza": "Alta",
-   "texto": "Resumen: Benjamín Caamaño, muerto en Bogotá el 7-IX-1993 a los 62 años, hijo de Emilio Caamaño y Ema Laino.",
-   "prueba": "Que Benjamín era hijo de Emilio y Emma.",
-   "cuidado": "Su segundo apellido salió \"Ladino\" en el papel, junto a un \"Laino\" tachado. La licencia también nombra a su esposa; aquí no se pone porque puede estar viva.",
-   "enlaces": [
-    "https://www.familysearch.org/ark:/61903/3:1:3QHV-D3CW-19VV-Y"
-   ],
-   "personas": [
-    "p039",
-    "p160",
-    "p164"
-   ]
-  },
-  {
    "id": "D001",
    "titulo": "Carta que menciona a Gabriel Romero de Caamaño",
    "tipo": "Correspondencia militar",
@@ -3306,6 +3143,33 @@
    ]
   },
   {
+   "id": "D163",
+   "titulo": "Bautismo de Emilio, hijo de Benjamín Caamaño y Dominga Castro",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1892-05-06",
+   "escrita": "6-V-1892",
+   "anio": 1892,
+   "lugar": "El Banco, Magdalena",
+   "archivo": "Parroquia de Nuestra Señora de la Candelaria, El Banco, en FamilySearch",
+   "ref": "Bautismos de El Banco, film 004001320, img. 197 de 1.412",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; media en un apellido de la madrina",
+   "texto": "Resumen: nació \"en el Chocó\" el 14 de febrero del año anterior, hijo legítimo de Benjamín N. Caamaño y Dominga Castro. Ya lo había bautizado en privado, por necesidad, el presbítero Bernabé Trespalacios, cura de Morales; en El Banco le pusieron óleo y crisma. Padrinos: Manuel J. Navarro y Socorro M.ª Martínez, en representación de Antonia López de Navarro. Cura: Noé Cañizares. Nota al margen: \"Contrajo matrimonio en esta parroquia el 4 de agosto de 1928 con Emma Laino. Duque, Pbro.\"",
+   "prueba": "Que Emilio nació el 14-II-1891 y era hijo de Benjamín y Dominga.",
+   "cuidado": "No dice que naciera en El Banco. \"El Chocó\" puede ser un sitio cercano a Morales, porque lo bautizó ese cura; no está comprobado. No nombra abuelos.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-F1ZB"
+   ],
+   "personas": [
+    "p160",
+    "p013",
+    "p014",
+    "p164"
+   ]
+  },
+  {
    "id": "D133",
    "titulo": "Matrimonio de Margarita Caamaño y Eliseo Romero",
    "tipo": "Matrimonio",
@@ -3649,6 +3513,33 @@
    ]
   },
   {
+   "id": "D164",
+   "titulo": "Bautismo de Emma Elena, hija de Domingo Laino y Emigdia Navarro",
+   "tipo": "Bautismo",
+   "grupo": "nacer",
+   "orden": "1904-01-04",
+   "escrita": "4-I-1904",
+   "anio": 1904,
+   "lugar": "Convención, Norte de Santander",
+   "archivo": "Parroquia de San José de Convención, en FamilySearch",
+   "ref": "Bautismos de Convención, rollo 7501396, elemento 8, img. 104 de 163, p. 188",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; media en el nombre del cura",
+   "texto": "Resumen: Emma Elena, nacida el 13 de junio del año anterior, hija legítima de Domingo Laino y Emigdia Navarro. Padrinos: Antonio Rugiero y Rosina M. de Rugiero. Cura: Benito Ovalle. Nota al margen: contrajo matrimonio en El Banco con Emilio Caamaño en agosto de 1928.",
+   "prueba": "Que Emma nació el 13-VI-1903, quiénes fueron sus padres y que es la esposa de Emilio.",
+   "cuidado": "El día de la boda en la nota parece un 8; la partida de la boda dice 4.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-H9SZ-7"
+   ],
+   "personas": [
+    "p164",
+    "p219",
+    "p220",
+    "p160"
+   ]
+  },
+  {
    "id": "D145",
    "titulo": "Matrícula de Manuel Felipe Caamaño en el Colegio del Rosario",
    "tipo": "Matrícula escolar",
@@ -3696,6 +3587,36 @@
    "personas": [
     "p160",
     "p013"
+   ]
+  },
+  {
+   "id": "D161",
+   "titulo": "Información matrimonial de Mariano Garizábal y Mercedes Lina Gutiérrez",
+   "tipo": "Información matrimonial",
+   "grupo": "boda",
+   "orden": "1912-08-25",
+   "escrita": "25-VIII-1912",
+   "anio": 1912,
+   "lugar": "Santa Ana, Magdalena",
+   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
+   "ref": "Santa Ana, rollo 4001321, elemento 12, img. 168-169 de 170",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta; la inicial que sigue al apellido de Mariano no es clara",
+   "texto": "Resumen: Mariano Garizábal, natural de Mompós y vecino de Santa Ana, hijo legítimo de Serapio Garizábal y Carmen Guzmán de Garizábal. Mercedes Lina Gutiérrez M., natural y vecina de Santa Ana, hija legítima de Nicomedes Gutiérrez y Expectación Mejía. Mayores de edad y solteros. Testigos: Juan N. Grau A. (apellido por confirmar) y Pedro Barrios C. Cura: Carlos Molina C. Firman los dos novios.",
+   "prueba": "Quiénes fueron los padres de Mariano y los de Mercedes.",
+   "cuidado": "Es el trámite previo; la partida de la boda no se ha visto. No nombra a María Expectación: que sea hija de esta pareja lo cuenta la familia. El índice dice Serafín donde la imagen dice Serapio.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G98Q-HN6V",
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-998Q-HNXH"
+   ],
+   "personas": [
+    "p210",
+    "p211",
+    "p212",
+    "p213",
+    "p214",
+    "p215"
    ]
   },
   {
@@ -3828,6 +3749,32 @@
    "ref": "Matrimonios de El Banco, rollo 4001320, elemento 15, img. 145 de 174, p. 244, n.º 434"
   },
   {
+   "id": "D162",
+   "titulo": "Entierro de Candelaria, hija de Mariano Garizábal y Mercedes Gutiérrez",
+   "tipo": "Entierro",
+   "grupo": "morir",
+   "orden": "1929-06-18",
+   "escrita": "18-VI-1929",
+   "anio": 1929,
+   "lugar": "Santa Ana, Magdalena",
+   "archivo": "Parroquia de Santa Ana, Magdalena, en FamilySearch",
+   "ref": "Santa Ana, rollo 4001321, elemento 17, img. 62",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Candelaria, hija legítima de Mariano Garizábal y Mercedes Gutiérrez, enterrada a los pocos días de nacida.",
+   "prueba": "Que la pareja seguía teniendo hijos en Santa Ana en 1929.",
+   "cuidado": "No nombra abuelos ni a María Expectación.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QS7-L98Q-HNMK"
+   ],
+   "personas": [
+    "p218",
+    "p210",
+    "p211"
+   ]
+  },
+  {
    "id": "D152",
    "titulo": "Matrimonio de Camilo Caamaño y María Luisa Villalobos",
    "tipo": "Matrimonio",
@@ -3945,6 +3892,33 @@
    ]
   },
   {
+   "id": "D165",
+   "titulo": "Licencia de inhumación de Emma Laino, viuda de Caamaño",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1976-12-15",
+   "escrita": "15-XII-1976",
+   "anio": 1976,
+   "lugar": "Barranquilla, Atlántico",
+   "archivo": "Barranquilla, en FamilySearch",
+   "ref": "Licencias de inhumación, rollo 7976346, elemento 2, img. 166 de 373",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta: está escrita a máquina",
+   "texto": "Resumen: Emma Laino viuda de Caamaño murió ese día, a los 71 años, viuda de Emilio Caamaño, hija de Domingo Laino y Emigdia Navarro, nacida en Carmen, Norte de Santander.",
+   "prueba": "Cuándo murió Emma y que Emilio ya había muerto.",
+   "cuidado": "La edad y el lugar no cuadran del todo con su bautismo: por él tenía 73 años y la bautizaron en Convención. El índice pone julio; la imagen dice diciembre.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSD8-C5QD"
+   ],
+   "personas": [
+    "p164",
+    "p160",
+    "p219",
+    "p220"
+   ]
+  },
+  {
    "id": "D158",
    "titulo": "Permiso de inhumación de Camilo Caamaño Castro",
    "tipo": "Permiso de inhumación",
@@ -3965,6 +3939,32 @@
    ],
    "personas": [
     "p162"
+   ]
+  },
+  {
+   "id": "D166",
+   "titulo": "Licencia de inhumación de Benjamín Caamaño Laino",
+   "tipo": "Licencia de inhumación",
+   "grupo": "morir",
+   "orden": "1993-09-10",
+   "escrita": "10-IX-1993",
+   "anio": 1993,
+   "lugar": "Bogotá",
+   "archivo": "Bogotá, en FamilySearch",
+   "ref": "Licencias de inhumación de Bogotá",
+   "lectura": "Leído en la imagen",
+   "leido": "2026-12-26",
+   "confianza": "Alta",
+   "texto": "Resumen: Benjamín Caamaño, muerto en Bogotá el 7-IX-1993 a los 62 años, hijo de Emilio Caamaño y Ema Laino.",
+   "prueba": "Que Benjamín era hijo de Emilio y Emma.",
+   "cuidado": "Su segundo apellido salió \"Ladino\" en el papel, junto a un \"Laino\" tachado. La licencia también nombra a su esposa; aquí no se pone porque puede estar viva.",
+   "enlaces": [
+    "https://www.familysearch.org/ark:/61903/3:1:3QHV-D3CW-19VV-Y"
+   ],
+   "personas": [
+    "p039",
+    "p160",
+    "p164"
    ]
   }
  ],
